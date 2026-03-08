@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اختبر معلوماتك - Test Your Knowledge</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="game-container">
+
+        <!-- Logo Screen -->
+        <div id="screen-logo" class="screen active">
+            <div class="win-window logo-window">
+                <div class="win-titlebar">
+                    <span>اختبر معلوماتك</span>
+                </div>
+                <div class="win-body logo-body">
+                    <img id="logo-img" src="assets/logo/mazelogo_logobit.png" alt="Logo" class="logo-image">
+                    <button id="btn-start" class="win-btn btn-large">ابدأ</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Settings Screen -->
+        <div id="screen-settings" class="screen">
+            <div class="win-window settings-window">
+                <div class="win-titlebar">
+                    <span>إعدادات اللعبة</span>
+                </div>
+                <div class="win-body settings-body">
+
+                    <!-- Subjects Row -->
+                    <div class="settings-row">
+                        <div class="settings-icon">
+                            <img src="assets/ui/book.png" alt="المواد">
+                        </div>
+                        <div class="settings-label">اختيار المواد</div>
+                        <div class="settings-options categories-grid">
+                            <button class="win-btn cat-btn selected" data-cat="1">
+                                <img src="assets/ui/intrface_hiss.png" alt="">
+                                <span>تاريخ</span>
+                            </button>
+                            <button class="win-btn cat-btn selected" data-cat="2">
+                                <img src="assets/ui/intrface_geos.png" alt="">
+                                <span>جغرافيا</span>
+                            </button>
+                            <button class="win-btn cat-btn selected" data-cat="3">
+                                <img src="assets/ui/intrface_lits.png" alt="">
+                                <span>أدب</span>
+                            </button>
+                            <button class="win-btn cat-btn selected" data-cat="4">
+                                <img src="assets/ui/intrface_as.png" alt="">
+                                <span>فنون</span>
+                            </button>
+                            <button class="win-btn cat-btn selected" data-cat="5">
+                                <img src="assets/ui/intrface_scs.png" alt="">
+                                <span>علوم</span>
+                            </button>
+                            <button class="win-btn cat-btn selected" data-cat="6">
+                                <img src="assets/ui/intrface_sports.png" alt="">
+                                <span>رياضة</span>
+                            </button>
+                            <button class="win-btn cat-btn selected" data-cat="7">
+                                <img src="assets/ui/intrface_chars.png" alt="">
+                                <span>شخصيات</span>
+                            </button>
+                            <button class="win-btn cat-btn selected" data-cat="8">
+                                <img src="assets/ui/intrface_rels.png" alt="">
+                                <span>دين</span>
+                            </button>
+                            <button class="win-btn cat-btn selected" data-cat="9">
+                                <img src="assets/ui/intrface_invs.png" alt="">
+                                <span>اختراعات</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Level Row -->
+                    <div class="settings-row">
+                        <div class="settings-icon">
+                            <img src="assets/ui/intrface_key.png" alt="المستوى">
+                        </div>
+                        <div class="settings-label">المستوى</div>
+                        <div class="settings-options">
+                            <button class="win-btn opt-btn selected" data-level="1">المستوى الأول</button>
+                            <button class="win-btn opt-btn" data-level="2">المستوى الثاني</button>
+                        </div>
+                    </div>
+
+                    <!-- Time Row -->
+                    <div class="settings-row">
+                        <div class="settings-icon">
+                            <img src="assets/ui/time.png" alt="الوقت">
+                        </div>
+                        <div class="settings-label">اختيار الزمن</div>
+                        <div class="settings-options">
+                            <button class="win-btn opt-btn" data-time="15">١٥ دقيقة</button>
+                            <button class="win-btn opt-btn selected" data-time="30">٣٠ دقيقة</button>
+                            <button class="win-btn opt-btn" data-time="45">٤٥ دقيقة</button>
+                        </div>
+                    </div>
+
+                    <!-- Sound Row -->
+                    <div class="settings-row">
+                        <div class="settings-icon">
+                            <img src="assets/ui/intrface_sp.png" alt="الصوت">
+                        </div>
+                        <div class="settings-label">استخدام الصوت</div>
+                        <div class="settings-options">
+                            <button class="win-btn opt-btn selected" data-sound="on">تشغيل</button>
+                            <button class="win-btn opt-btn" data-sound="off">إيقاف</button>
+                        </div>
+                    </div>
+
+                    <!-- Joker / White Card Row -->
+                    <div class="settings-row">
+                        <div class="settings-icon">
+                            <img src="assets/ui/w_card.png" alt="البطاقة البيضاء">
+                        </div>
+                        <div class="settings-label">البطاقة البيضاء</div>
+                        <div class="settings-options">
+                            <button class="win-btn opt-btn" data-joker="0">٠</button>
+                            <button class="win-btn opt-btn" data-joker="1">١</button>
+                            <button class="win-btn opt-btn selected" data-joker="2">٢</button>
+                            <button class="win-btn opt-btn" data-joker="3">٣</button>
+                        </div>
+                    </div>
+
+                    <div class="settings-actions">
+                        <button id="btn-play" class="win-btn btn-large">ابدأ اللعبة</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Coin Toss Screen -->
+        <div id="screen-toss" class="screen">
+            <div class="win-window toss-window">
+                <div class="win-titlebar">
+                    <span>القرعة</span>
+                </div>
+                <div class="win-body toss-body">
+                    <div id="toss-animation" class="toss-area">
+                        <img id="toss-hand1" src="assets/ui/intrface_c_hand.png" alt="" class="toss-hand">
+                        <img id="toss-hand2" src="assets/ui/intrface_o_hand.png" alt="" class="toss-hand">
+                    </div>
+                    <div id="toss-result" class="toss-result"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Maze Screen -->
+        <div id="screen-maze" class="screen">
+            <canvas id="maze-canvas" width="640" height="440"></canvas>
+            <div id="hud-bar" class="hud-bar">
+                <div class="hud-player hud-player1">
+                    <span class="hud-label">اللاعب الأول</span>
+                    <span id="score-p1" class="hud-score">0</span>
+                </div>
+                <div class="hud-timer">
+                    <span class="hud-label">الوقت</span>
+                    <span id="timer-display" class="hud-time">0:00</span>
+                </div>
+                <div class="hud-player hud-player2">
+                    <span class="hud-label">اللاعب الثاني</span>
+                    <span id="score-p2" class="hud-score">0</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Question Screen (Overlay) -->
+        <div id="screen-question" class="screen overlay">
+            <div class="win-window question-window">
+                <div class="win-titlebar">
+                    <span id="question-category">السؤال</span>
+                    <button id="btn-joker" class="win-btn btn-joker" title="جوكر">
+                        <img src="assets/ui/intrface_w_card.png" alt="جوكر">
+                    </button>
+                </div>
+                <div class="win-body question-body">
+                    <div id="question-text" class="win-sunken question-text"></div>
+                    <div id="answer-buttons" class="answer-buttons">
+                        <!-- MCQ: 4 buttons; T/F: 2 buttons - populated by game.js -->
+                    </div>
+                    <div id="question-feedback" class="question-feedback"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Game Over Screen -->
+        <div id="screen-gameover" class="screen">
+            <div class="win-window gameover-window">
+                <div class="win-titlebar">
+                    <span>انتهت اللعبة</span>
+                </div>
+                <div class="win-body gameover-body">
+                    <h2 class="gameover-title">النتائج</h2>
+                    <div id="gameover-scores" class="gameover-scores">
+                        <div class="gameover-player">
+                            <span class="gameover-label">اللاعب الأول</span>
+                            <span id="final-score-p1" class="gameover-score">0</span>
+                        </div>
+                        <div class="gameover-player">
+                            <span class="gameover-label">اللاعب الثاني</span>
+                            <span id="final-score-p2" class="gameover-score">0</span>
+                        </div>
+                    </div>
+                    <div id="gameover-winner" class="gameover-winner"></div>
+                    <button id="btn-replay" class="win-btn btn-large">لعب مرة أخرى</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Evaluation Screen -->
+        <div id="screen-eval" class="screen">
+            <div class="win-window eval-window">
+                <div class="win-titlebar">
+                    <span>التقييم</span>
+                </div>
+                <div class="win-body eval-body">
+                    <table id="eval-table" class="eval-table">
+                        <thead>
+                            <tr>
+                                <th>المادة</th>
+                                <th>اللاعب الأول</th>
+                                <th>اللاعب الثاني</th>
+                            </tr>
+                        </thead>
+                        <tbody id="eval-tbody">
+                            <!-- Populated by game.js -->
+                        </tbody>
+                    </table>
+                    <div id="eval-images" class="eval-images"></div>
+                    <button id="btn-eval-close" class="win-btn btn-large">إغلاق</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="js/arabic.js"></script>
+    <script src="js/audio.js"></script>
+    <script src="js/questions.js"></script>
+    <script src="js/maze.js"></script>
+    <script src="js/game.js"></script>
+</body>
+</html>
