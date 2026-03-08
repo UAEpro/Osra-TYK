@@ -141,8 +141,8 @@ const MazeRenderer = {
                 this.doors.push({
                     id: id++,
                     nx, ny,
-                    nw: 0.045,
-                    nh: 0.12,
+                    nw: 0.065,
+                    nh: 0.16,
                     open: false,
                     cracked: false,
                 });
