@@ -440,6 +440,11 @@ const Game = {
             e.preventDefault();
             this._useJoker();
         }
+
+        // Also process movement immediately on keydown (handles single key presses)
+        if (this.state === 'MAZE_PLAY') {
+            this._processMovement();
+        }
     },
 
     _onKeyUp(e) {
