@@ -183,7 +183,11 @@ body {
 /* ---------- Settings Screen ---------- */
 .settings-window {
     width: min(700px, 95vw);
-    max-height: 90vh;
+    max-height: 95vh;
+}
+
+.settings-body {
+    overflow-y: auto;
 }
 
 .settings-body {
@@ -400,12 +404,34 @@ body {
     padding: 24px;
 }
 
+.question-top {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.question-cat-img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    image-rendering: pixelated;
+    border-radius: var(--radius-sm);
+    background: var(--surface2);
+    flex-shrink: 0;
+}
+
+.question-cat-img[src=""],
+.question-cat-img:not([src]) {
+    display: none;
+}
+
 .question-text {
     font-size: 18px;
     line-height: 1.8;
     min-height: 60px;
     padding: 16px;
     text-align: right;
+    flex: 1;
 }
 
 .answer-buttons {

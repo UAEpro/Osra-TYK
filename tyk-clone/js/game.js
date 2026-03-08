@@ -103,6 +103,7 @@ const Game = {
 
             // Question
             questionCategory: document.getElementById('question-category'),
+            questionCatImg: document.getElementById('question-cat-img'),
             questionText: document.getElementById('question-text'),
             answerButtons: document.getElementById('answer-buttons'),
             questionFeedback: document.getElementById('question-feedback'),
@@ -361,8 +362,15 @@ const Game = {
 
         // Initialize the maze renderer (loads assets + starts render loop)
         await MazeRenderer.init(this.els.mazeCanvas);
-        // Reset doors and player position for a fresh game
         MazeRenderer.reset();
+
+        // Set door click callback
+        MazeRenderer.onDoorClick = (door) => {
+            if (this.state === 'MAZE_PLAY') {
+                AudioManager.play('knock');
+                this._showQuestion(door);
+            }
+        };
 
         // Reset HUD
         this._updateHud();
@@ -371,9 +379,6 @@ const Game = {
         this.timeRemaining = this.settings.timeMinutes * 60;
         this._updateTimerDisplay();
         this._startTimer();
-
-        // Start the movement loop
-        this._startMovementLoop();
 
         // Highlight current player in HUD
         this._highlightCurrentPlayer();
@@ -422,68 +427,19 @@ const Game = {
     },
 
     // ================================================================
-    //  MOVEMENT (Keyboard)
+    //  KEYBOARD
     // ================================================================
 
     _onKeyDown(e) {
-        this.keysDown[e.key] = true;
-
-        // Prevent arrow keys from scrolling the page while playing
-        if (this.state === 'MAZE_PLAY' || this.state === 'QUESTION') {
-            if (['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight'].includes(e.key)) {
-                e.preventDefault();
-            }
-        }
-
         // Joker shortcut
         if ((e.key === 'j' || e.key === 'J') && this.state === 'QUESTION') {
             e.preventDefault();
             this._useJoker();
         }
-
-        // Also process movement immediately on keydown (handles single key presses)
-        if (this.state === 'MAZE_PLAY') {
-            this._processMovement();
-        }
     },
 
     _onKeyUp(e) {
-        delete this.keysDown[e.key];
-    },
-
-    _startMovementLoop() {
-        if (this.moveInterval) clearInterval(this.moveInterval);
-        this.moveInterval = setInterval(() => {
-            if (this.state !== 'MAZE_PLAY') return;
-            this._processMovement();
-        }, 50); // ~20 FPS for movement
-    },
-
-    _stopMovementLoop() {
-        if (this.moveInterval) {
-            clearInterval(this.moveInterval);
-            this.moveInterval = null;
-        }
-    },
-
-    _processMovement() {
-        let dx = 0;
-        let dy = 0;
-
-        // Standard screen coordinates: left = negative x, right = positive x
-        if (this.keysDown['ArrowLeft'] || this.keysDown['a'] || this.keysDown['A']) dx -= 1;
-        if (this.keysDown['ArrowRight'] || this.keysDown['d'] || this.keysDown['D']) dx += 1;
-        if (this.keysDown['ArrowUp'] || this.keysDown['w'] || this.keysDown['W']) dy -= 1;
-        if (this.keysDown['ArrowDown'] || this.keysDown['s'] || this.keysDown['S']) dy += 1;
-
-        if (dx === 0 && dy === 0) return;
-
-        const door = MazeRenderer.movePlayer(dx, dy);
-        if (door) {
-            // Player hit a closed door -> show a question
-            AudioManager.play('knock');
-            this._showQuestion(door);
-        }
+        // no-op
     },
 
     // ================================================================
@@ -525,11 +481,37 @@ const Game = {
 
         this.currentQuestion = question;
 
+        // Category image mapping (category id -> asset prefix)
+        const catImages = {
+            1: 'animate_history',
+            2: 'animate_geography',
+            3: 'animate_litrature',
+            4: 'animate_arts',
+            5: 'animate_science',
+            6: 'animate_sports',
+            7: 'animate_character',
+            8: 'animate_religion',
+            9: 'animate_invents',
+        };
+
         // Set category name in title bar
         const catName = question.category
             ? (ArabicUtil.categoryNames[question.category] || ArabicUtil.strings.gameTitle)
             : ArabicUtil.strings.gameTitle;
         this.els.questionCategory.textContent = catName;
+
+        // Set category image
+        const catPrefix = question.category ? catImages[question.category] : null;
+        if (catPrefix) {
+            this.els.questionCatImg.src = `assets/categories/${catPrefix}.png`;
+            this.els.questionCatImg.style.display = '';
+        } else {
+            // Pick a random category image
+            const randomCat = Object.values(catImages);
+            const pick = randomCat[Math.floor(Math.random() * randomCat.length)];
+            this.els.questionCatImg.src = `assets/categories/${pick}.png`;
+            this.els.questionCatImg.style.display = '';
+        }
 
         // Set question text
         this.els.questionText.textContent = question.question;
@@ -689,7 +671,6 @@ const Game = {
     _endGame() {
         this.state = 'GAME_OVER';
         this._stopTimer();
-        this._stopMovementLoop();
         MazeRenderer.stopLoop();
 
         // Hide question overlay if showing
@@ -779,9 +760,7 @@ const Game = {
 
     _fullCleanup() {
         this._stopTimer();
-        this._stopMovementLoop();
         MazeRenderer.stopLoop();
-        this.keysDown = {};
         this.currentQuestion = null;
         this.currentDoor = null;
         this.questionAnswered = false;

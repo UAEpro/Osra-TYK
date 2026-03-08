@@ -22,41 +22,26 @@ const MazeRenderer = {
     width: 640,
     height: 440,
 
-    // Original maze image dimensions (626x347)
     ORIG_W: 626,
     ORIG_H: 347,
 
-    // Loaded images
     bgImage: null,
-    playerSprites: { a: [], b: [] },
     doorClosedImg: null,
     doorOpenImg: null,
 
-    // Rendering offsets to letterbox the maze and center it
-    drawX: 0,
-    drawY: 0,
-    drawW: 640,
-    drawH: 440,
-    scale: 1,
-
-    // Player state (normalized 0-1 within the maze image area)
-    player: {
-        x: 0.5,
-        y: 0.88,
-        dir: 'a',
-        frame: 0,
-        moving: false,
-    },
+    drawX: 0, drawY: 0, drawW: 640, drawH: 440, scale: 1,
 
     // Current player index (0 or 1) — set by game.js
     currentPlayerIndex: 0,
 
-    // Doors — placed at meaningful positions on the maze
+    // Doors
     doors: [],
+
+    // Door animations
+    _doorAnims: [], // { door, type:'open'|'crack', frame, startTime }
 
     // Animation
     animFrameId: null,
-    spritesLoaded: false,
     bgLoaded: false,
 
     async init(canvas) {
@@ -68,9 +53,12 @@ const MazeRenderer = {
         this._onResize = () => this._resizeCanvas();
         window.addEventListener('resize', this._onResize);
 
+        // Click handler for doors
+        this._onClick = (e) => this._handleClick(e);
+        this.canvas.addEventListener('click', this._onClick);
+
         await Promise.allSettled([
             this._loadBackground(),
-            this._loadPlayerSprites(),
             this._loadDoorSprites(),
         ]);
 
@@ -91,7 +79,6 @@ const MazeRenderer = {
     _calcDrawRect() {
         const imgAspect = this.ORIG_W / this.ORIG_H;
         const canvasAspect = this.width / this.height;
-
         if (canvasAspect > imgAspect) {
             this.drawH = this.height;
             this.drawW = this.height * imgAspect;
@@ -106,33 +93,44 @@ const MazeRenderer = {
         this.scale = this.drawW / this.ORIG_W;
     },
 
-    // Convert normalized (0-1) position to canvas pixels
     _toCanvas(nx, ny) {
-        return {
-            x: this.drawX + nx * this.drawW,
-            y: this.drawY + ny * this.drawH,
-        };
+        return { x: this.drawX + nx * this.drawW, y: this.drawY + ny * this.drawH };
     },
 
-    // Convert canvas pixels to normalized (0-1)
-    _toNorm(cx, cy) {
-        return {
-            x: (cx - this.drawX) / this.drawW,
-            y: (cy - this.drawY) / this.drawH,
-        };
+    /* ------ Click handling ------ */
+
+    // onDoorClick callback — set by game.js
+    onDoorClick: null,
+
+    _handleClick(e) {
+        if (!this.onDoorClick) return;
+        const rect = this.canvas.getBoundingClientRect();
+        const cx = e.clientX - rect.left;
+        const cy = e.clientY - rect.top;
+
+        // Check if click is on a closed door
+        for (const door of this.doors) {
+            if (door.open || door.cracked) continue;
+            const pos = this._toCanvas(door.nx, door.ny);
+            const w = door.nw * this.drawW;
+            const h = door.nh * this.drawH;
+            if (cx >= pos.x - w/2 && cx <= pos.x + w/2 &&
+                cy >= pos.y - h/2 && cy <= pos.y + h/2) {
+                this.onDoorClick(door);
+                return;
+            }
+        }
     },
 
     /* ------ Door Generation ------ */
 
     _generateDoors() {
-        // Place doors at grid positions across the maze
-        // The maze image has corridors — we place doors at intersections
         const cols = 5;
         const rows = 4;
         const xPad = 0.1;
         const yPad = 0.08;
         const xRange = 1 - 2 * xPad;
-        const yRange = 0.75 - yPad; // Leave bottom for player start
+        const yRange = 0.82 - yPad;
 
         this.doors = [];
         let id = 1;
@@ -142,14 +140,11 @@ const MazeRenderer = {
                 const ny = yPad + (r / (rows - 1)) * yRange;
                 this.doors.push({
                     id: id++,
-                    nx: nx,       // normalized x
-                    ny: ny,       // normalized y
-                    nw: 0.04,     // normalized width
-                    nh: 0.1,      // normalized height
+                    nx, ny,
+                    nw: 0.045,
+                    nh: 0.12,
                     open: false,
                     cracked: false,
-                    cracking: false,
-                    crackFrame: 0,
                 });
             }
         }
@@ -161,45 +156,19 @@ const MazeRenderer = {
         try {
             this.bgImage = await this._loadImage('assets/maze/maze_maze11.png');
             this.bgLoaded = true;
-        } catch (e) {
-            console.warn('MazeRenderer: Could not load maze background.', e);
-        }
-    },
-
-    async _loadPlayerSprites() {
-        const prefix = 'boy';
-        const totalFrames = 15;
-        try {
-            const aPromises = [];
-            const bPromises = [];
-            for (let i = 1; i <= totalFrames; i++) {
-                aPromises.push(this._loadImage(`assets/sprites/chdoors_${prefix}a${i}m1.png`));
-                bPromises.push(this._loadImage(`assets/sprites/chdoors_${prefix}b${i}m1.png`));
-            }
-            const aResults = await Promise.allSettled(aPromises);
-            const bResults = await Promise.allSettled(bPromises);
-            this.playerSprites.a = aResults.map(r => r.status === 'fulfilled' ? r.value : null).filter(Boolean);
-            this.playerSprites.b = bResults.map(r => r.status === 'fulfilled' ? r.value : null).filter(Boolean);
-            this.spritesLoaded = this.playerSprites.a.length > 0;
-        } catch (e) {
-            console.warn('MazeRenderer: Player sprites failed to load.', e);
-        }
+        } catch (e) { console.warn('MazeRenderer: bg failed', e); }
     },
 
     async _loadDoorSprites() {
-        try {
-            this.doorClosedImg = await this._loadImage('assets/sprites/chdoors_cdoor1m1.png');
-        } catch (e) { /* fallback to drawn doors */ }
-        try {
-            this.doorOpenImg = await this._loadImage('assets/sprites/chdoors_odoor1m1.png');
-        } catch (e) { /* fallback */ }
+        try { this.doorClosedImg = await this._loadImage('assets/sprites/chdoors_cdoor1m1.png'); } catch (e) {}
+        try { this.doorOpenImg = await this._loadImage('assets/sprites/chdoors_odoor1m1.png'); } catch (e) {}
     },
 
     _loadImage(src) {
         return new Promise((resolve, reject) => {
             const img = new Image();
             img.onload = () => resolve(img);
-            img.onerror = () => reject(new Error(`Failed to load: ${src}`));
+            img.onerror = () => reject(new Error(`Failed: ${src}`));
             img.src = src;
         });
     },
@@ -221,28 +190,22 @@ const MazeRenderer = {
             this.animFrameId = null;
         }
         if (this._onResize) window.removeEventListener('resize', this._onResize);
+        if (this._onClick) this.canvas.removeEventListener('click', this._onClick);
     },
 
     render() {
         const ctx = this.ctx;
         if (!ctx) return;
 
-        // Clear
         ctx.fillStyle = '#0f172a';
         ctx.fillRect(0, 0, this.width, this.height);
 
-        // Maze background
         if (this.bgLoaded && this.bgImage) {
             ctx.drawImage(this.bgImage, this.drawX, this.drawY, this.drawW, this.drawH);
         }
 
-        // Doors
         this._renderDoors(ctx);
-
-        // Player
-        this._renderPlayer(ctx);
-
-        // Turn indicator on canvas
+        this._renderAnims(ctx);
         this._renderTurnIndicator(ctx);
     },
 
@@ -253,19 +216,26 @@ const MazeRenderer = {
             const h = door.nh * this.drawH;
 
             if (door.open) {
-                // Open door — green glow
                 if (this.doorOpenImg) {
-                    ctx.globalAlpha = 0.85;
+                    ctx.globalAlpha = 0.9;
                     ctx.drawImage(this.doorOpenImg, pos.x - w/2, pos.y - h/2, w, h);
                     ctx.globalAlpha = 1;
                 } else {
-                    ctx.fillStyle = 'rgba(34, 197, 94, 0.6)';
+                    ctx.fillStyle = 'rgba(34, 197, 94, 0.5)';
                     ctx.beginPath();
                     ctx.roundRect(pos.x - w/2, pos.y - h/2, w, h, 4);
                     ctx.fill();
+                    // Checkmark
+                    ctx.strokeStyle = '#fff';
+                    ctx.lineWidth = 3;
+                    ctx.beginPath();
+                    ctx.moveTo(pos.x - w/5, pos.y);
+                    ctx.lineTo(pos.x, pos.y + h/6);
+                    ctx.lineTo(pos.x + w/4, pos.y - h/6);
+                    ctx.stroke();
+                    ctx.lineWidth = 1;
                 }
             } else if (door.cracked) {
-                // Cracked door — red X
                 ctx.fillStyle = 'rgba(239, 68, 68, 0.5)';
                 ctx.beginPath();
                 ctx.roundRect(pos.x - w/2, pos.y - h/2, w, h, 4);
@@ -280,11 +250,10 @@ const MazeRenderer = {
                 ctx.stroke();
                 ctx.lineWidth = 1;
             } else {
-                // Closed door — visible and clickable
+                // Closed door — interactive
                 if (this.doorClosedImg) {
                     ctx.drawImage(this.doorClosedImg, pos.x - w/2, pos.y - h/2, w, h);
                 } else {
-                    // Fallback: draw a door shape
                     ctx.fillStyle = '#92400e';
                     ctx.beginPath();
                     ctx.roundRect(pos.x - w/2, pos.y - h/2, w, h, 4);
@@ -293,129 +262,94 @@ const MazeRenderer = {
                     ctx.lineWidth = 2;
                     ctx.stroke();
                     ctx.lineWidth = 1;
-                    // Doorknob
                     ctx.fillStyle = '#fbbf24';
                     ctx.beginPath();
                     ctx.arc(pos.x + w/5, pos.y, 3 * this.scale, 0, Math.PI * 2);
                     ctx.fill();
                 }
+                // Hover glow cursor hint
+                this.canvas.style.cursor = 'pointer';
             }
         }
     },
 
-    _renderPlayer(ctx) {
-        const p = this.player;
-        const pos = this._toCanvas(p.x, p.y);
-        const sprites = this.playerSprites[p.dir];
+    _renderAnims(ctx) {
+        const now = Date.now();
+        this._doorAnims = this._doorAnims.filter(a => {
+            const elapsed = now - a.startTime;
+            if (elapsed > 1200) return false; // Animation done
 
-        const spriteH = Math.round(40 * this.scale);
-        const spriteW = Math.round(24 * this.scale);
+            const pos = this._toCanvas(a.door.nx, a.door.ny);
+            const w = a.door.nw * this.drawW;
+            const h = a.door.nh * this.drawH;
+            const progress = Math.min(elapsed / 1200, 1);
 
-        if (sprites && sprites.length > 0) {
-            const frame = sprites[p.frame % sprites.length];
-            ctx.drawImage(frame, pos.x - spriteW / 2, pos.y - spriteH, spriteW, spriteH);
-        } else {
-            // Fallback character
-            const color = this.currentPlayerIndex === 0 ? '#3b82f6' : '#ef4444';
-            ctx.fillStyle = color;
-            ctx.fillRect(pos.x - spriteW / 2, pos.y - spriteH, spriteW, spriteH);
-            ctx.beginPath();
-            ctx.arc(pos.x, pos.y - spriteH - 4 * this.scale, 6 * this.scale, 0, Math.PI * 2);
-            ctx.fill();
-        }
-
-        // Player indicator ring (blue for P1, red for P2)
-        const ringColor = this.currentPlayerIndex === 0 ? '#3b82f6' : '#ef4444';
-        ctx.strokeStyle = ringColor;
-        ctx.lineWidth = 2;
-        ctx.beginPath();
-        ctx.ellipse(pos.x, pos.y + 2, spriteW / 2 + 3, 4 * this.scale, 0, 0, Math.PI * 2);
-        ctx.stroke();
-        ctx.lineWidth = 1;
+            if (a.type === 'open') {
+                // Green expanding ring
+                ctx.strokeStyle = `rgba(34, 197, 94, ${1 - progress})`;
+                ctx.lineWidth = 3;
+                ctx.beginPath();
+                ctx.arc(pos.x, pos.y, (w/2 + 20) * progress, 0, Math.PI * 2);
+                ctx.stroke();
+                ctx.lineWidth = 1;
+            } else {
+                // Red shake / crack effect
+                const shake = Math.sin(elapsed / 30) * (5 * (1 - progress));
+                ctx.fillStyle = `rgba(239, 68, 68, ${0.6 * (1 - progress)})`;
+                ctx.beginPath();
+                ctx.roundRect(pos.x - w/2 + shake, pos.y - h/2, w, h, 4);
+                ctx.fill();
+            }
+            return true;
+        });
     },
 
     _renderTurnIndicator(ctx) {
-        // Show current player name at top of canvas
         const label = this.currentPlayerIndex === 0 ? 'دور اللاعب الأول' : 'دور اللاعب الثاني';
         const color = this.currentPlayerIndex === 0 ? '#3b82f6' : '#ef4444';
 
         ctx.save();
-        ctx.font = `bold ${Math.round(16 * this.scale)}px Tajawal, Tahoma, sans-serif`;
+        const fontSize = Math.max(14, Math.round(16 * this.scale));
+        ctx.font = `bold ${fontSize}px Tajawal, Tahoma, sans-serif`;
         ctx.textAlign = 'center';
         ctx.textBaseline = 'top';
 
-        // Background pill
         const metrics = ctx.measureText(label);
         const px = this.width / 2;
         const py = 8;
         const pw = metrics.width + 24;
-        const ph = 28 * this.scale;
+        const ph = fontSize + 12;
         ctx.fillStyle = 'rgba(0,0,0,0.7)';
         ctx.beginPath();
         ctx.roundRect(px - pw/2, py, pw, ph, ph/2);
         ctx.fill();
 
-        // Text
         ctx.fillStyle = color;
-        ctx.fillText(label, px, py + 5);
+        ctx.fillText(label, px, py + 6);
         ctx.restore();
-    },
-
-    /* ------ Player Movement ------ */
-
-    movePlayer(dx, dy) {
-        const p = this.player;
-        const step = 0.006;
-
-        if (dx > 0) p.dir = 'b';
-        if (dx < 0) p.dir = 'a';
-
-        const newX = p.x + dx * step;
-        const newY = p.y + dy * step;
-
-        // Bounds
-        if (newX < 0.03 || newX > 0.97) return null;
-        if (newY < 0.05 || newY > 0.95) return null;
-
-        // Check collision with closed doors
-        for (const door of this.doors) {
-            if (door.open || door.cracked) continue;
-            const dHalfW = door.nw / 2 + 0.015;
-            const dHalfH = door.nh / 2 + 0.015;
-            if (Math.abs(newX - door.nx) < dHalfW && Math.abs(newY - door.ny) < dHalfH) {
-                // Collision — return the door for a question
-                return door;
-            }
-        }
-
-        p.x = newX;
-        p.y = newY;
-        p.moving = true;
-        p.frame = (p.frame + 1) % 15;
-
-        return null;
     },
 
     /* ------ Door Actions ------ */
 
     openDoor(door) {
         door.open = true;
+        this._doorAnims.push({ door, type: 'open', startTime: Date.now() });
     },
 
     showCrack(door) {
         door.cracked = true;
+        this._doorAnims.push({ door, type: 'crack', startTime: Date.now() });
     },
+
+    // Unused but kept for API compat
+    movePlayer() { return null; },
 
     /* ------ Reset ------ */
 
     reset() {
         this._resizeCanvas();
-        this.player.x = 0.5;
-        this.player.y = 0.88;
-        this.player.dir = 'a';
-        this.player.frame = 0;
-        this.player.moving = false;
         this.currentPlayerIndex = 0;
+        this._doorAnims = [];
         this._generateDoors();
     },
 };
