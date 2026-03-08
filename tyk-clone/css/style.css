@@ -341,6 +341,7 @@ body {
     display: flex;
     align-items: center;
     gap: 10px;
+    transition: opacity 0.3s, transform 0.3s;
 }
 
 .hud-player1 {

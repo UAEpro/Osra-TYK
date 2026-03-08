@@ -412,9 +412,13 @@ const Game = {
         const p1El = document.querySelector('.hud-player1');
         const p2El = document.querySelector('.hud-player2');
         if (p1El && p2El) {
-            p1El.style.opacity = this.currentPlayer === 0 ? '1' : '0.5';
-            p2El.style.opacity = this.currentPlayer === 1 ? '1' : '0.5';
+            p1El.style.opacity = this.currentPlayer === 0 ? '1' : '0.4';
+            p2El.style.opacity = this.currentPlayer === 1 ? '1' : '0.4';
+            p1El.style.transform = this.currentPlayer === 0 ? 'scale(1.05)' : 'scale(1)';
+            p2El.style.transform = this.currentPlayer === 1 ? 'scale(1.05)' : 'scale(1)';
         }
+        // Tell maze renderer which player is active (for color coding)
+        MazeRenderer.currentPlayerIndex = this.currentPlayer;
     },
 
     // ================================================================

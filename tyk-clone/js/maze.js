@@ -1,3 +1,21 @@
+// roundRect polyfill for older browsers
+if (!CanvasRenderingContext2D.prototype.roundRect) {
+    CanvasRenderingContext2D.prototype.roundRect = function(x, y, w, h, r) {
+        if (typeof r === 'number') r = [r, r, r, r];
+        const [tl, tr, br, bl] = r;
+        this.moveTo(x + tl, y);
+        this.lineTo(x + w - tr, y);
+        this.quadraticCurveTo(x + w, y, x + w, y + tr);
+        this.lineTo(x + w, y + h - br);
+        this.quadraticCurveTo(x + w, y + h, x + w - br, y + h);
+        this.lineTo(x + bl, y + h);
+        this.quadraticCurveTo(x, y + h, x, y + h - bl);
+        this.lineTo(x, y + tl);
+        this.quadraticCurveTo(x, y, x + tl, y);
+        this.closePath();
+    };
+}
+
 const MazeRenderer = {
     canvas: null,
     ctx: null,
@@ -11,6 +29,8 @@ const MazeRenderer = {
     // Loaded images
     bgImage: null,
     playerSprites: { a: [], b: [] },
+    doorClosedImg: null,
+    doorOpenImg: null,
 
     // Rendering offsets to letterbox the maze and center it
     drawX: 0,
@@ -19,21 +39,19 @@ const MazeRenderer = {
     drawH: 440,
     scale: 1,
 
-    // Player state
+    // Player state (normalized 0-1 within the maze image area)
     player: {
-        x: 0.7,   // normalized 0-1 position within the maze
-        y: 0.85,
+        x: 0.5,
+        y: 0.88,
         dir: 'a',
         frame: 0,
         moving: false,
     },
 
-    // Step counter — triggers question every N steps
-    stepCount: 0,
-    stepsPerQuestion: 12,
-    nextDoorId: 1,
+    // Current player index (0 or 1) — set by game.js
+    currentPlayerIndex: 0,
 
-    // Door tracking (virtual — just for scoring)
+    // Doors — placed at meaningful positions on the maze
     doors: [],
 
     // Animation
@@ -53,8 +71,10 @@ const MazeRenderer = {
         await Promise.allSettled([
             this._loadBackground(),
             this._loadPlayerSprites(),
+            this._loadDoorSprites(),
         ]);
 
+        this._generateDoors();
         this._startLoop();
     },
 
@@ -69,18 +89,15 @@ const MazeRenderer = {
     },
 
     _calcDrawRect() {
-        // Fit maze image to canvas preserving aspect ratio
         const imgAspect = this.ORIG_W / this.ORIG_H;
         const canvasAspect = this.width / this.height;
 
         if (canvasAspect > imgAspect) {
-            // Canvas is wider — fit to height
             this.drawH = this.height;
             this.drawW = this.height * imgAspect;
             this.drawX = (this.width - this.drawW) / 2;
             this.drawY = 0;
         } else {
-            // Canvas is taller — fit to width
             this.drawW = this.width;
             this.drawH = this.width / imgAspect;
             this.drawX = 0;
@@ -97,6 +114,47 @@ const MazeRenderer = {
         };
     },
 
+    // Convert canvas pixels to normalized (0-1)
+    _toNorm(cx, cy) {
+        return {
+            x: (cx - this.drawX) / this.drawW,
+            y: (cy - this.drawY) / this.drawH,
+        };
+    },
+
+    /* ------ Door Generation ------ */
+
+    _generateDoors() {
+        // Place doors at grid positions across the maze
+        // The maze image has corridors — we place doors at intersections
+        const cols = 5;
+        const rows = 4;
+        const xPad = 0.1;
+        const yPad = 0.08;
+        const xRange = 1 - 2 * xPad;
+        const yRange = 0.75 - yPad; // Leave bottom for player start
+
+        this.doors = [];
+        let id = 1;
+        for (let r = 0; r < rows; r++) {
+            for (let c = 0; c < cols; c++) {
+                const nx = xPad + (c / (cols - 1)) * xRange;
+                const ny = yPad + (r / (rows - 1)) * yRange;
+                this.doors.push({
+                    id: id++,
+                    nx: nx,       // normalized x
+                    ny: ny,       // normalized y
+                    nw: 0.04,     // normalized width
+                    nh: 0.1,      // normalized height
+                    open: false,
+                    cracked: false,
+                    cracking: false,
+                    crackFrame: 0,
+                });
+            }
+        }
+    },
+
     /* ------ Asset Loading ------ */
 
     async _loadBackground() {
@@ -111,7 +169,6 @@ const MazeRenderer = {
     async _loadPlayerSprites() {
         const prefix = 'boy';
         const totalFrames = 15;
-
         try {
             const aPromises = [];
             const bPromises = [];
@@ -127,6 +184,15 @@ const MazeRenderer = {
         } catch (e) {
             console.warn('MazeRenderer: Player sprites failed to load.', e);
         }
+    },
+
+    async _loadDoorSprites() {
+        try {
+            this.doorClosedImg = await this._loadImage('assets/sprites/chdoors_cdoor1m1.png');
+        } catch (e) { /* fallback to drawn doors */ }
+        try {
+            this.doorOpenImg = await this._loadImage('assets/sprites/chdoors_odoor1m1.png');
+        } catch (e) { /* fallback */ }
     },
 
     _loadImage(src) {
@@ -154,24 +220,87 @@ const MazeRenderer = {
             cancelAnimationFrame(this.animFrameId);
             this.animFrameId = null;
         }
-        window.removeEventListener('resize', this._onResize);
+        if (this._onResize) window.removeEventListener('resize', this._onResize);
     },
 
     render() {
         const ctx = this.ctx;
         if (!ctx) return;
 
-        // Clear entire canvas
+        // Clear
         ctx.fillStyle = '#0f172a';
         ctx.fillRect(0, 0, this.width, this.height);
 
-        // Draw maze background (letterboxed)
+        // Maze background
         if (this.bgLoaded && this.bgImage) {
             ctx.drawImage(this.bgImage, this.drawX, this.drawY, this.drawW, this.drawH);
         }
 
-        // Draw player
+        // Doors
+        this._renderDoors(ctx);
+
+        // Player
         this._renderPlayer(ctx);
+
+        // Turn indicator on canvas
+        this._renderTurnIndicator(ctx);
+    },
+
+    _renderDoors(ctx) {
+        for (const door of this.doors) {
+            const pos = this._toCanvas(door.nx, door.ny);
+            const w = door.nw * this.drawW;
+            const h = door.nh * this.drawH;
+
+            if (door.open) {
+                // Open door — green glow
+                if (this.doorOpenImg) {
+                    ctx.globalAlpha = 0.85;
+                    ctx.drawImage(this.doorOpenImg, pos.x - w/2, pos.y - h/2, w, h);
+                    ctx.globalAlpha = 1;
+                } else {
+                    ctx.fillStyle = 'rgba(34, 197, 94, 0.6)';
+                    ctx.beginPath();
+                    ctx.roundRect(pos.x - w/2, pos.y - h/2, w, h, 4);
+                    ctx.fill();
+                }
+            } else if (door.cracked) {
+                // Cracked door — red X
+                ctx.fillStyle = 'rgba(239, 68, 68, 0.5)';
+                ctx.beginPath();
+                ctx.roundRect(pos.x - w/2, pos.y - h/2, w, h, 4);
+                ctx.fill();
+                ctx.strokeStyle = '#fff';
+                ctx.lineWidth = 2;
+                ctx.beginPath();
+                ctx.moveTo(pos.x - w/3, pos.y - h/3);
+                ctx.lineTo(pos.x + w/3, pos.y + h/3);
+                ctx.moveTo(pos.x + w/3, pos.y - h/3);
+                ctx.lineTo(pos.x - w/3, pos.y + h/3);
+                ctx.stroke();
+                ctx.lineWidth = 1;
+            } else {
+                // Closed door — visible and clickable
+                if (this.doorClosedImg) {
+                    ctx.drawImage(this.doorClosedImg, pos.x - w/2, pos.y - h/2, w, h);
+                } else {
+                    // Fallback: draw a door shape
+                    ctx.fillStyle = '#92400e';
+                    ctx.beginPath();
+                    ctx.roundRect(pos.x - w/2, pos.y - h/2, w, h, 4);
+                    ctx.fill();
+                    ctx.strokeStyle = '#fbbf24';
+                    ctx.lineWidth = 2;
+                    ctx.stroke();
+                    ctx.lineWidth = 1;
+                    // Doorknob
+                    ctx.fillStyle = '#fbbf24';
+                    ctx.beginPath();
+                    ctx.arc(pos.x + w/5, pos.y, 3 * this.scale, 0, Math.PI * 2);
+                    ctx.fill();
+                }
+            }
+        }
     },
 
     _renderPlayer(ctx) {
@@ -179,38 +308,64 @@ const MazeRenderer = {
         const pos = this._toCanvas(p.x, p.y);
         const sprites = this.playerSprites[p.dir];
 
-        // Scale sprite size to maze
         const spriteH = Math.round(40 * this.scale);
         const spriteW = Math.round(24 * this.scale);
 
         if (sprites && sprites.length > 0) {
             const frame = sprites[p.frame % sprites.length];
-            ctx.drawImage(
-                frame,
-                pos.x - spriteW / 2,
-                pos.y - spriteH,
-                spriteW,
-                spriteH
-            );
+            ctx.drawImage(frame, pos.x - spriteW / 2, pos.y - spriteH, spriteW, spriteH);
         } else {
-            // Fallback: colored rectangle
-            ctx.fillStyle = '#3b82f6';
+            // Fallback character
+            const color = this.currentPlayerIndex === 0 ? '#3b82f6' : '#ef4444';
+            ctx.fillStyle = color;
             ctx.fillRect(pos.x - spriteW / 2, pos.y - spriteH, spriteW, spriteH);
-            // Head
             ctx.beginPath();
-            ctx.arc(pos.x, pos.y - spriteH - 4, 6 * this.scale, 0, Math.PI * 2);
+            ctx.arc(pos.x, pos.y - spriteH - 4 * this.scale, 6 * this.scale, 0, Math.PI * 2);
             ctx.fill();
         }
+
+        // Player indicator ring (blue for P1, red for P2)
+        const ringColor = this.currentPlayerIndex === 0 ? '#3b82f6' : '#ef4444';
+        ctx.strokeStyle = ringColor;
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.ellipse(pos.x, pos.y + 2, spriteW / 2 + 3, 4 * this.scale, 0, 0, Math.PI * 2);
+        ctx.stroke();
+        ctx.lineWidth = 1;
+    },
+
+    _renderTurnIndicator(ctx) {
+        // Show current player name at top of canvas
+        const label = this.currentPlayerIndex === 0 ? 'دور اللاعب الأول' : 'دور اللاعب الثاني';
+        const color = this.currentPlayerIndex === 0 ? '#3b82f6' : '#ef4444';
+
+        ctx.save();
+        ctx.font = `bold ${Math.round(16 * this.scale)}px Tajawal, Tahoma, sans-serif`;
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'top';
+
+        // Background pill
+        const metrics = ctx.measureText(label);
+        const px = this.width / 2;
+        const py = 8;
+        const pw = metrics.width + 24;
+        const ph = 28 * this.scale;
+        ctx.fillStyle = 'rgba(0,0,0,0.7)';
+        ctx.beginPath();
+        ctx.roundRect(px - pw/2, py, pw, ph, ph/2);
+        ctx.fill();
+
+        // Text
+        ctx.fillStyle = color;
+        ctx.fillText(label, px, py + 5);
+        ctx.restore();
     },
 
     /* ------ Player Movement ------ */
 
-    /**
-     * Move the player. Returns a virtual door object when enough steps have been taken.
-     */
     movePlayer(dx, dy) {
         const p = this.player;
-        const step = 0.008; // normalized step size
+        const step = 0.006;
 
         if (dx > 0) p.dir = 'b';
         if (dx < 0) p.dir = 'a';
@@ -218,29 +373,30 @@ const MazeRenderer = {
         const newX = p.x + dx * step;
         const newY = p.y + dy * step;
 
-        // Keep player within maze bounds (with some padding)
-        if (newX < 0.02 || newX > 0.98) return null;
-        if (newY < 0.05 || newY > 0.98) return null;
+        // Bounds
+        if (newX < 0.03 || newX > 0.97) return null;
+        if (newY < 0.05 || newY > 0.95) return null;
+
+        // Check collision with closed doors
+        for (const door of this.doors) {
+            if (door.open || door.cracked) continue;
+            const dHalfW = door.nw / 2 + 0.015;
+            const dHalfH = door.nh / 2 + 0.015;
+            if (Math.abs(newX - door.nx) < dHalfW && Math.abs(newY - door.ny) < dHalfH) {
+                // Collision — return the door for a question
+                return door;
+            }
+        }
 
         p.x = newX;
         p.y = newY;
         p.moving = true;
         p.frame = (p.frame + 1) % 15;
 
-        // Count steps and trigger question
-        this.stepCount++;
-        if (this.stepCount >= this.stepsPerQuestion) {
-            this.stepCount = 0;
-            const door = { id: this.nextDoorId, x: 0, y: 0, w: 0, h: 0, open: false, cracked: false };
-            this.doors.push(door);
-            this.nextDoorId++;
-            return door;
-        }
-
         return null;
     },
 
-    /* ------ Door Actions (no-op visually, just state) ------ */
+    /* ------ Door Actions ------ */
 
     openDoor(door) {
         door.open = true;
@@ -254,13 +410,12 @@ const MazeRenderer = {
 
     reset() {
         this._resizeCanvas();
-        this.player.x = 0.7;
-        this.player.y = 0.85;
+        this.player.x = 0.5;
+        this.player.y = 0.88;
         this.player.dir = 'a';
         this.player.frame = 0;
         this.player.moving = false;
-        this.stepCount = 0;
-        this.nextDoorId = 1;
-        this.doors = [];
+        this.currentPlayerIndex = 0;
+        this._generateDoors();
     },
 };
