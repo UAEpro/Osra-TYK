@@ -156,15 +156,21 @@
         <div id="screen-maze" class="screen">
             <canvas id="maze-canvas" width="640" height="440"></canvas>
             <div id="hud-bar" class="hud-bar">
-                <div class="hud-player hud-player1">
+                <div class="hud-section hud-player hud-player1">
                     <span class="hud-label">اللاعب الأول</span>
                     <span id="score-p1" class="hud-score">0</span>
                 </div>
-                <div class="hud-timer">
-                    <span class="hud-label">الوقت</span>
-                    <span id="timer-display" class="hud-time">0:00</span>
+                <div class="hud-section hud-center">
+                    <div class="hud-item">
+                        <span class="hud-label">الوقت الكلي</span>
+                        <span id="timer-display" class="hud-time">0:00</span>
+                    </div>
+                    <div class="hud-item">
+                        <span class="hud-label">عدد النقاط</span>
+                        <span id="total-points" class="hud-points">0</span>
+                    </div>
                 </div>
-                <div class="hud-player hud-player2">
+                <div class="hud-section hud-player hud-player2">
                     <span class="hud-label">اللاعب الثاني</span>
                     <span id="score-p2" class="hud-score">0</span>
                 </div>

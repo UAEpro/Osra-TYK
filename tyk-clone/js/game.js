@@ -410,6 +410,9 @@ const Game = {
     _updateHud() {
         this.els.scoreP1.textContent = this.players[0].score;
         this.els.scoreP2.textContent = this.players[1].score;
+        const totalPts = this.players[0].score + this.players[1].score;
+        const totalPtsEl = document.getElementById('total-points');
+        if (totalPtsEl) totalPtsEl.textContent = totalPts;
         this._updateTimerDisplay();
     },
 
@@ -580,8 +583,9 @@ const Game = {
         });
 
         if (isCorrect) {
-            // Correct answer
-            AudioManager.play('pass');
+            // Correct answer — play category-specific sound or generic
+            const catSnd = category ? `cat${category}_right` : 'pass';
+            AudioManager.play(AudioManager.buffers[catSnd] ? catSnd : 'pass');
             this.els.questionFeedback.textContent = ArabicUtil.strings.correct;
             this.els.questionFeedback.className = 'question-feedback correct';
 
@@ -595,9 +599,10 @@ const Game = {
             MazeRenderer.openDoor(this.currentDoor);
             AudioManager.play('dopen');
         } else {
-            // Wrong answer
+            // Wrong answer — play category-specific sound or generic
             clickedBtn.classList.add('wrong');
-            AudioManager.play('mslam');
+            const catSndW = category ? `cat${category}_wrong` : 'mslam';
+            AudioManager.play(AudioManager.buffers[catSndW] ? catSndW : 'mslam');
             this.els.questionFeedback.textContent = ArabicUtil.strings.wrong;
             this.els.questionFeedback.className = 'question-feedback wrong';
 

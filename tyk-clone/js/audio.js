@@ -15,6 +15,17 @@ const AudioManager = {
         click:  'click.wav',
         logo:   'to.wav',
         evm:    'evm.wav',
+        // Per-category right/wrong sounds (topch{cat}1=right, topch{cat}2=wrong)
+        cat1_right: 'topch11.wav', cat1_wrong: 'topch12.wav',
+        cat2_right: 'topch21.wav', cat2_wrong: 'topch22.wav',
+        cat3_right: 'topch31.wav', cat3_wrong: 'topch32.wav',
+        cat4_right: 'topch41.wav', cat4_wrong: 'topch42.wav',
+        cat5_right: 'topch51.wav', cat5_wrong: 'topch52.wav',
+        cat6_right: 'topch61.wav', cat6_wrong: 'topch62.wav',
+        cat7_right: 'topch71.wav', cat7_wrong: 'topch72.wav',
+        cat8_right: 'topch81.wav', cat8_wrong: 'topch82.wav',
+        cat9_right: 'topch91.wav', cat9_wrong: 'topch92.wav',
+        cat10_right: 'topch101.wav', cat10_wrong: 'topch102.wav',
     },
 
     async init() {
