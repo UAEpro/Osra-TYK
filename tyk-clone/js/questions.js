@@ -33,10 +33,10 @@ const QuestionManager = {
      */
     async init() {
         const files = [
-            'data/mcl1.json',
-            'data/mcl2.json',
-            'data/tfl1.json',
-            'data/tfl2.json',
+            'data/questions_mcl1.json',
+            'data/questions_mcl2.json',
+            'data/questions_tfl1.json',
+            'data/questions_tfl2.json',
         ];
 
         const loadPromises = files.map(async (file) => {
@@ -47,7 +47,10 @@ const QuestionManager = {
                     return [];
                 }
                 const data = await response.json();
-                return Array.isArray(data) ? data : [];
+                // Handle both array format and { questions: [...] } wrapper
+                if (Array.isArray(data)) return data;
+                if (data && Array.isArray(data.questions)) return data.questions;
+                return [];
             } catch (e) {
                 console.warn(`QuestionManager: Could not load ${file}.`, e);
                 return [];

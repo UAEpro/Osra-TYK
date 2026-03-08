@@ -482,7 +482,8 @@ const Game = {
         // Decide question type: alternate between mcl and tfl, or randomize
         const type = Math.random() < 0.5 ? 'mcl' : 'tfl';
         const level = this.settings.level;
-        const cats = this.settings.categories.length > 0 ? this.settings.categories : null;
+        // Questions may not have category field — pass null to skip category filtering
+        const cats = null;
 
         // Try to get a question of the chosen type; fall back to the other type
         let question = QuestionManager.getQuestion(level, type, cats);

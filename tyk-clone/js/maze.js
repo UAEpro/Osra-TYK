@@ -155,17 +155,37 @@ const MazeRenderer = {
             }
             const data = await response.json();
             if (Array.isArray(data.doors)) {
-                this.doors = data.doors.map((d) => ({
-                    ...d,
-                    open: false,
-                    cracked: false,
-                    crackFrame: 0,
-                    cracking: false,
-                }));
+                // Parse door data from extracted values arrays
+                // Each door has: values[0]=record_count, then 7-value records:
+                // [record_id, x, y, w, h, type, padding]
+                this.doors = data.doors.map((d, idx) => {
+                    const v = d.values || [];
+                    // Use first record's position (indices 2-5: x, y, w, h)
+                    // Scale coordinates to fit 640x440 canvas
+                    const rawX = v[2] || 0;
+                    const rawY = v[3] || 0;
+                    const rawW = v[4] || 32;
+                    const rawH = v[5] || 48;
+                    return {
+                        id: idx + 1,
+                        name: d.name,
+                        x: Math.min(rawX, this.width - rawW),
+                        y: Math.min(rawY, this.height - rawH),
+                        w: Math.max(rawW, 20),
+                        h: Math.max(rawH, 30),
+                        category: 0,
+                        open: false,
+                        cracked: false,
+                        crackFrame: 0,
+                        cracking: false,
+                    };
+                });
             }
-            if (data.playerStart) {
-                this.player.x = data.playerStart.x;
-                this.player.y = data.playerStart.y;
+            // Set player start from ini data
+            if (data.ini && data.ini.values) {
+                const ini = data.ini.values;
+                this.player.x = ini[2] || 320;
+                this.player.y = ini[3] || 220;
             }
             this.layoutLoaded = true;
         } catch (e) {
@@ -252,8 +272,11 @@ const MazeRenderer = {
     _renderDoors(ctx) {
         for (const door of this.doors) {
             if (door.open) {
-                // Draw open door sprite
-                const sprite = this.doorSprites.open[door.id - 1];
+                // Draw open door sprite (cycle through available sprites)
+                const openSprites = this.doorSprites.open.filter(Boolean);
+                const sprite = openSprites.length > 0
+                    ? openSprites[(door.id - 1) % openSprites.length]
+                    : null;
                 if (sprite) {
                     ctx.drawImage(sprite, door.x, door.y, door.w, door.h);
                 } else {
@@ -261,8 +284,11 @@ const MazeRenderer = {
                     ctx.fillRect(door.x, door.y, door.w, door.h);
                 }
             } else if (!door.cracked) {
-                // Draw closed door sprite
-                const sprite = this.doorSprites.closed[door.id - 1];
+                // Draw closed door sprite (cycle through available sprites)
+                const closedSprites = this.doorSprites.closed.filter(Boolean);
+                const sprite = closedSprites.length > 0
+                    ? closedSprites[(door.id - 1) % closedSprites.length]
+                    : null;
                 if (sprite) {
                     ctx.drawImage(sprite, door.x, door.y, door.w, door.h);
                 } else {
