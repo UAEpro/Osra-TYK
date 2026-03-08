@@ -92,6 +92,8 @@ const Game = {
             tossResult: document.getElementById('toss-result'),
             tossHand1: document.getElementById('toss-hand1'),
             tossHand2: document.getElementById('toss-hand2'),
+            btnToss: document.getElementById('btn-toss'),
+            btnTossContinue: document.getElementById('btn-toss-continue'),
 
             // Maze HUD
             mazeCanvas: document.getElementById('maze-canvas'),
@@ -150,6 +152,15 @@ const Game = {
             AudioManager.play('click');
             this._readSettings();
             this._enterCoinToss();
+        });
+
+        // --- Coin Toss ---
+        this.els.btnToss.addEventListener('click', () => {
+            this._flipCoin();
+        });
+        this.els.btnTossContinue.addEventListener('click', () => {
+            AudioManager.play('click');
+            this._enterMaze();
         });
 
         // --- Question: Joker button ---
@@ -294,28 +305,24 @@ const Game = {
         this._resetPlayers();
 
         // Clear previous result
-        this.els.tossResult.textContent = '';
+        this.els.tossResult.textContent = 'اضغط لقلب العملة';
 
-        // Animate the hands briefly
-        this.els.tossHand1.classList.remove('toss-animate');
-        this.els.tossHand2.classList.remove('toss-animate');
+        // Show flip button, hide continue button
+        this.els.btnToss.style.display = '';
+        this.els.btnTossContinue.style.display = 'none';
+    },
 
+    _flipCoin() {
         // Randomly select who goes first
         this.currentPlayer = Math.random() < 0.5 ? 0 : 1;
 
-        // Show result after a brief delay
-        setTimeout(() => {
-            const winner = this.players[this.currentPlayer].name;
-            this.els.tossResult.textContent = winner + ' يبدأ أولاً';
-            AudioManager.play('click');
+        const winner = this.players[this.currentPlayer].name;
+        this.els.tossResult.textContent = winner + ' يبدأ أولاً';
+        AudioManager.play('click');
 
-            // Auto-advance to maze after 1.5 seconds
-            setTimeout(() => {
-                if (this.state === 'COIN_TOSS') {
-                    this._enterMaze();
-                }
-            }, 1500);
-        }, 800);
+        // Hide flip button, show continue button
+        this.els.btnToss.style.display = 'none';
+        this.els.btnTossContinue.style.display = '';
     },
 
     _resetPlayers() {

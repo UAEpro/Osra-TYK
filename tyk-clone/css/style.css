@@ -1,6 +1,6 @@
 /* ==========================================================================
-   TYK Clone - Win 3.1 Faithful CSS
-   1994 Sakhr Software "Test Your Knowledge" (اختبر معلوماتك)
+   TYK Clone — Modern Fullscreen UI (2026)
+   "Test Your Knowledge" (اختبر معلوماتك) — Sakhr Software 1994
    ========================================================================== */
 
 /* ---------- Reset & Base ---------- */
@@ -10,104 +10,44 @@
     box-sizing: border-box;
 }
 
+:root {
+    --bg: #0f172a;
+    --surface: #1e293b;
+    --surface2: #334155;
+    --border: #475569;
+    --text: #f1f5f9;
+    --text-muted: #94a3b8;
+    --accent: #3b82f6;
+    --accent-dark: #1d4ed8;
+    --success: #22c55e;
+    --danger: #ef4444;
+    --gold: #f59e0b;
+    --radius: 12px;
+    --radius-sm: 8px;
+}
+
 body {
-    background: #008080;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 100vh;
-    font-family: 'Tahoma', 'Arial', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Tajawal', 'Segoe UI', 'Tahoma', 'Arial', sans-serif;
     direction: rtl;
+    min-height: 100vh;
     overflow: hidden;
 }
 
 /* ---------- Game Container ---------- */
 #game-container {
-    width: 640px;
-    height: 480px;
-    background: #C0C0C0;
-    border: 2px outset #C0C0C0;
+    width: 100vw;
+    height: 100vh;
     position: relative;
     overflow: hidden;
-    box-shadow: 1px 1px 0 #000;
-}
-
-/* ---------- Win 3.1 Window ---------- */
-.win-window {
-    background: #C0C0C0;
-    border: 2px outset #C0C0C0;
-    box-shadow: 1px 1px 0 #000;
-    display: flex;
-    flex-direction: column;
-}
-
-.win-titlebar {
-    background: #000080;
-    color: #FFFFFF;
-    font-size: 12px;
-    font-weight: bold;
-    padding: 2px 4px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    user-select: none;
-    flex-shrink: 0;
-}
-
-.win-body {
-    padding: 8px;
-    flex: 1;
-    overflow-y: auto;
-}
-
-/* ---------- Win 3.1 Button ---------- */
-.win-btn {
-    background: #C0C0C0;
-    border: 2px outset #C0C0C0;
-    color: #000000;
-    font-family: 'Tahoma', 'Arial', sans-serif;
-    font-size: 12px;
-    padding: 2px 8px;
-    cursor: pointer;
-    user-select: none;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 4px;
-    min-height: 22px;
-}
-
-.win-btn:active,
-.win-btn.selected {
-    border-style: inset;
-}
-
-.win-btn:focus {
-    outline: 1px dotted #000;
-    outline-offset: -3px;
-}
-
-.btn-large {
-    font-size: 14px;
-    font-weight: bold;
-    padding: 4px 20px;
-    min-height: 28px;
-}
-
-/* ---------- Win 3.1 Sunken ---------- */
-.win-sunken {
-    border: 2px inset #C0C0C0;
-    background: #FFFFFF;
-    padding: 4px;
+    background: var(--bg);
 }
 
 /* ---------- Screen System ---------- */
 .screen {
     position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
+    inset: 0;
     display: none;
     justify-content: center;
     align-items: center;
@@ -118,96 +58,205 @@ body {
 }
 
 .screen.overlay {
-    background: rgba(0, 0, 0, 0.5);
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(4px);
     z-index: 10;
+}
+
+/* ---------- Common Card/Window ---------- */
+.win-window {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.win-titlebar {
+    background: linear-gradient(135deg, var(--accent-dark), var(--accent));
+    color: #fff;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    user-select: none;
+    flex-shrink: 0;
+}
+
+.win-body {
+    padding: 20px;
+    flex: 1;
+    overflow-y: auto;
+}
+
+/* ---------- Buttons ---------- */
+.win-btn {
+    background: var(--surface2);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    color: var(--text);
+    font-family: inherit;
+    font-size: 14px;
+    padding: 8px 16px;
+    cursor: pointer;
+    user-select: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-height: 36px;
+    transition: all 0.15s ease;
+}
+
+.win-btn:hover {
+    background: var(--border);
+    border-color: var(--accent);
+}
+
+.win-btn.selected {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+}
+
+.win-btn:active {
+    transform: scale(0.97);
+}
+
+.win-btn:disabled {
+    opacity: 0.5;
+    cursor: default;
+    transform: none;
+}
+
+.btn-large {
+    font-size: 18px;
+    font-weight: 700;
+    padding: 12px 32px;
+    min-height: 48px;
+    border-radius: var(--radius);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--accent-dark), var(--accent));
+    border-color: var(--accent);
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, var(--accent), #60a5fa);
+}
+
+/* ---------- Sunken ---------- */
+.win-sunken {
+    background: rgba(0, 0, 0, 0.3);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 12px;
 }
 
 /* ---------- Logo Screen ---------- */
 .logo-window {
-    width: 400px;
+    width: min(500px, 90vw);
+    text-align: center;
 }
 
 .logo-body {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 16px;
-    padding: 16px;
+    gap: 24px;
+    padding: 40px 20px;
 }
 
 .logo-image {
     image-rendering: pixelated;
-    max-width: 100%;
+    max-width: 300px;
     height: auto;
+    border-radius: var(--radius-sm);
 }
 
 /* ---------- Settings Screen ---------- */
 .settings-window {
-    width: 620px;
-    max-height: 460px;
+    width: min(700px, 95vw);
+    max-height: 90vh;
 }
 
 .settings-body {
     display: flex;
     flex-direction: column;
-    gap: 6px;
-    padding: 6px;
+    gap: 16px;
+    padding: 24px;
 }
 
 .settings-row {
     display: flex;
     align-items: center;
-    gap: 8px;
-    border-bottom: 1px solid #808080;
-    padding-bottom: 4px;
+    gap: 16px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
 }
 
 .settings-row:last-of-type {
     border-bottom: none;
+    padding-bottom: 0;
 }
 
 .settings-icon {
-    width: 28px;
-    height: 28px;
+    width: 40px;
+    height: 40px;
     flex-shrink: 0;
     display: flex;
     align-items: center;
     justify-content: center;
+    background: var(--surface2);
+    border-radius: var(--radius-sm);
 }
 
 .settings-icon img {
     image-rendering: pixelated;
-    max-width: 24px;
-    max-height: 24px;
+    max-width: 28px;
+    max-height: 28px;
 }
 
 .settings-label {
-    font-size: 11px;
-    font-weight: bold;
-    width: 80px;
+    font-size: 15px;
+    font-weight: 700;
+    width: 110px;
     flex-shrink: 0;
     text-align: right;
+    color: var(--text);
 }
 
 .settings-options {
     display: flex;
     flex-wrap: wrap;
-    gap: 4px;
+    gap: 8px;
     flex: 1;
 }
 
 .categories-grid {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
-    gap: 3px;
+    gap: 8px;
+}
+
+@media (max-width: 600px) {
+    .categories-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
 }
 
 .cat-btn {
     flex-direction: column;
-    font-size: 9px;
-    padding: 2px 3px;
-    min-height: 40px;
-    min-width: 50px;
+    font-size: 12px;
+    padding: 8px 4px;
+    min-height: 48px;
+    min-width: 60px;
 }
 
 .cat-btn img {
@@ -217,290 +266,319 @@ body {
 }
 
 .opt-btn {
-    font-size: 11px;
-    padding: 2px 10px;
+    font-size: 14px;
+    padding: 6px 14px;
 }
 
 .settings-actions {
     display: flex;
     justify-content: center;
-    padding-top: 6px;
+    padding-top: 8px;
 }
 
 /* ---------- Coin Toss Screen ---------- */
 .toss-window {
-    width: 300px;
+    width: min(420px, 90vw);
 }
 
 .toss-body {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 16px;
-    padding: 16px;
+    gap: 24px;
+    padding: 32px 20px;
 }
 
 .toss-area {
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 32px;
+    gap: 40px;
     min-height: 100px;
 }
 
 .toss-hand {
     image-rendering: pixelated;
-    width: 64px;
-    height: 64px;
+    width: 80px;
+    height: 80px;
+    border-radius: var(--radius-sm);
 }
 
 .toss-result {
-    font-size: 14px;
-    font-weight: bold;
+    font-size: 20px;
+    font-weight: 700;
     text-align: center;
-    min-height: 20px;
+    min-height: 28px;
+    color: var(--gold);
 }
 
 /* ---------- Maze Screen ---------- */
+#screen-maze {
+    flex-direction: column;
+    background: var(--bg);
+}
+
 #maze-canvas {
-    image-rendering: pixelated;
     display: block;
+    flex: 1;
+    width: 100%;
+    object-fit: contain;
 }
 
 .hud-bar {
     width: 100%;
-    height: 40px;
-    background: #C0C0C0;
-    border-top: 2px inset #C0C0C0;
+    height: 56px;
+    background: var(--surface);
+    border-top: 1px solid var(--border);
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 0 8px;
+    padding: 0 24px;
+    flex-shrink: 0;
 }
 
 .hud-player {
     display: flex;
     align-items: center;
-    gap: 6px;
+    gap: 10px;
 }
 
 .hud-player1 {
-    color: #0000FF;
+    color: var(--accent);
 }
 
 .hud-player2 {
-    color: #FF0000;
+    color: var(--danger);
 }
 
 .hud-label {
-    font-size: 11px;
-    font-weight: bold;
+    font-size: 14px;
+    font-weight: 600;
 }
 
 .hud-score {
-    font-size: 16px;
-    font-weight: bold;
-    border: 2px inset #C0C0C0;
-    background: #FFFFFF;
-    padding: 0 8px;
-    min-width: 40px;
+    font-size: 22px;
+    font-weight: 800;
+    background: rgba(0,0,0,0.3);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 2px 14px;
+    min-width: 50px;
     text-align: center;
 }
 
 .hud-timer {
     display: flex;
     align-items: center;
-    gap: 6px;
+    gap: 8px;
 }
 
 .hud-time {
-    font-size: 16px;
-    font-weight: bold;
-    border: 2px inset #C0C0C0;
-    background: #FFFFFF;
-    padding: 0 8px;
-    min-width: 60px;
+    font-size: 24px;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    background: rgba(0,0,0,0.3);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 2px 14px;
+    min-width: 80px;
     text-align: center;
-    color: #000;
+    color: var(--gold);
 }
 
 /* ---------- Question Screen (Overlay) ---------- */
 .question-window {
-    width: 500px;
-    max-height: 380px;
+    width: min(600px, 95vw);
+    max-height: 85vh;
 }
 
 .question-body {
     display: flex;
     flex-direction: column;
-    gap: 12px;
-    padding: 12px;
+    gap: 16px;
+    padding: 24px;
 }
 
 .question-text {
-    font-size: 14px;
-    line-height: 1.6;
+    font-size: 18px;
+    line-height: 1.8;
     min-height: 60px;
-    padding: 8px;
+    padding: 16px;
     text-align: right;
 }
 
 .answer-buttons {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 6px;
+    gap: 10px;
+}
+
+@media (max-width: 500px) {
+    .answer-buttons {
+        grid-template-columns: 1fr;
+    }
 }
 
 .answer-buttons .win-btn {
-    font-size: 13px;
-    padding: 6px 12px;
-    min-height: 32px;
+    font-size: 15px;
+    padding: 12px 16px;
+    min-height: 44px;
     text-align: right;
     justify-content: flex-start;
 }
 
 .answer-buttons .win-btn.correct {
-    background: #00AA00;
-    color: #FFFFFF;
+    background: var(--success) !important;
+    border-color: var(--success) !important;
+    color: #fff !important;
 }
 
 .answer-buttons .win-btn.wrong {
-    background: #AA0000;
-    color: #FFFFFF;
+    background: var(--danger) !important;
+    border-color: var(--danger) !important;
+    color: #fff !important;
 }
 
 .btn-joker {
-    padding: 0 2px;
-    min-height: 18px;
-    border: 1px outset #C0C0C0;
+    padding: 2px 8px;
+    min-height: 28px;
+    border-radius: 6px;
+    background: var(--gold);
+    border-color: var(--gold);
+    color: #000;
+}
+
+.btn-joker:hover {
+    background: #fbbf24;
 }
 
 .btn-joker img {
     image-rendering: pixelated;
-    width: 14px;
-    height: 14px;
+    width: 16px;
+    height: 16px;
 }
 
 .question-feedback {
     text-align: center;
-    font-size: 14px;
-    font-weight: bold;
-    min-height: 20px;
+    font-size: 16px;
+    font-weight: 700;
+    min-height: 24px;
 }
 
 .question-feedback.correct {
-    color: #00AA00;
+    color: var(--success);
 }
 
 .question-feedback.wrong {
-    color: #AA0000;
+    color: var(--danger);
 }
 
 /* ---------- Game Over Screen ---------- */
 .gameover-window {
-    width: 400px;
+    width: min(480px, 90vw);
 }
 
 .gameover-body {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 12px;
-    padding: 16px;
+    gap: 20px;
+    padding: 32px 20px;
 }
 
 .gameover-title {
-    font-size: 16px;
-    font-weight: bold;
+    font-size: 22px;
+    font-weight: 800;
 }
 
 .gameover-scores {
     display: flex;
     justify-content: space-around;
     width: 100%;
-    gap: 16px;
+    gap: 24px;
 }
 
 .gameover-player {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 4px;
+    gap: 8px;
 }
 
 .gameover-label {
-    font-size: 12px;
-    font-weight: bold;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-muted);
 }
 
 .gameover-score {
-    font-size: 24px;
-    font-weight: bold;
-    border: 2px inset #C0C0C0;
-    background: #FFFFFF;
-    padding: 4px 16px;
-    min-width: 60px;
+    font-size: 36px;
+    font-weight: 800;
+    background: rgba(0,0,0,0.3);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 8px 24px;
+    min-width: 80px;
     text-align: center;
 }
 
 .gameover-winner {
-    font-size: 14px;
-    font-weight: bold;
-    color: #000080;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--gold);
     text-align: center;
 }
 
 /* ---------- Evaluation Screen ---------- */
 .eval-window {
-    width: 560px;
-    max-height: 440px;
+    width: min(640px, 95vw);
+    max-height: 90vh;
 }
 
 .eval-body {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 8px;
-    padding: 8px;
+    gap: 16px;
+    padding: 20px;
 }
 
 .eval-table {
     width: 100%;
     border-collapse: collapse;
-    font-size: 11px;
+    font-size: 14px;
 }
 
 .eval-table th,
 .eval-table td {
-    border: 1px solid #808080;
-    padding: 3px 6px;
+    border: 1px solid var(--border);
+    padding: 8px 12px;
     text-align: center;
 }
 
 .eval-table th {
-    background: #000080;
-    color: #FFFFFF;
-    font-weight: bold;
+    background: var(--accent-dark);
+    color: #fff;
+    font-weight: 700;
 }
 
 .eval-table td {
-    background: #FFFFFF;
+    background: var(--surface2);
 }
 
 .eval-images {
     display: flex;
     justify-content: center;
-    gap: 8px;
+    gap: 12px;
     flex-wrap: wrap;
 }
 
 .eval-images img {
     image-rendering: pixelated;
-    width: 48px;
-    height: 48px;
+    width: 56px;
+    height: 56px;
+    border-radius: var(--radius-sm);
 }
 
-/* ---------- Retro Sprite Rendering ---------- */
-img {
-    image-rendering: pixelated;
-}
+/* ---------- Google Font fallback ---------- */
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap');
