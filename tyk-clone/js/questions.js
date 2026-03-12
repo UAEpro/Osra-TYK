@@ -10,18 +10,19 @@ const QuestionManager = {
 
     /**
      * Category metadata: id, Arabic name, English name.
-     * IDs 1-9 matching the original Sakhr categories.
+     * IDs 1-10 matching the original Sakhr category order.
      */
     categories: [
         { id: 1, nameAr: 'تاريخ',     nameEn: 'History' },
         { id: 2, nameAr: 'جغرافيا',   nameEn: 'Geography' },
         { id: 3, nameAr: 'أدب',       nameEn: 'Literature' },
-        { id: 4, nameAr: 'فنون',      nameEn: 'Arts' },
-        { id: 5, nameAr: 'علوم',      nameEn: 'Science' },
-        { id: 6, nameAr: 'رياضة',     nameEn: 'Sports' },
-        { id: 7, nameAr: 'شخصيات',   nameEn: 'Characters' },
-        { id: 8, nameAr: 'دين',       nameEn: 'Religion' },
-        { id: 9, nameAr: 'اختراعات', nameEn: 'Inventions' },
+        { id: 4, nameAr: 'رياضة',     nameEn: 'Sports' },
+        { id: 5, nameAr: 'فنون',      nameEn: 'Arts' },
+        { id: 6, nameAr: 'شخصيات',    nameEn: 'Characters' },
+        { id: 7, nameAr: 'علوم',      nameEn: 'Science' },
+        { id: 8, nameAr: 'معلومات عامة', nameEn: 'General Knowledge' },
+        { id: 9, nameAr: 'دين',       nameEn: 'Religion' },
+        { id: 10, nameAr: 'اختراعات', nameEn: 'Inventions' },
     ],
 
     /**
@@ -68,6 +69,7 @@ const QuestionManager = {
             questions.forEach((q) => {
                 q._type = isMcl ? 'mcl' : 'tfl';
                 q._level = level;
+                q.category = Number.isInteger(q.category) && q.category > 0 ? q.category : 10;
                 // Ensure each question has a unique id
                 if (q.id == null) {
                     q.id = `${q._type}_${level}_${Math.random().toString(36).slice(2, 8)}`;

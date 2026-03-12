@@ -153,10 +153,15 @@ def extract_mcl(dll_path: Path) -> list[dict[str, Any]]:
     parser = NEParser(dll_path)
     resources = parser.get_resources("QUESTION")
     questions = []
+    previous_category = 10
 
     for res in resources:
         data = res.data
-        # Byte 2 is a category index (not used in output)
+        category = data[2] if len(data) > 2 else 0
+        if category <= 0:
+            category = previous_category
+        else:
+            previous_category = category
         raw_fields = split_fields(data[3:])
         question_text, answers = _merge_mcl_fields(raw_fields)
 
@@ -164,6 +169,7 @@ def extract_mcl(dll_path: Path) -> list[dict[str, Any]]:
             {
                 "id": res.resource_name,
                 "source": dll_path.name,
+                "category": category,
                 "question": question_text.strip(),
                 "answers": [a.strip() for a in answers],
                 "correct": 1,  # correct answer is always the first one
@@ -178,9 +184,15 @@ def extract_tfl(dll_path: Path) -> list[dict[str, Any]]:
     parser = NEParser(dll_path)
     resources = parser.get_resources("QUESTION")
     questions = []
+    previous_category = 10
 
     for res in resources:
         data = res.data
+        category = data[2] if len(data) > 2 else 0
+        if category <= 0:
+            category = previous_category
+        else:
+            previous_category = category
         raw_fields = split_fields(data[3:])
         question_text, answer_text = _merge_tfl_fields(raw_fields)
 
@@ -198,6 +210,7 @@ def extract_tfl(dll_path: Path) -> list[dict[str, Any]]:
             {
                 "id": res.resource_name,
                 "source": dll_path.name,
+                "category": category,
                 "question": question_text.strip(),
                 "answers": ["\u0635\u0648\u0627\u0628", "\u062E\u0637\u0623"],  # صواب، خطأ
                 "correct": correct,

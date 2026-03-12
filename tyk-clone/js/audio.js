@@ -3,6 +3,8 @@ const AudioManager = {
     buffers: {},
     enabled: true,
     loaded: false,
+    activeSources: new Set(),
+    initPromise: null,
 
     // Map logical names to WAV filenames
     soundFiles: {
@@ -13,9 +15,10 @@ const AudioManager = {
         pass:   'pass.wav',
         knock:  'knock.wav',
         click:  'click.wav',
-        logo:   'to.wav',
+        logo:   'logo.wav',
+        to:     'to.wav',
         evm:    'evm.wav',
-        // Per-category right/wrong sounds (topch{cat}1=right, topch{cat}2=wrong)
+        // Original game loads these by the TOPCH%d%d resource naming pattern.
         cat1_right: 'topch11.wav', cat1_wrong: 'topch12.wav',
         cat2_right: 'topch21.wav', cat2_wrong: 'topch22.wav',
         cat3_right: 'topch31.wav', cat3_wrong: 'topch32.wav',
@@ -29,33 +32,44 @@ const AudioManager = {
     },
 
     async init() {
-        try {
-            this.ctx = new (window.AudioContext || window.webkitAudioContext)();
-        } catch (e) {
-            console.warn('AudioManager: Web Audio API not available.', e);
-            return;
-        }
+        if (this.loaded) return;
+        if (this.initPromise) return this.initPromise;
 
-        const basePath = 'assets/audio/';
-        const loadPromises = Object.entries(this.soundFiles).map(
-            async ([name, file]) => {
-                try {
-                    const response = await fetch(basePath + file);
-                    if (!response.ok) {
-                        console.warn(`AudioManager: Failed to fetch ${file} (${response.status})`);
-                        return;
-                    }
-                    const arrayBuffer = await response.arrayBuffer();
-                    this.buffers[name] = await this.ctx.decodeAudioData(arrayBuffer);
-                } catch (e) {
-                    console.warn(`AudioManager: Could not load sound "${name}" (${file}).`, e);
-                }
+        this.initPromise = (async () => {
+            try {
+                this.ctx = new (window.AudioContext || window.webkitAudioContext)();
+            } catch (e) {
+                console.warn('AudioManager: Web Audio API not available.', e);
+                return;
             }
-        );
 
-        await Promise.allSettled(loadPromises);
-        this.loaded = true;
-        console.log('AudioManager: Loaded sounds:', Object.keys(this.buffers).join(', '));
+            const basePath = 'assets/audio/';
+            const loadPromises = Object.entries(this.soundFiles).map(
+                async ([name, file]) => {
+                    try {
+                        const response = await fetch(basePath + file);
+                        if (!response.ok) {
+                            console.warn(`AudioManager: Failed to fetch ${file} (${response.status})`);
+                            return;
+                        }
+                        const arrayBuffer = await response.arrayBuffer();
+                        this.buffers[name] = await this.ctx.decodeAudioData(arrayBuffer);
+                    } catch (e) {
+                        console.warn(`AudioManager: Could not load sound "${name}" (${file}).`, e);
+                    }
+                }
+            );
+
+            await Promise.allSettled(loadPromises);
+            this.loaded = true;
+            console.log('AudioManager: Loaded sounds:', Object.keys(this.buffers).join(', '));
+        })().finally(() => {
+            if (!this.loaded) {
+                this.initPromise = null;
+            }
+        });
+
+        return this.initPromise;
     },
 
     /**
@@ -88,10 +102,16 @@ const AudioManager = {
             const source = this.ctx.createBufferSource();
             source.buffer = this.buffers[name];
             source.connect(this.ctx.destination);
+            source.onended = () => {
+                this.activeSources.delete(source);
+            };
+            this.activeSources.add(source);
             source.start(0);
+            return source;
         } catch (e) {
             console.warn(`AudioManager: Error playing "${name}".`, e);
         }
+        return null;
     },
 
     /**
@@ -109,5 +129,16 @@ const AudioManager = {
      */
     setEnabled(on) {
         this.enabled = !!on;
+    },
+
+    stopAll() {
+        this.activeSources.forEach((source) => {
+            try {
+                source.stop();
+            } catch (e) {
+                // Ignore sources that already ended.
+            }
+        });
+        this.activeSources.clear();
     },
 };

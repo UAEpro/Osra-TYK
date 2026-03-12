@@ -3,12 +3,13 @@ const ArabicUtil = {
         1: 'تاريخ',
         2: 'جغرافيا',
         3: 'أدب',
-        4: 'فنون',
-        5: 'علوم',
-        6: 'رياضة',
-        7: 'شخصيات',
-        8: 'دين',
-        9: 'اختراعات',
+        4: 'رياضة',
+        5: 'فنون',
+        6: 'شخصيات',
+        7: 'علوم',
+        8: 'معلومات عامة',
+        9: 'دين',
+        10: 'اختراعات',
     },
 
     strings: {
@@ -22,15 +23,18 @@ const ArabicUtil = {
         startGame: 'ابدأ اللعبة',
         player1: 'اللاعب الأول',
         player2: 'اللاعب الثاني',
+        playerStuck: 'لا توجد أبواب متاحة',
         score: 'النتيجة',
         time: 'الوقت',
         correct: 'إجابة صحيحة',
         wrong: 'إجابة خاطئة',
+        moved: 'تم عبور الباب',
         gameOver: 'انتهت اللعبة',
         results: 'النتائج',
         playAgain: 'لعب مرة أخرى',
         coinToss: 'القرعة',
         joker: 'جوكر',
+        generalKnowledge: 'معلومات عامة',
         true_: 'صح',
         false_: 'خطأ',
         level1: 'المستوى الأول',
@@ -44,5 +48,9 @@ const ArabicUtil = {
         const m = Math.floor(seconds / 60);
         const s = seconds % 60;
         return `${m}:${s.toString().padStart(2, '0')}`;
+    },
+
+    toArabicDigits(value) {
+        return String(value).replace(/\d/g, (digit) => '٠١٢٣٤٥٦٧٨٩'[Number(digit)]);
     },
 };

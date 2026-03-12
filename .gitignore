@@ -1,1 +1,14 @@
 tools/__pycache__/
+tools/*.pyc
+
+# Original media and extracted game binaries stay local only.
+Family_Programs2.iso
+Family_Programs2/
+TYK/
+
+# Local browser/test artifacts.
+tyk-clone/test-results/
+tyk-clone/tmp_*.png
+tyk-clone/tmp_*.jpg
+tyk-clone/tmp_*.jpeg
+tyk-clone/tmp_*.webp

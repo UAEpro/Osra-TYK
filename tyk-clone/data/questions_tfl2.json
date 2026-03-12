@@ -6,6 +6,7 @@
     {
       "id": "ID_B1",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "أول من شيد سور الصين العظيم هو هوانج",
       "answers": [
         "صواب",
@@ -16,6 +17,7 @@
     {
       "id": "ID_B2",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "أنشىء حلف شمال الأطلنطي في عام 1945م",
       "answers": [
         "صواب",
@@ -26,6 +28,7 @@
     {
       "id": "ID_B3",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "وصل الفاتحون المسلمون إلى سويسرا",
       "answers": [
         "صواب",
@@ -36,6 +39,7 @@
     {
       "id": "ID_B4",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "قامت مصر بثورة ضد الإنجليز سنة 1809م",
       "answers": [
         "صواب",
@@ -46,6 +50,7 @@
     {
       "id": "ID_B5",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "أول عاصمة في التاريخ هي طيبة",
       "answers": [
         "صواب",
@@ -56,6 +61,7 @@
     {
       "id": "ID_B6",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "عندما تأسست الولايات المتحدة الأمريكية كان عدد ولاياتها ( 9 ) ولايات",
       "answers": [
         "صواب",
@@ -66,6 +72,7 @@
     {
       "id": "ID_B7",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "تأسست المجموعة الأوربية المشتركة في عام 1957م",
       "answers": [
         "صواب",
@@ -76,6 +83,7 @@
     {
       "id": "ID_B8",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "أول من عرف زراعة التبغ الهنود الحمر",
       "answers": [
         "صواب",
@@ -86,6 +94,7 @@
     {
       "id": "ID_B9",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "مكث العرب في فرنسا (4) قرون",
       "answers": [
         "صواب",
@@ -96,6 +105,7 @@
     {
       "id": "ID_B10",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "شريعة حمورابي أقدم شريعة في التاريخ",
       "answers": [
         "صواب",
@@ -106,6 +116,7 @@
     {
       "id": "ID_B11",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "الدولة الوحيدة التي لم يولد بها أحد عام 1983م هي الفاتيكان",
       "answers": [
         "صواب",
@@ -116,6 +127,7 @@
     {
       "id": "ID_B12",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "يعتبر أمنحوتب أول طبيب عرفه التاريخ",
       "answers": [
         "صواب",
@@ -126,6 +138,7 @@
     {
       "id": "ID_B13",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "قامت الحرب بسبب كرة القدم بين السلفادور  والهندوراس",
       "answers": [
         "صواب",
@@ -136,6 +149,7 @@
     {
       "id": "ID_B14",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "ميدوم هو اسم هرم موجود بالجيزة في مصر",
       "answers": [
         "صواب",
@@ -146,6 +160,7 @@
     {
       "id": "ID_B15",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "أضخم مكتبة في العالم مكتبة الإسكندرية",
       "answers": [
         "صواب",
@@ -156,6 +171,7 @@
     {
       "id": "ID_B16",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "كان عمر المجاهد عمر المختار حين قاد الثورة ضد  الاستعمار 50 عامًا",
       "answers": [
         "صواب",
@@ -166,6 +182,7 @@
     {
       "id": "ID_B17",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "أول من قسم الأسبوع إلى سبعة أيام هم البابليون",
       "answers": [
         "صواب",
@@ -176,6 +193,7 @@
     {
       "id": "ID_B18",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "أبا هي الجزيرة السودانية التي بدأت فيها دعوة  المهدي",
       "answers": [
         "صواب",
@@ -186,6 +204,7 @@
     {
       "id": "ID_B19",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "يعتبر الأزهر أول جامعة مصرية بالمعنى الحديث",
       "answers": [
         "صواب",
@@ -196,6 +215,7 @@
     {
       "id": "ID_B20",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "احتل الفرنسيون الفلبين حتى عام 1946م",
       "answers": [
         "صواب",
@@ -206,6 +226,7 @@
     {
       "id": "ID_B21",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "أقيم سد جبل الأولياء على النيل الأبيض بالسودان",
       "answers": [
         "صواب",
@@ -216,6 +237,7 @@
     {
       "id": "ID_B22",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "الإمبراطور المغولي الذي بنى مقبرة تاج محل هو  شاه جيهان",
       "answers": [
         "صواب",
@@ -226,6 +248,7 @@
     {
       "id": "ID_B23",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "خطيب الثورة العرابية هو أحمد عرابي",
       "answers": [
         "صواب",
@@ -236,6 +259,7 @@
     {
       "id": "ID_B24",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "تم اكتشاف القطب الشمالي عام 1909م",
       "answers": [
         "صواب",
@@ -246,6 +270,7 @@
     {
       "id": "ID_B25",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "روزفلت هو رئيس أمريكا الذي أمر بإلقاء القنبلة الذرية على اليابان أثناء الحرب العالمية الثانية",
       "answers": [
         "صواب",
@@ -256,6 +281,7 @@
     {
       "id": "ID_B26",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "آخر خليفة عثماني هو السلطان عبد الحميد",
       "answers": [
         "صواب",
@@ -266,6 +292,7 @@
     {
       "id": "ID_B27",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "أسقطت الخلافة الإسلامية في مارس 1934م",
       "answers": [
         "صواب",
@@ -276,6 +303,7 @@
     {
       "id": "ID_B28",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "أنشئت قبة الصخرة عام 691م",
       "answers": [
         "صواب",
@@ -286,6 +314,7 @@
     {
       "id": "ID_B29",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "انتهت الحرب الأهلية الأمريكية عام 1865م",
       "answers": [
         "صواب",
@@ -296,6 +325,7 @@
     {
       "id": "ID_B30",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "بلغ عدد خلفاء الدولة العباسية 45 خليفة",
       "answers": [
         "صواب",
@@ -306,6 +336,7 @@
     {
       "id": "ID_B31",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "بلغ عدد خلفاء الدولة الأموية 14 خليفة",
       "answers": [
         "صواب",
@@ -316,6 +347,7 @@
     {
       "id": "ID_B32",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "الاسم الذي أطلقه العرب على جزر المالديف هو  جزر القمر",
       "answers": [
         "صواب",
@@ -326,6 +358,7 @@
     {
       "id": "ID_B33",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "لويس التاسع هو قائد الحملة الصليبية السابعة",
       "answers": [
         "صواب",
@@ -336,6 +369,7 @@
     {
       "id": "ID_B34",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "نفذ اليهود مذبحة دير ياسين في أهل فلسطين عام 1948م",
       "answers": [
         "صواب",
@@ -346,6 +380,7 @@
     {
       "id": "ID_B35",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "حكمت الملكة فيكتوريا بريطانيا 64سنة",
       "answers": [
         "صواب",
@@ -356,6 +391,7 @@
     {
       "id": "ID_B36",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "بلد المليون شهيد هي الجزائر",
       "answers": [
         "صواب",
@@ -366,6 +402,7 @@
     {
       "id": "ID_B37",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "أنشئت منظمة اليونسكو عام 1964م",
       "answers": [
         "صواب",
@@ -376,6 +413,7 @@
     {
       "id": "ID_B38",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "صاحب لقب بحر الجود هو عبد الملك بن مروان",
       "answers": [
         "صواب",
@@ -386,6 +424,7 @@
     {
       "id": "ID_B39",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "عدد الشبابيك في قبة الصخرة 20 شباكًا",
       "answers": [
         "صواب",
@@ -396,6 +435,7 @@
     {
       "id": "ID_B40",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "استقلت باكستان في عام 1940 م",
       "answers": [
         "صواب",
@@ -406,6 +446,7 @@
     {
       "id": "ID_B41",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "رمز الإله أوزريس عند الفراعنة هو الخنفس",
       "answers": [
         "صواب",
@@ -416,6 +457,7 @@
     {
       "id": "ID_B42",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "حدثت موقعة أجنادين في عام 634م بين الروم والمسلمين بقيادة أبي بكر الصديق",
       "answers": [
         "صواب",
@@ -426,6 +468,7 @@
     {
       "id": "ID_B43",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "حكم رمسيس الثاني مصر لمدة 50 سنة",
       "answers": [
         "صواب",
@@ -436,6 +479,7 @@
     {
       "id": "ID_B44",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "بني أول مستشفى إسلامي في مراكش بشمال أفريقيا",
       "answers": [
         "صواب",
@@ -446,6 +490,7 @@
     {
       "id": "ID_B45",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "أقيمت أول جامعة في العالم في عام 680م",
       "answers": [
         "صواب",
@@ -456,6 +501,7 @@
     {
       "id": "ID_B46",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "الإمبراطورية الرومانية كان لها عاصمتين الأولى في روما والثانية في القسطنطينية",
       "answers": [
         "صواب",
@@ -466,6 +512,7 @@
     {
       "id": "ID_B47",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "انضمت الكويت إلى جامعة الدول العربية في عام 1971م",
       "answers": [
         "صواب",
@@ -476,6 +523,7 @@
     {
       "id": "ID_B48",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "احترقت دار الأوبرا المصرية في عام 1971م",
       "answers": [
         "صواب",
@@ -486,6 +534,7 @@
     {
       "id": "ID_B49",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "وقعت موقعة مرج دابق في عام 1516م",
       "answers": [
         "صواب",
@@ -496,6 +545,7 @@
     {
       "id": "ID_B50",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "نفي الملك محمد الخامس إلى باريس",
       "answers": [
         "صواب",
@@ -506,6 +556,7 @@
     {
       "id": "ID_B51",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "أول مرة خطب ياسر عرفات باسم فلسطين في الأمم المتحدة كانت عام 1977 م",
       "answers": [
         "صواب",
@@ -516,6 +567,7 @@
     {
       "id": "ID_B52",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "أقدم برلمان في العالم هو البرلمان المصري",
       "answers": [
         "صواب",
@@ -526,6 +578,7 @@
     {
       "id": "ID_B53",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "بنيت مدينة القيروان في عهد مروان بن عبد الملك",
       "answers": [
         "صواب",
@@ -536,6 +589,7 @@
     {
       "id": "ID_B54",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "بنيت مدينة البصرة في عهد عمر بن عبد العزيز",
       "answers": [
         "صواب",
@@ -546,6 +600,7 @@
     {
       "id": "ID_B55",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "تم فتح الأردن في عام 27 هـ",
       "answers": [
         "صواب",
@@ -556,6 +611,7 @@
     {
       "id": "ID_B56",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "انضمت اليمن إلى الجامعة العربية في عام 1967م",
       "answers": [
         "صواب",
@@ -566,6 +622,7 @@
     {
       "id": "ID_B57",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "وقعت معركة عين جالوت في عام 1260م",
       "answers": [
         "صواب",
@@ -576,6 +633,7 @@
     {
       "id": "ID_B58",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "صدر قرار طرد جميع اليهود من بريطانيا في عام 1290م",
       "answers": [
         "صواب",
@@ -586,6 +644,7 @@
     {
       "id": "ID_B59",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "بلغ عدد جنود الحملة الفرنسية 60 ألف جندي",
       "answers": [
         "صواب",
@@ -596,6 +655,7 @@
     {
       "id": "ID_B60",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "أول من فكر في بناء السد العالي هو الحسن بن الهيثم",
       "answers": [
         "صواب",
@@ -606,6 +666,7 @@
     {
       "id": "ID_B61",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "احتلت إنجلترا فرنسا عام 1558 م",
       "answers": [
         "صواب",
@@ -616,6 +677,7 @@
     {
       "id": "ID_B62",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "حصلت لبنان على استقلالها في عام 1941م",
       "answers": [
         "صواب",
@@ -626,6 +688,7 @@
     {
       "id": "ID_B63",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "أطول رحلة في التاريخ هي الصعود إلى القمر",
       "answers": [
         "صواب",
@@ -636,6 +699,7 @@
     {
       "id": "ID_B64",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "سقطت الدولة العباسية عام 656 على يد التتار",
       "answers": [
         "صواب",
@@ -646,6 +710,7 @@
     {
       "id": "ID_B65",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "كانت الحملة الصليبية الثالثة في عام 1188م",
       "answers": [
         "صواب",
@@ -656,6 +721,7 @@
     {
       "id": "ID_B66",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "الأتراك هم الذين أطلقوا على البحر الأسود هذا الاسم",
       "answers": [
         "صواب",
@@ -666,6 +732,7 @@
     {
       "id": "ID_B67",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "بنيت مدينة الكوفة في عهد أبي بكر الصديق",
       "answers": [
         "صواب",
@@ -676,6 +743,7 @@
     {
       "id": "ID_B68",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "حكم صلاح الدين الأيوبي الشام 29 سنة",
       "answers": [
         "صواب",
@@ -686,6 +754,7 @@
     {
       "id": "ID_B69",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "المغرب هي أول مملكة عربية استقلت عن طريق الأمم المتحدة",
       "answers": [
         "صواب",
@@ -696,6 +765,7 @@
     {
       "id": "ID_B70",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "البرازيل كانت مستعمرة برتغالية",
       "answers": [
         "صواب",
@@ -706,6 +776,7 @@
     {
       "id": "ID_B71",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "الكونت فولك برنادوت هو الذي أغتيل لأنه أراد وضع حل عادل للعرب واليهود في فلسطين",
       "answers": [
         "صواب",
@@ -716,6 +787,7 @@
     {
       "id": "ID_B72",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "رقم الإمبراطور هيروهيتو في سلسلة أباطرة اليابان 124",
       "answers": [
         "صواب",
@@ -726,6 +798,7 @@
     {
       "id": "ID_B73",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "بلغ عدد المستعمرات الفرنسية في أفريقيا قبل نهاية الحرب العالمية الثانية 75 مستعمرة",
       "answers": [
         "صواب",
@@ -736,6 +809,7 @@
     {
       "id": "ID_B74",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "الملك رمسيس الثاني هو الذي بنى معبد أبي سنبل",
       "answers": [
         "صواب",
@@ -746,6 +820,7 @@
     {
       "id": "ID_B75",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "عاش العالم العربي الخوارزمي في عهد الخليفة المأمون",
       "answers": [
         "صواب",
@@ -756,6 +831,7 @@
     {
       "id": "ID_B76",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "معركة أجنادين انتصر فيها أبو بكر على الروم",
       "answers": [
         "صواب",
@@ -766,6 +842,7 @@
     {
       "id": "ID_B77",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "أقيمت أول مطبعة عربية في مدينة بيروت",
       "answers": [
         "صواب",
@@ -776,6 +853,7 @@
     {
       "id": "ID_B78",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "وقعت حرب الأفيون بين بريطانيا وألمانيا",
       "answers": [
         "صواب",
@@ -786,6 +864,7 @@
     {
       "id": "ID_B79",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "انتصر أبو بكر الصديق على الروم في معركة أجنادين",
       "answers": [
         "صواب",
@@ -796,6 +875,7 @@
     {
       "id": "ID_B80",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "انسحبت آخر فرقة عسكرية أمريكية من فيتنام في عام 1975م",
       "answers": [
         "صواب",
@@ -806,6 +886,7 @@
     {
       "id": "ID_B81",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "مؤسس أول أسطول بحري عربي هو صلاح الدين الأيوبي",
       "answers": [
         "صواب",
@@ -816,6 +897,7 @@
     {
       "id": "ID_B82",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "أول من عرف المصارعة الحرة هم الصينيون",
       "answers": [
         "صواب",
@@ -826,6 +908,7 @@
     {
       "id": "ID_B83",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "البرامكة هم قوم من أهل فارس تولوا إدارة الدولة العباسية في أوائل عهد الرشيد",
       "answers": [
         "صواب",
@@ -836,6 +919,7 @@
     {
       "id": "ID_B84",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "كان عمر رمسيس الثاني عندما تولى قيادة الجيش 18 سنة",
       "answers": [
         "صواب",
@@ -846,6 +930,7 @@
     {
       "id": "ID_B85",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "الملك الذي وضع قوانين تحمل اسمه في عهد البابليين هو كافور الأخشيدي",
       "answers": [
         "صواب",
@@ -856,6 +941,7 @@
     {
       "id": "ID_B86",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "تم جلاء الحملة الفرنسية عن مصر عام 1808م",
       "answers": [
         "صواب",
@@ -866,6 +952,7 @@
     {
       "id": "ID_B87",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "إخناتون ( أمنحتب الرابع ) هو عاشر ملوك الأسرة الـ 18 في القرن 15 ق.م",
       "answers": [
         "صواب",
@@ -876,6 +963,7 @@
     {
       "id": "ID_B88",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "تعتبر بحيرة ماركايبو أكبر بحيرات أوربا الجنوبية",
       "answers": [
         "صواب",
@@ -886,6 +974,7 @@
     {
       "id": "ID_B89",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "جسر الملك فهد أول جسر يربط بين دولتين في العالم العربي",
       "answers": [
         "صواب",
@@ -896,6 +985,7 @@
     {
       "id": "ID_B90",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "الدولة الأكثر تصديرا للسكر هي الصين",
       "answers": [
         "صواب",
@@ -906,6 +996,7 @@
     {
       "id": "ID_B91",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "أطول جبال في أمريكا هي جبال أطلس",
       "answers": [
         "صواب",
@@ -916,6 +1007,7 @@
     {
       "id": "ID_B92",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "أطول وأعلى سلسلة جبال في أمريكا الشمالية  جبال الروكي",
       "answers": [
         "صواب",
@@ -926,6 +1018,7 @@
     {
       "id": "ID_B93",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "أصغر دولة في قارة أوربا إمارة أرمشتراد",
       "answers": [
         "صواب",
@@ -936,6 +1029,7 @@
     {
       "id": "ID_B94",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "مصهور الصخر في البراكين يسمى حممًا",
       "answers": [
         "صواب",
@@ -946,6 +1040,7 @@
     {
       "id": "ID_B95",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "تقع قمة أفرست في جبال أطلس",
       "answers": [
         "صواب",
@@ -956,6 +1051,7 @@
     {
       "id": "ID_B96",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "الكوكب المحاط بحلقات من الثلج و الغبار هو زحل",
       "answers": [
         "صواب",
@@ -966,6 +1062,7 @@
     {
       "id": "ID_B97",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "ماليزيا هي الدولة الأكثر إنتاجًا للقصدير في العالم",
       "answers": [
         "صواب",
@@ -976,6 +1073,7 @@
     {
       "id": "ID_B98",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "عدد جمهوريات ما كان يعرف بالاتحاد السوفيتي بلغ 7 جمهوريات",
       "answers": [
         "صواب",
@@ -986,6 +1084,7 @@
     {
       "id": "ID_B99",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "لوساكا هي عاصمة زامبيا",
       "answers": [
         "صواب",
@@ -996,6 +1095,7 @@
     {
       "id": "ID_B100",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "يجري نهر الدانوب في 8 دول أوربية",
       "answers": [
         "صواب",
@@ -1006,6 +1106,7 @@
     {
       "id": "ID_B101",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "عاصمة باكستان القديمة هي بيشاور",
       "answers": [
         "صواب",
@@ -1016,6 +1117,7 @@
     {
       "id": "ID_B102",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "كانت مملكة الغساسنة في الشام",
       "answers": [
         "صواب",
@@ -1026,6 +1128,7 @@
     {
       "id": "ID_B103",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "عاصمة أندونسيا جاكرتا",
       "answers": [
         "صواب",
@@ -1036,6 +1139,7 @@
     {
       "id": "ID_B104",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "الدولة التي كانت تسمى شنقيط هي موريتانيا",
       "answers": [
         "صواب",
@@ -1046,6 +1150,7 @@
     {
       "id": "ID_B105",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "يوجد سد الفرات في العراق",
       "answers": [
         "صواب",
@@ -1056,6 +1161,7 @@
     {
       "id": "ID_B106",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "أصغر جمهورية في العالم هي سان مارينو",
       "answers": [
         "صواب",
@@ -1066,6 +1172,7 @@
     {
       "id": "ID_B107",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "تبلغ حرارة الشمس 50 مليون درجة",
       "answers": [
         "صواب",
@@ -1076,6 +1183,7 @@
     {
       "id": "ID_B108",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "تقع بروناي في جنوب شرق آسيا",
       "answers": [
         "صواب",
@@ -1086,6 +1194,7 @@
     {
       "id": "ID_B109",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "تقع إمارة موناكو في جنوب فرنسا",
       "answers": [
         "صواب",
@@ -1096,6 +1205,7 @@
     {
       "id": "ID_B110",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "أعلى جبل في أفريقيا هو كليمنجارو",
       "answers": [
         "صواب",
@@ -1106,6 +1216,7 @@
     {
       "id": "ID_B111",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "الأرض الواقعة بين النيل الأبيض والأزرق في السودان تسمى ( أرض الجزيرة )",
       "answers": [
         "صواب",
@@ -1116,6 +1227,7 @@
     {
       "id": "ID_B112",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "عاصمة النيجر هي نيامي",
       "answers": [
         "صواب",
@@ -1126,6 +1238,7 @@
     {
       "id": "ID_B113",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "أكبر جزيرة في العالم هي جزيرة جرينلاند",
       "answers": [
         "صواب",
@@ -1136,6 +1249,7 @@
     {
       "id": "ID_B114",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "أعمق بحيرات العالم هي بحيرة بيكال",
       "answers": [
         "صواب",
@@ -1146,6 +1260,7 @@
     {
       "id": "ID_B115",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "أكثر مناطق العالم انخفاضا هو البحر الميت",
       "answers": [
         "صواب",
@@ -1156,6 +1271,7 @@
     {
       "id": "ID_B116",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "تقع شبه جزيرة القرم في البحر الأسود",
       "answers": [
         "صواب",
@@ -1166,6 +1282,7 @@
     {
       "id": "ID_B117",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "أكونكاجوا هي أعلى قمة جبلية في العالم",
       "answers": [
         "صواب",
@@ -1176,6 +1293,7 @@
     {
       "id": "ID_B118",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "يقع وادي الباطن في البحرين",
       "answers": [
         "صواب",
@@ -1186,6 +1304,7 @@
     {
       "id": "ID_B119",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "تعتبر بيونس أيروس أكبر مدينة في أمريكا الجنوبية",
       "answers": [
         "صواب",
@@ -1196,6 +1315,7 @@
     {
       "id": "ID_B120",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "أكثر الدول العربية إنتاجًا للموز هي السودان",
       "answers": [
         "صواب",
@@ -1206,6 +1326,7 @@
     {
       "id": "ID_B121",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "تقع مدينة تلمسان في أفغانستان",
       "answers": [
         "صواب",
@@ -1216,6 +1337,7 @@
     {
       "id": "ID_B122",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "القناة البحرية التي تصل مدينة هيرستون بالبحر هي قناة بنما",
       "answers": [
         "صواب",
@@ -1226,6 +1348,7 @@
     {
       "id": "ID_B123",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "عاصمة المجر بودابست",
       "answers": [
         "صواب",
@@ -1236,6 +1359,7 @@
     {
       "id": "ID_B124",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "تقع مدينة زحلة في البحرين",
       "answers": [
         "صواب",
@@ -1246,6 +1370,7 @@
     {
       "id": "ID_B125",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "تعتبر الهند الموطن الأصلي للبن",
       "answers": [
         "صواب",
@@ -1256,6 +1381,7 @@
     {
       "id": "ID_B126",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "يقع إقليم ناميبيا في جنوب شرق أفريقيا",
       "answers": [
         "صواب",
@@ -1266,6 +1392,7 @@
     {
       "id": "ID_B127",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "تعتبر الزهور أهم صادرات جزر القمر",
       "answers": [
         "صواب",
@@ -1276,6 +1403,7 @@
     {
       "id": "ID_B128",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "عاصمة نيجيريا هي لاجوس",
       "answers": [
         "صواب",
@@ -1286,6 +1414,7 @@
     {
       "id": "ID_B129",
       "source": "TFL2S1.DLL",
+      "category": 1,
       "question": "عاصمة كولومبيا هي سراتوجا",
       "answers": [
         "صواب",
@@ -1296,6 +1425,7 @@
     {
       "id": "ID_B130",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "عدد أيام السنة في المريخ 73 يومًا",
       "answers": [
         "صواب",
@@ -1306,6 +1436,7 @@
     {
       "id": "ID_B131",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "يعتبر ميناء بورسعيد أهم المواني المصرية",
       "answers": [
         "صواب",
@@ -1316,6 +1447,7 @@
     {
       "id": "ID_B132",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "كويبك هي أكبر مقاطعة كندية",
       "answers": [
         "صواب",
@@ -1326,6 +1458,7 @@
     {
       "id": "ID_B133",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "عاصمة قبرص نيقوسيا",
       "answers": [
         "صواب",
@@ -1336,6 +1469,7 @@
     {
       "id": "ID_B134",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "أكبر بحيرات قارة أفريقيا بحيرة ناصر",
       "answers": [
         "صواب",
@@ -1346,6 +1480,7 @@
     {
       "id": "ID_B135",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "يجري نهر الدانوب في وسط سهل البقاع في لبنان",
       "answers": [
         "صواب",
@@ -1356,6 +1491,7 @@
     {
       "id": "ID_B136",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "عاصمة النرويج هي أوسلو",
       "answers": [
         "صواب",
@@ -1366,6 +1502,7 @@
     {
       "id": "ID_B137",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "يوجد نهر سيجون وجيحون في أفغانستان",
       "answers": [
         "صواب",
@@ -1376,6 +1513,7 @@
     {
       "id": "ID_B138",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "ديموجرافيا تعني وصف الطبيعة",
       "answers": [
         "صواب",
@@ -1386,6 +1524,7 @@
     {
       "id": "ID_B139",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "عاصمة شيلي هي سنيتاجو",
       "answers": [
         "صواب",
@@ -1396,6 +1535,7 @@
     {
       "id": "ID_B140",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "عاصمة المجر هي سنجاتوا",
       "answers": [
         "صواب",
@@ -1406,6 +1546,7 @@
     {
       "id": "ID_B141",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "عاصمة تنزانيا هي دار السلام",
       "answers": [
         "صواب",
@@ -1416,6 +1557,7 @@
     {
       "id": "ID_B142",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "يصدر معظم بترول قطر من ميناء أم سعيد",
       "answers": [
         "صواب",
@@ -1426,6 +1568,7 @@
     {
       "id": "ID_B143",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "عاصمة غانا هي أكرا",
       "answers": [
         "صواب",
@@ -1436,6 +1579,7 @@
     {
       "id": "ID_B144",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "العلم الذي يطلق عليه أوكانوجرافي هو علم التضاريس",
       "answers": [
         "صواب",
@@ -1446,6 +1590,7 @@
     {
       "id": "ID_B145",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "إمارة الشارقة يتبعها ميناء خورفكان",
       "answers": [
         "صواب",
@@ -1456,6 +1601,7 @@
     {
       "id": "ID_B146",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "يوجد نهرا شبيلي وجوبا في الصومال",
       "answers": [
         "صواب",
@@ -1466,6 +1612,7 @@
     {
       "id": "ID_B147",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "كندا هي أغنى دولة في العالم بمعدن اليورانيوم",
       "answers": [
         "صواب",
@@ -1476,6 +1623,7 @@
     {
       "id": "ID_B148",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "حقل بترول ع،مان هو الهوية",
       "answers": [
         "صواب",
@@ -1486,6 +1634,7 @@
     {
       "id": "ID_B149",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "عاصمة الدنمارك هي كوبنهاجن",
       "answers": [
         "صواب",
@@ -1496,6 +1645,7 @@
     {
       "id": "ID_B150",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "تتجمد مياه الأنهار العذبة أولا في المناطق الباردة",
       "answers": [
         "صواب",
@@ -1506,6 +1656,7 @@
     {
       "id": "ID_B151",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "القناة التي تصل البحر الأسود وبحر قزوين هي قناة بنما",
       "answers": [
         "صواب",
@@ -1516,6 +1667,7 @@
     {
       "id": "ID_B152",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "أقصر طريق بحري يربط بين الشرق والغرب هو طريق رأس الرجاء الصالح",
       "answers": [
         "صواب",
@@ -1526,6 +1678,7 @@
     {
       "id": "ID_B153",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "يقع أكبر حقول النفط القطري في مدينة الدوحة",
       "answers": [
         "صواب",
@@ -1536,6 +1689,7 @@
     {
       "id": "ID_B154",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "يوجد جامع القرويين في مدينة فاس بالمغرب",
       "answers": [
         "صواب",
@@ -1546,6 +1700,7 @@
     {
       "id": "ID_B155",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "عاصمة كندا هي بيونس أيرس",
       "answers": [
         "صواب",
@@ -1556,6 +1711,7 @@
     {
       "id": "ID_B156",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "تشترك تونس مع ليبيا في الحدود",
       "answers": [
         "صواب",
@@ -1566,6 +1722,7 @@
     {
       "id": "ID_B157",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "يوجد ميناء دارين في قطر",
       "answers": [
         "صواب",
@@ -1576,6 +1733,7 @@
     {
       "id": "ID_B158",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "يقع ميناء الزهراني في سوريا",
       "answers": [
         "صواب",
@@ -1586,6 +1744,7 @@
     {
       "id": "ID_B159",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "اليوم في كوكب عطارد يساوي شهرًا ونصف الشهر",
       "answers": [
         "صواب",
@@ -1596,6 +1755,7 @@
     {
       "id": "ID_B160",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "تم تحديد خط الطول جرينتش سنة 1884م",
       "answers": [
         "صواب",
@@ -1606,6 +1766,7 @@
     {
       "id": "ID_B161",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "ريوديجانيرو هي أكبر مدن اليونان",
       "answers": [
         "صواب",
@@ -1616,6 +1777,7 @@
     {
       "id": "ID_B162",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "عاصمة أثيوبيا هي كمبالا",
       "answers": [
         "صواب",
@@ -1626,6 +1788,7 @@
     {
       "id": "ID_B163",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "عاصمة الكنغو هي برازفيل",
       "answers": [
         "صواب",
@@ -1636,6 +1799,7 @@
     {
       "id": "ID_B164",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "تبلغ نسبة المساحة المنزرعة من الأراضي الصالحة للزراعة في السودان حوالي 35%",
       "answers": [
         "صواب",
@@ -1646,6 +1810,7 @@
     {
       "id": "ID_B165",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "توجد بحيرة لادوحا في الاتحاد السوفيتي",
       "answers": [
         "صواب",
@@ -1656,6 +1821,7 @@
     {
       "id": "ID_B166",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "تقع مدينة كركوك في الهند",
       "answers": [
         "صواب",
@@ -1666,6 +1832,7 @@
     {
       "id": "ID_B167",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "الدولة التي تشارك ليبيا في الحدود الجنوبية هي أنجولا",
       "answers": [
         "صواب",
@@ -1676,6 +1843,7 @@
     {
       "id": "ID_B168",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "تعتبر اللاذقية أهم مواني سوريا",
       "answers": [
         "صواب",
@@ -1686,6 +1854,7 @@
     {
       "id": "ID_B169",
       "source": "TFL2S1.DLL",
+      "category": 2,
       "question": "يقع ميناء بربرة في السودان",
       "answers": [
         "صواب",
@@ -1696,6 +1865,7 @@
     {
       "id": "ID_B170",
       "source": "TFL2S1.DLL",
+      "category": 3,
       "question": "سادث تشاينا بوست أول صحيفة صدرت للمكفوفين",
       "answers": [
         "صواب",
@@ -1706,6 +1876,7 @@
     {
       "id": "ID_B171",
       "source": "TFL2S1.DLL",
+      "category": 3,
       "question": "أبو الأسود الدؤلي هو واضع علم النحو بأصوله المعروفة حاليًا",
       "answers": [
         "صواب",
@@ -1716,6 +1887,7 @@
     {
       "id": "ID_B172",
       "source": "TFL2S1.DLL",
+      "category": 3,
       "question": "تعني كلمة فيلادلفيا عند الإغريق الحب الأخوي",
       "answers": [
         "صواب",
@@ -1726,6 +1898,7 @@
     {
       "id": "ID_B173",
       "source": "TFL2S1.DLL",
+      "category": 3,
       "question": "توجد وكالة فيزنيوز للأنباء المصورة في ألمانيا",
       "answers": [
         "صواب",
@@ -1736,6 +1909,7 @@
     {
       "id": "ID_B174",
       "source": "TFL2S1.DLL",
+      "category": 3,
       "question": "مؤلف رياض الصالحين هو الإمام النووي",
       "answers": [
         "صواب",
@@ -1746,6 +1920,7 @@
     {
       "id": "ID_B175",
       "source": "TFL2S1.DLL",
+      "category": 3,
       "question": "يعتبر الموطأ أشهر كتاب للإمام الشافعي",
       "answers": [
         "صواب",
@@ -1756,6 +1931,7 @@
     {
       "id": "ID_B176",
       "source": "TFL2S1.DLL",
+      "category": 3,
       "question": "جماعة الديوان الأدبية تأسست على يد العقاد والمازني",
       "answers": [
         "صواب",
@@ -1766,6 +1942,7 @@
     {
       "id": "ID_B177",
       "source": "TFL2S1.DLL",
+      "category": 3,
       "question": "شاعر الوحدة الإسلامية هو محمد إقبال",
       "answers": [
         "صواب",
@@ -1776,6 +1953,7 @@
     {
       "id": "ID_B178",
       "source": "TFL2S1.DLL",
+      "category": 3,
       "question": "الموطأ هو أول كتاب دون في علم الفقة",
       "answers": [
         "صواب",
@@ -1786,6 +1964,7 @@
     {
       "id": "ID_B179",
       "source": "TFL2S1.DLL",
+      "category": 3,
       "question": "توجد وكالة الأنباء ( أنسا ) في إيطاليا",
       "answers": [
         "صواب",
@@ -1796,6 +1975,7 @@
     {
       "id": "ID_B180",
       "source": "TFL2S1.DLL",
+      "category": 3,
       "question": "ترجم ابن المقفع ( كليلة ودمنة ) من اللغة الفارسية القديمة",
       "answers": [
         "صواب",
@@ -1806,6 +1986,7 @@
     {
       "id": "ID_B181",
       "source": "TFL2S1.DLL",
+      "category": 3,
       "question": "هولندا تعني الجبال العالية",
       "answers": [
         "صواب",
@@ -1816,6 +1997,7 @@
     {
       "id": "ID_B182",
       "source": "TFL2S1.DLL",
+      "category": 3,
       "question": "مؤلف كتاب ( الديمقراطية في الإسلام ) هو عباس العقاد",
       "answers": [
         "صواب",
@@ -1826,6 +2008,7 @@
     {
       "id": "ID_B183",
       "source": "TFL2S1.DLL",
+      "category": 3,
       "question": "أحمد رامي وعبد الوهاب عزام ومحمد السباعي هم الذين قاموا بترجمة رباعيات الخيام من الفارسية إلى العربية",
       "answers": [
         "صواب",
@@ -1836,6 +2019,7 @@
     {
       "id": "ID_B184",
       "source": "TFL2S1.DLL",
+      "category": 3,
       "question": "أول مجلة صدرت في الخليج العربي هي عكاظ",
       "answers": [
         "صواب",
@@ -1846,6 +2030,7 @@
     {
       "id": "ID_B185",
       "source": "TFL2S1.DLL",
+      "category": 3,
       "question": "تصدر جريدة الثورة اليومية في العراق",
       "answers": [
         "صواب",
@@ -1856,6 +2041,7 @@
     {
       "id": "ID_B186",
       "source": "TFL2S1.DLL",
+      "category": 3,
       "question": "معنى التهزج في الشعر هو تردد الصوت",
       "answers": [
         "صواب",
@@ -1866,6 +2052,7 @@
     {
       "id": "ID_B187",
       "source": "TFL2S1.DLL",
+      "category": 3,
       "question": "قصيدة الأطلال للشاعر بيرم التونسي",
       "answers": [
         "صواب",
@@ -1876,6 +2063,7 @@
     {
       "id": "ID_B188",
       "source": "TFL2S1.DLL",
+      "category": 3,
       "question": "البحر الوافر هو بحر شعري قلت حركاته",
       "answers": [
         "صواب",
@@ -1886,6 +2074,7 @@
     {
       "id": "ID_B189",
       "source": "TFL2S1.DLL",
+      "category": 3,
       "question": "مؤلف ( كليلة ودمنة ) هو ابن المقفع",
       "answers": [
         "صواب",
@@ -1896,6 +2085,7 @@
     {
       "id": "ID_B190",
       "source": "TFL2S1.DLL",
+      "category": 3,
       "question": "بنت الشاطىء هي مؤلفة كتاب ( باحثة البادية )",
       "answers": [
         "صواب",
@@ -1906,6 +2096,7 @@
     {
       "id": "ID_B191",
       "source": "TFL2S1.DLL",
+      "category": 3,
       "question": "مؤلف كتاب حياتي هو ( موليير )",
       "answers": [
         "صواب",
@@ -1916,6 +2107,7 @@
     {
       "id": "ID_B192",
       "source": "TFL2S1.DLL",
+      "category": 3,
       "question": "مؤلف معجم مقاييس اللغة هو سيبويه",
       "answers": [
         "صواب",
@@ -1926,6 +2118,7 @@
     {
       "id": "ID_B193",
       "source": "TFL2S1.DLL",
+      "category": 3,
       "question": "الشدياق هو أديب ولغوي وصحفي لبناني اعتنق الإسلام وتسمى بأحمد",
       "answers": [
         "صواب",
@@ -1936,6 +2129,7 @@
     {
       "id": "ID_B194",
       "source": "TFL2S1.DLL",
+      "category": 3,
       "question": "لقب حافظ إبراهيم بأمير الشعراء",
       "answers": [
         "صواب",
@@ -1946,6 +2140,7 @@
     {
       "id": "ID_B195",
       "source": "TFL2S1.DLL",
+      "category": 3,
       "question": "دار الحكمة هي المكتبة التي دمرها هولاكو عندما غزا بغداد عام 656 هـ",
       "answers": [
         "صواب",
@@ -1956,6 +2151,7 @@
     {
       "id": "ID_B196",
       "source": "TFL2S1.DLL",
+      "category": 3,
       "question": "تأسست الرابطة الإقليمية ( العربية ) في نيويورك عام 1920م برئاسة جبران خليل جبران",
       "answers": [
         "صواب",
@@ -1966,6 +2162,7 @@
     {
       "id": "ID_B197",
       "source": "TFL2S1.DLL",
+      "category": 3,
       "question": "أسطورة الفلاح الفصيح من الأدب البابلي",
       "answers": [
         "صواب",
@@ -1976,6 +2173,7 @@
     {
       "id": "ID_B198",
       "source": "TFL2S1.DLL",
+      "category": 3,
       "question": "شيخ الكوفيين في النحو هو الكسائي",
       "answers": [
         "صواب",
@@ -1986,6 +2184,7 @@
     {
       "id": "ID_B199",
       "source": "TFL2S1.DLL",
+      "category": 3,
       "question": "بطل المقامات دائما عند الحريري هو أبو زيد السروجي",
       "answers": [
         "صواب",
@@ -1996,6 +2195,7 @@
     {
       "id": "ID_B200",
       "source": "TFL2S1.DLL",
+      "category": 3,
       "question": "المضارع هو بحر من بحور الشعر أنكره العرب",
       "answers": [
         "صواب",
@@ -2006,6 +2206,7 @@
     {
       "id": "ID_B201",
       "source": "TFL2S1.DLL",
+      "category": 3,
       "question": "العين هو أول معجم لغوي عربي",
       "answers": [
         "صواب",
@@ -2016,6 +2217,7 @@
     {
       "id": "ID_B202",
       "source": "TFL2S1.DLL",
+      "category": 3,
       "question": "محمد إقبال هو شاعر الوحدة الإسلامية",
       "answers": [
         "صواب",
@@ -2026,6 +2228,7 @@
     {
       "id": "ID_B203",
       "source": "TFL2S1.DLL",
+      "category": 3,
       "question": "العروة الوثقى هي المجلة التي أنشأها جمال الدين الأفغاني ومحمد عبده",
       "answers": [
         "صواب",
@@ -2036,6 +2239,7 @@
     {
       "id": "ID_B204",
       "source": "TFL2S1.DLL",
+      "category": 3,
       "question": "شاعر القطرين هو حافظ إبراهيم",
       "answers": [
         "صواب",
@@ -2046,6 +2250,7 @@
     {
       "id": "ID_B205",
       "source": "TFL2S1.DLL",
+      "category": 3,
       "question": "المعلقات اسم مجموعة من الشعر الجاهلي تعلقت بها القلوب وكان عدد هذه المعلقات 7 قصائد",
       "answers": [
         "صواب",
@@ -2056,6 +2261,7 @@
     {
       "id": "ID_B206",
       "source": "TFL2S1.DLL",
+      "category": 3,
       "question": "مؤلف معجم المصباح المنير هو أحمد بن علي المفري",
       "answers": [
         "صواب",
@@ -2066,6 +2272,7 @@
     {
       "id": "ID_B207",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "أول امرأة عبرت المانش السباحة الأمريكية جبرتودا يدرك بطلة أوليمبياد 1924م بباريس",
       "answers": [
         "صواب",
@@ -2076,6 +2283,7 @@
     {
       "id": "ID_B208",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "أورجواي هي الدولة التي أحرزت البطولة الأولى في كأس العالم لكرة القدم",
       "answers": [
         "صواب",
@@ -2086,6 +2294,7 @@
     {
       "id": "ID_B209",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "عدد الدول التي فازت بكأس العالم 3 مرات 5 دول",
       "answers": [
         "صواب",
@@ -2096,6 +2305,7 @@
     {
       "id": "ID_B210",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "اسم بطولة فرنسا المفتوحة للتنس ومبلدون",
       "answers": [
         "صواب",
@@ -2106,6 +2316,7 @@
     {
       "id": "ID_B211",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "أقيمت أولمبياد 1968 في طوكيو",
       "answers": [
         "صواب",
@@ -2116,6 +2327,7 @@
     {
       "id": "ID_B212",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "بطولة استراليا هي ( فلاشنج ميدو )",
       "answers": [
         "صواب",
@@ -2126,6 +2338,7 @@
     {
       "id": "ID_B213",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "أول سباح عربي عبر المانش هو عبد اللطيف أبو هيف",
       "answers": [
         "صواب",
@@ -2136,6 +2349,7 @@
     {
       "id": "ID_B214",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "هداف كأس العالم 1986 هو مارادونا",
       "answers": [
         "صواب",
@@ -2146,6 +2360,7 @@
     {
       "id": "ID_B215",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "أكبر استاد في العالم هو استاد ماركان في البرازيل",
       "answers": [
         "صواب",
@@ -2156,6 +2371,7 @@
     {
       "id": "ID_B216",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "بدأ كأس ديفيز للتنس في عام 1930",
       "answers": [
         "صواب",
@@ -2166,6 +2382,7 @@
     {
       "id": "ID_B217",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "أكبر استاد كرة قدم في العالم حاليا هو القتشي",
       "answers": [
         "صواب",
@@ -2176,6 +2393,7 @@
     {
       "id": "ID_B218",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "بطل الدورة العربية السابعة لكرة السلة مصر",
       "answers": [
         "صواب",
@@ -2186,6 +2404,7 @@
     {
       "id": "ID_B219",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "فازت الكويت ببطول الدورة الثانية لكرة السلة لدول مجلس التعاون",
       "answers": [
         "صواب",
@@ -2196,6 +2415,7 @@
     {
       "id": "ID_B220",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "أول ميدالية ذهبية للجمباز النسائي تحرزها أمريكا كانت سنة 1956م",
       "answers": [
         "صواب",
@@ -2206,6 +2426,7 @@
     {
       "id": "ID_B221",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "بدأت السعودية اشتراكها في الدورات الأولمبية عام 1964م",
       "answers": [
         "صواب",
@@ -2216,6 +2437,7 @@
     {
       "id": "ID_B222",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "فازت إيطاليا ببطولة أول دورة لكأس العالم العسكرية في كرة القدم",
       "answers": [
         "صواب",
@@ -2226,6 +2448,7 @@
     {
       "id": "ID_B223",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "دخلت كرة القدم في الدورات الأولمبية في عام 1912م",
       "answers": [
         "صواب",
@@ -2236,6 +2459,7 @@
     {
       "id": "ID_B224",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "أطول مباراة للملاكمة دامت 28 جولة",
       "answers": [
         "صواب",
@@ -2246,6 +2470,7 @@
     {
       "id": "ID_B225",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "إذا اصطدمت كرة التنس في عمود الشبكة ودخلت حدود الملعب تعتبر نقطة صحيحة",
       "answers": [
         "صواب",
@@ -2256,6 +2481,7 @@
     {
       "id": "ID_B226",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "فازت سوريا ببطولة دورة البحر المتوسط العاشرة لكرة القدم",
       "answers": [
         "صواب",
@@ -2266,6 +2492,7 @@
     {
       "id": "ID_B227",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "تأسس نادي النصر السعودي عام 1955م",
       "answers": [
         "صواب",
@@ -2276,6 +2503,7 @@
     {
       "id": "ID_B228",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "المسافة القانونية للرماية التي تبعد اللاعب عن الهدف 60 مترًا",
       "answers": [
         "صواب",
@@ -2286,6 +2514,7 @@
     {
       "id": "ID_B229",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "بلغ عدد متسابقي ماراثون القطب الجنوبي أربعة لاعبين",
       "answers": [
         "صواب",
@@ -2296,6 +2525,7 @@
     {
       "id": "ID_B230",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "عدد الملاعب التي جرت عليها مسابقات كأس العالم لعام 1986م هو 12 ملعبًا",
       "answers": [
         "صواب",
@@ -2306,6 +2536,7 @@
     {
       "id": "ID_B231",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "أول محترف في تاريخ كرة القدم هو اللاعب جيمس لانج",
       "answers": [
         "صواب",
@@ -2316,6 +2547,7 @@
     {
       "id": "ID_B232",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "أول من عبر المانش هو السباح الإنجليزي جيتس",
       "answers": [
         "صواب",
@@ -2326,6 +2558,7 @@
     {
       "id": "ID_B233",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "أول مرة دخلت لعبة الجودو الأولمبياد رسميا كان في طوكيو عام 1964م",
       "answers": [
         "صواب",
@@ -2336,6 +2569,7 @@
     {
       "id": "ID_B234",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "عدد الأهداف التي سجلها الفريق المصري في نهائيات كأس العالم سنة 1990م في إيطاليا هدفان",
       "answers": [
         "صواب",
@@ -2346,6 +2580,7 @@
     {
       "id": "ID_B235",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "أنشىء الاتحاد الدولي لكرة القدم في سنة 1904م",
       "answers": [
         "صواب",
@@ -2356,6 +2591,7 @@
     {
       "id": "ID_B236",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "عدد دورات الأوليمبياد المقامة في الأربعينيات هو دورتان",
       "answers": [
         "صواب",
@@ -2366,6 +2602,7 @@
     {
       "id": "ID_B237",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "تسمى السباحة التوقيعية أحيانًا (الباليه المائي)",
       "answers": [
         "صواب",
@@ -2376,6 +2613,7 @@
     {
       "id": "ID_B238",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "يسمح للاعب كرة الماء بضرب الكرة بقبضة اليد",
       "answers": [
         "صواب",
@@ -2386,6 +2624,7 @@
     {
       "id": "ID_B239",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "فازت ألمانيا الشرقية بالميداليات الذهبية الثماني لمسابقة التجديف للرجال في دورة موسكو عام 1980م",
       "answers": [
         "صواب",
@@ -2396,6 +2635,7 @@
     {
       "id": "ID_B240",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "طول قارب التجديف الفردي للرجال سبعة أمتار ونصف",
       "answers": [
         "صواب",
@@ -2406,6 +2646,7 @@
     {
       "id": "ID_B241",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "يكون وزن خفيف الذبابة للهواة تحت 48 كيلو في لعبة الملاكمة",
       "answers": [
         "صواب",
@@ -2416,6 +2657,7 @@
     {
       "id": "ID_B242",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "يكون وزن الريشة للهواة تحت 54 كيلو في لعبة الملاكمة",
       "answers": [
         "صواب",
@@ -2426,6 +2668,7 @@
     {
       "id": "ID_B243",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "مباراة الملاكمة للهواة تتكون من 3 جولات مدة كل منها 3 دقائق",
       "answers": [
         "صواب",
@@ -2436,6 +2679,7 @@
     {
       "id": "ID_B244",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "في المصارعة الرومانية يسمح للمصارع استخدام رجليه في حالة الدفاع فقط",
       "answers": [
         "صواب",
@@ -2446,6 +2690,7 @@
     {
       "id": "ID_B245",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "لعبة الجودو معناها ( الطريقة السهلة )",
       "answers": [
         "صواب",
@@ -2456,6 +2701,7 @@
     {
       "id": "ID_B246",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "بدأت بطولة ومبلدون للتنس الأرضي عام 1934م",
       "answers": [
         "صواب",
@@ -2466,6 +2712,7 @@
     {
       "id": "ID_B247",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "أدخلت لعبة التنس الأرضي ضمن البرنامج الرسمي للدورة الأولمبية في لوس أنجلوس عام 1984م",
       "answers": [
         "صواب",
@@ -2476,6 +2723,7 @@
     {
       "id": "ID_B248",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "تعاد رمية الإرسال في لعبة تنس الطاولة إذا كان الخصم غير مستعد للاستقبال",
       "answers": [
         "صواب",
@@ -2486,6 +2734,7 @@
     {
       "id": "ID_B249",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "طول شبكة طاولة التنس متر ونصف",
       "answers": [
         "صواب",
@@ -2496,6 +2745,7 @@
     {
       "id": "ID_B250",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "يمكن أن يكون مضرب لعبة تنس الطاولة من أي حجم ومن أي وزن",
       "answers": [
         "صواب",
@@ -2506,6 +2756,7 @@
     {
       "id": "ID_B251",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "مسابقة السلم المتحرك في الغطس للرجال تتضمن 4 قفزات إجبارية و 6 قفزات اختيارية",
       "answers": [
         "صواب",
@@ -2516,6 +2767,7 @@
     {
       "id": "ID_B252",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "يمكن للاعب الجولف أن يستعمل 11 عصًا كحد أقصى في المباراة",
       "answers": [
         "صواب",
@@ -2526,6 +2778,7 @@
     {
       "id": "ID_B253",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "خط السير العادي للجولف يتضمن 18 حفرة",
       "answers": [
         "صواب",
@@ -2536,6 +2789,7 @@
     {
       "id": "ID_B254",
       "source": "TFL2S1.DLL",
+      "category": 4,
       "question": "تتكون مبارة الهوكي من شوطين كلاهما 35 دقيقة",
       "answers": [
         "صواب",
@@ -2546,6 +2800,7 @@
     {
       "id": "ID_B255",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "أول كتاب فني استقبلته المكتبة العربية عن صناعة السنيما وضعه أحمد بدرخان",
       "answers": [
         "صواب",
@@ -2556,6 +2811,7 @@
     {
       "id": "ID_B256",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "المسرح الذي مثل فية شكسبير وعرض مسرحياته عليه هو ذاجلوب",
       "answers": [
         "صواب",
@@ -2566,6 +2822,7 @@
     {
       "id": "ID_B257",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "الموسيقار موتسارت ولد بألمانيا",
       "answers": [
         "صواب",
@@ -2576,6 +2833,7 @@
     {
       "id": "ID_B258",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "أول من ألف فن المقامات هو الهمزاني",
       "answers": [
         "صواب",
@@ -2586,6 +2844,7 @@
     {
       "id": "ID_B259",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "الممثلة التي أصبحت صحفية ولها مجلة باسمها هي هدى شعراوي",
       "answers": [
         "صواب",
@@ -2596,6 +2855,7 @@
     {
       "id": "ID_B260",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "الممثل السينمائي الذي أصبح رئيسا للجمهورية هو رونالد ريجان",
       "answers": [
         "صواب",
@@ -2606,6 +2866,7 @@
     {
       "id": "ID_B261",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "شاعر ( الملك الضليل ) هو امرؤ القيس",
       "answers": [
         "صواب",
@@ -2616,6 +2877,7 @@
     {
       "id": "ID_B262",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "الفنان بيكاسو الرسام العالمي أسباني الجنسية",
       "answers": [
         "صواب",
@@ -2626,6 +2888,7 @@
     {
       "id": "ID_B263",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "أشهر لوحات بيكاسو هي الجرنيكا",
       "answers": [
         "صواب",
@@ -2636,6 +2899,7 @@
     {
       "id": "ID_B264",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "مؤلف قصة تاجر البندقية هو وليام شكسبير",
       "answers": [
         "صواب",
@@ -2646,6 +2910,7 @@
     {
       "id": "ID_B265",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "صاحب كتاب الأغاني هو أحمد رامي",
       "answers": [
         "صواب",
@@ -2656,6 +2921,7 @@
     {
       "id": "ID_B266",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "مترجم رباعيات الخيام هو حافظ إبراهيم",
       "answers": [
         "صواب",
@@ -2666,6 +2932,7 @@
     {
       "id": "ID_B267",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "شاعر الرسول ( ص ) هو حسان بن ثابت",
       "answers": [
         "صواب",
@@ -2676,6 +2943,7 @@
     {
       "id": "ID_B268",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "الشاعر الذي أطلق عليه ( رب السيف والقلم ) هو البارودي",
       "answers": [
         "صواب",
@@ -2686,6 +2954,7 @@
     {
       "id": "ID_B269",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "المدينة الإيرانية التي ولد فيها الشاعر والفيلسوف عمر الخيام ومات هي نيسابور",
       "answers": [
         "صواب",
@@ -2696,6 +2965,7 @@
     {
       "id": "ID_B270",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "تعرض رائعة الفنان الإيطالي دافنشي في المتحف المصري",
       "answers": [
         "صواب",
@@ -2706,6 +2976,7 @@
     {
       "id": "ID_B271",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "العالم الذي توسع في علم الجبر وطوره ووضع كتابا اسمه الجبر هو الخوارزمي",
       "answers": [
         "صواب",
@@ -2716,6 +2987,7 @@
     {
       "id": "ID_B272",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "شاعر البؤس هو عبد الحميد الديب",
       "answers": [
         "صواب",
@@ -2726,6 +2998,7 @@
     {
       "id": "ID_B273",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "أشهر أعمال فان جوخ هي زهور عباد الشمس",
       "answers": [
         "صواب",
@@ -2736,6 +3009,7 @@
     {
       "id": "ID_B274",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "الرسام فان جوخ نمساوي الجنسية",
       "answers": [
         "صواب",
@@ -2746,6 +3020,7 @@
     {
       "id": "ID_B275",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "ألف موتسارت مايزيد عن 600 قطعة موسيقية",
       "answers": [
         "صواب",
@@ -2756,6 +3031,7 @@
     {
       "id": "ID_B276",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "المصور فنجد هو الفنان الإسلامي العربي الذي رسم واجهة المسجد الأزهر بالقاهرة",
       "answers": [
         "صواب",
@@ -2766,6 +3042,7 @@
     {
       "id": "ID_B277",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "بيتهوفن هو الموسيقار الذي بدأ بتأليف الموسيقى في الرابعة من عمره",
       "answers": [
         "صواب",
@@ -2776,6 +3053,7 @@
     {
       "id": "ID_B278",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "زرياب هو أول من ألف فن المقامات",
       "answers": [
         "صواب",
@@ -2786,6 +3064,7 @@
     {
       "id": "ID_B279",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "تم بناء تمثال الحرية في عام 1886م",
       "answers": [
         "صواب",
@@ -2796,6 +3075,7 @@
     {
       "id": "ID_B280",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "تم إنتاج أول فيلم ناطق في العالم في عام 1927م",
       "answers": [
         "صواب",
@@ -2806,6 +3086,7 @@
     {
       "id": "ID_B281",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "تعتبر مكتبة الكونغرس أضخم مكتبة في العالم وتحتوي على 60 مليون كتاب",
       "answers": [
         "صواب",
@@ -2816,6 +3097,7 @@
     {
       "id": "ID_B282",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "النوتة الموسيقية ابتكرها ليوناردو دافنشي",
       "answers": [
         "صواب",
@@ -2826,6 +3108,7 @@
     {
       "id": "ID_B283",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "تقاس قوة الصوت بوحدة الوات",
       "answers": [
         "صواب",
@@ -2836,6 +3119,7 @@
     {
       "id": "ID_B284",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "تأسست فرقة كوميدي فرانسيس في عهد نابليون",
       "answers": [
         "صواب",
@@ -2846,6 +3130,7 @@
     {
       "id": "ID_B285",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "البيت الأبيض صممه جورج واشنطن الذي كان أصلاً مهندسًا مدنيًا قبل أن يصبح رئيسًا",
       "answers": [
         "صواب",
@@ -2856,6 +3141,7 @@
     {
       "id": "ID_B286",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "الوقت الذي استغرقه ليوناردو دافنشي في رسم لوحة الموناليزا 4 سنوات",
       "answers": [
         "صواب",
@@ -2866,6 +3152,7 @@
     {
       "id": "ID_B287",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "النجم السينمائي الذي تقاضى أكبر الأجور في تاريخ السينما هو مارلون براندو",
       "answers": [
         "صواب",
@@ -2876,6 +3163,7 @@
     {
       "id": "ID_B288",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "مؤلف العبقريات هو نجيب محفوظ",
       "answers": [
         "صواب",
@@ -2886,6 +3174,7 @@
     {
       "id": "ID_B289",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "تعد فرقة البولشوي للباليه من أفضل الفرق العالمية وهي فرقة ألمانية",
       "answers": [
         "صواب",
@@ -2896,6 +3185,7 @@
     {
       "id": "ID_B290",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "أشهر شاعر اشتهر بهجائه اللاذع هو أبو نواس",
       "answers": [
         "صواب",
@@ -2906,6 +3196,7 @@
     {
       "id": "ID_B291",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "سمي الفرزدق بهذا الاسم لاستدارة وجهه وامتلائه كرغيف الخبز",
       "answers": [
         "صواب",
@@ -2916,6 +3207,7 @@
     {
       "id": "ID_B292",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "الاسم الأصلي للشاعر الذي لقب بالفرزدق هو تمام بن غالب",
       "answers": [
         "صواب",
@@ -2926,6 +3218,7 @@
     {
       "id": "ID_B293",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "المعزوفة التي عزفت عام 1872 م وحضرها 100 ألف مشاهد هي الدانوب الأزرق للموسيقار جوهان شتراوس",
       "answers": [
         "صواب",
@@ -2936,6 +3229,7 @@
     {
       "id": "ID_B294",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "مسرحية الآلة الجهنمية ألفها جان كوكتو",
       "answers": [
         "صواب",
@@ -2946,6 +3240,7 @@
     {
       "id": "ID_B295",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "مسرحية أوديب ألفها لاندريه جيد",
       "answers": [
         "صواب",
@@ -2956,6 +3251,7 @@
     {
       "id": "ID_B296",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "تم أول عرض سينمائي أمام جمهور فرنسا عام 1905 م",
       "answers": [
         "صواب",
@@ -2966,6 +3262,7 @@
     {
       "id": "ID_B297",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "نشأت الموشحات في الأندلس",
       "answers": [
         "صواب",
@@ -2976,6 +3273,7 @@
     {
       "id": "ID_B298",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "أول بث للإذاعة السعودية كان في أكتوبر عام 1949 م",
       "answers": [
         "صواب",
@@ -2986,6 +3284,7 @@
     {
       "id": "ID_B299",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "المعرض الكبير الذي أقيم في كريستال بلاس يعتبر أول معرض دولي في العالم",
       "answers": [
         "صواب",
@@ -2996,6 +3295,7 @@
     {
       "id": "ID_B300",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "الممثلة التي أصبحت صحفية ولها مجلة باسمها هي روز اليوسف",
       "answers": [
         "صواب",
@@ -3006,6 +3306,7 @@
     {
       "id": "ID_B301",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "أشهر لوحات بيكاسو هي زهور عباد الشمس",
       "answers": [
         "صواب",
@@ -3016,6 +3317,7 @@
     {
       "id": "ID_B302",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "مؤلف قصة تاجر البندقية هو تشارلز ديكن",
       "answers": [
         "صواب",
@@ -3026,6 +3328,7 @@
     {
       "id": "ID_B303",
       "source": "TFL2S1.DLL",
+      "category": 5,
       "question": "الشاعر الذي أطلق عليه ( رب السيف والقلم ) هو الأخطل الصغير",
       "answers": [
         "صواب",
@@ -3036,6 +3339,7 @@
     {
       "id": "ID_B304",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "أول امرأة تتولى منصب الجمعية العامة للأمم المتحدة هي السيدة فيجايا لاكشمي بانديت",
       "answers": [
         "صواب",
@@ -3046,6 +3350,7 @@
     {
       "id": "ID_B305",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "أول عالم فضاء عربي هو الأمير سلطان بن سلمان من السعودية",
       "answers": [
         "صواب",
@@ -3056,6 +3361,7 @@
     {
       "id": "ID_B306",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "أول امرأة تقود طائرة في العالم برخصة رسمية هي البارونة دولار روس في أوائل القرن العشرين",
       "answers": [
         "صواب",
@@ -3066,6 +3372,7 @@
     {
       "id": "ID_B307",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "أول من ابتكر لغة الإشارة للصم والبكم العالم شاركز ميشل أبيه",
       "answers": [
         "صواب",
@@ -3076,6 +3383,7 @@
     {
       "id": "ID_B308",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "أول من شيد سور الصين العظيم هو ( هوانج )",
       "answers": [
         "صواب",
@@ -3086,6 +3394,7 @@
     {
       "id": "ID_B309",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "أول لاعب يلعب لدولتين في كأس العالم  هو لويز تيومونتي",
       "answers": [
         "صواب",
@@ -3096,6 +3405,7 @@
     {
       "id": "ID_B310",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "لويجي جلفاني هو أول من اكتشف وجود التيار الكهربائي",
       "answers": [
         "صواب",
@@ -3106,6 +3416,7 @@
     {
       "id": "ID_B311",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "مخترع اللوغاريتمات هو جون نابير",
       "answers": [
         "صواب",
@@ -3116,6 +3427,7 @@
     {
       "id": "ID_B312",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "جابر بن حيان هو العالم العربي الذي ألف أقدم كتاب في الحساب",
       "answers": [
         "صواب",
@@ -3126,6 +3438,7 @@
     {
       "id": "ID_B313",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "درسر هو مكتشف الأسبرين",
       "answers": [
         "صواب",
@@ -3136,6 +3449,7 @@
     {
       "id": "ID_B314",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "حسان بن ثابت هو شاعر الرسول",
       "answers": [
         "صواب",
@@ -3146,6 +3460,7 @@
     {
       "id": "ID_B315",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "توفي العالم الخوارزمي في سنة 950م",
       "answers": [
         "صواب",
@@ -3156,6 +3471,7 @@
     {
       "id": "ID_B316",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "رديف رسول الله ( ص ) هو أبو بكر الصديق",
       "answers": [
         "صواب",
@@ -3166,6 +3482,7 @@
     {
       "id": "ID_B317",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "أول سكرتير عام لهيئة الأمم المتحدة هو تريجفيلي",
       "answers": [
         "صواب",
@@ -3176,6 +3493,7 @@
     {
       "id": "ID_B318",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "أمندسن هو أول رجل بلغ القطب الجنوبي",
       "answers": [
         "صواب",
@@ -3186,6 +3504,7 @@
     {
       "id": "ID_B319",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "استشهد الصحابي سعيد بن الحارث في موقعة اليرموك",
       "answers": [
         "صواب",
@@ -3196,6 +3515,7 @@
     {
       "id": "ID_B320",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "الخليفة العباسي الذي لقب بالمثمن هو المعتصم",
       "answers": [
         "صواب",
@@ -3206,6 +3526,7 @@
     {
       "id": "ID_B321",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "الكونت ديمونت كريستو هو أول من استطاع الوصول إلى أعلى قمة في العالم إيفرست",
       "answers": [
         "صواب",
@@ -3216,6 +3537,7 @@
     {
       "id": "ID_B322",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "تيودور روزفلت هو الذي أطلق اسم البيت الأبيض على قصر الرئيس الأمريكي",
       "answers": [
         "صواب",
@@ -3226,6 +3548,7 @@
     {
       "id": "ID_B323",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "الخليفة الذي كان يصلي كل يوم مائة ركعة هو  هارون الرشيد",
       "answers": [
         "صواب",
@@ -3236,6 +3559,7 @@
     {
       "id": "ID_B324",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "نيسابور هي المدينة الإيرانية التي ولد ومات فيها الشاعر والفيلسوف عمر الخيام",
       "answers": [
         "صواب",
@@ -3246,6 +3570,7 @@
     {
       "id": "ID_B325",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "سيمون ماركس هو محرر أمريكا اللاتينية",
       "answers": [
         "صواب",
@@ -3256,6 +3581,7 @@
     {
       "id": "ID_B326",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "مؤسس الدولة الطولونية بمصر وسوريا هو محمد علي",
       "answers": [
         "صواب",
@@ -3266,6 +3592,7 @@
     {
       "id": "ID_B327",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "السيدة التي اشتهرت بالخيزران هي أم هارون الرشيد",
       "answers": [
         "صواب",
@@ -3276,6 +3603,7 @@
     {
       "id": "ID_B328",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "الذي لقب بالذئب الأغبر هو كمال أتاتورك",
       "answers": [
         "صواب",
@@ -3286,6 +3614,7 @@
     {
       "id": "ID_B329",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "العالم الذي فك رموز حجر رشيد هو شمبليون",
       "answers": [
         "صواب",
@@ -3296,6 +3625,7 @@
     {
       "id": "ID_B330",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "مؤسس باكستان هو أيوب خان",
       "answers": [
         "صواب",
@@ -3306,6 +3636,7 @@
     {
       "id": "ID_B331",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "آخر ملوك بني أيوب هو يوسف الناصر",
       "answers": [
         "صواب",
@@ -3316,6 +3647,7 @@
     {
       "id": "ID_B332",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "المجاهد الذي حارب القوات الفرنسية في شمال أفريقيا هو عمر المختار",
       "answers": [
         "صواب",
@@ -3326,6 +3658,7 @@
     {
       "id": "ID_B333",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "مؤلف كتاب الجبر والمقابلة هو الحسن بن الهيثم",
       "answers": [
         "صواب",
@@ -3336,6 +3669,7 @@
     {
       "id": "ID_B334",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "الذي بنى مدينة الخرطوم هو محمد علي باشا",
       "answers": [
         "صواب",
@@ -3346,6 +3680,7 @@
     {
       "id": "ID_B335",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "أول من حفر بئر بترول في العالم هو أدوين دريك",
       "answers": [
         "صواب",
@@ -3356,6 +3691,7 @@
     {
       "id": "ID_B336",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "أوليفر كومويل هو الحاكم الذي أعاد اليهود إلى بريطانيا",
       "answers": [
         "صواب",
@@ -3366,6 +3702,7 @@
     {
       "id": "ID_B337",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "مخترع الدينامو هو فاراداي",
       "answers": [
         "صواب",
@@ -3376,6 +3713,7 @@
     {
       "id": "ID_B338",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "مخترع التليفزيون هو فارنسورت",
       "answers": [
         "صواب",
@@ -3386,6 +3724,7 @@
     {
       "id": "ID_B339",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "مخترع الأشعة هو ابن الهيثم",
       "answers": [
         "صواب",
@@ -3396,6 +3735,7 @@
     {
       "id": "ID_B340",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "الاسم الأصلي لعبد الرحمن الداخل هو عبد الرحمن بن عوف",
       "answers": [
         "صواب",
@@ -3406,6 +3746,7 @@
     {
       "id": "ID_B341",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "أول رائدة فضاء في العالم هي فالتينا تروشكونا",
       "answers": [
         "صواب",
@@ -3416,6 +3757,7 @@
     {
       "id": "ID_B342",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "أول طبيبة في الإسلام هي السيدة رفيدة رضي الله  عنها",
       "answers": [
         "صواب",
@@ -3426,6 +3768,7 @@
     {
       "id": "ID_B343",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "أول مسلم ركب بحر الروم هو معاوية بن أبي سفيان",
       "answers": [
         "صواب",
@@ -3436,6 +3779,7 @@
     {
       "id": "ID_B344",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "كان قراقوش وزيرا لمصر في عهد صلاح الدين الأيوبي",
       "answers": [
         "صواب",
@@ -3446,6 +3790,7 @@
     {
       "id": "ID_B345",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "أول عربي يفوز ببطولة ومبلدون للناشئين تحت 18 سنة في التنس هو إسماعيل الشافعي",
       "answers": [
         "صواب",
@@ -3456,6 +3801,7 @@
     {
       "id": "ID_B346",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "مخترع الأشعة هو دكتور سوان",
       "answers": [
         "صواب",
@@ -3466,6 +3812,7 @@
     {
       "id": "ID_B347",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "البحار العربي الذي ساعد فاسكودي جاما في رحلته إلى الهند هو ابن بطوطة",
       "answers": [
         "صواب",
@@ -3476,6 +3823,7 @@
     {
       "id": "ID_B348",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "المناضل والمصلح الذي جاء إلى مصر سنة 1871م ونادى بالحرية والثورة ضد الطغيان والإستعمار هو جمال الدين الأفغاني",
       "answers": [
         "صواب",
@@ -3486,6 +3834,7 @@
     {
       "id": "ID_B349",
       "source": "TFL2S2.DLL",
+      "category": 6,
       "question": "العالم العربي الذي يعتبر مؤسس علم الكيمياء في العصر العباسي هو جابر بن حيان",
       "answers": [
         "صواب",
@@ -3496,6 +3845,7 @@
     {
       "id": "ID_B350",
       "source": "TFL2S2.DLL",
+      "category": 7,
       "question": "أول عنصر في الجدول الدوري هو الهليوم",
       "answers": [
         "صواب",
@@ -3506,6 +3856,7 @@
     {
       "id": "ID_B351",
       "source": "TFL2S2.DLL",
+      "category": 7,
       "question": "الغدة الصفراوية هي التي تفرز هرمون الأنسولين",
       "answers": [
         "صواب",
@@ -3516,6 +3867,7 @@
     {
       "id": "ID_B352",
       "source": "TFL2S2.DLL",
+      "category": 7,
       "question": "وظيفة الطحال هي تكوين كرات الدم الحمراء",
       "answers": [
         "صواب",
@@ -3526,6 +3878,7 @@
     {
       "id": "ID_B353",
       "source": "TFL2S2.DLL",
+      "category": 7,
       "question": "النسبة التي تحويها الأرجل من عظام جسم الإنسان هي ربع عظام جسم الانسان",
       "answers": [
         "صواب",
@@ -3536,6 +3889,7 @@
     {
       "id": "ID_B354",
       "source": "TFL2S2.DLL",
+      "category": 7,
       "question": "عدد الإلكترونات الموجودة في ذرة الهليوم إلكترون واحد",
       "answers": [
         "صواب",
@@ -3546,6 +3900,7 @@
     {
       "id": "ID_B355",
       "source": "TFL2S2.DLL",
+      "category": 7,
       "question": "يأتي التجشؤ من المعدة",
       "answers": [
         "صواب",
@@ -3556,6 +3911,7 @@
     {
       "id": "ID_B356",
       "source": "TFL2S2.DLL",
+      "category": 7,
       "question": "أسرع كائن حي هو النسر",
       "answers": [
         "صواب",
@@ -3566,6 +3922,7 @@
     {
       "id": "ID_B357",
       "source": "TFL2S2.DLL",
+      "category": 7,
       "question": "يستخرج العنبر من كبد الحوت",
       "answers": [
         "صواب",
@@ -3576,6 +3933,7 @@
     {
       "id": "ID_B358",
       "source": "TFL2S2.DLL",
+      "category": 7,
       "question": "أول من فتت الحصى في المثانة هو جابر بن حيان",
       "answers": [
         "صواب",
@@ -3586,6 +3944,7 @@
     {
       "id": "ID_B359",
       "source": "TFL2S2.DLL",
+      "category": 7,
       "question": "تبلغ نسبة الملح في ماء البحر 5%",
       "answers": [
         "صواب",
@@ -3596,6 +3955,7 @@
     {
       "id": "ID_B360",
       "source": "TFL2S2.DLL",
+      "category": 7,
       "question": "اليورانيوم من العناصر المعدنية ذات النظائر المشعة",
       "answers": [
         "صواب",
@@ -3606,6 +3966,7 @@
     {
       "id": "ID_B361",
       "source": "TFL2S2.DLL",
+      "category": 7,
       "question": "تستخدم نترات البوتاسيوم في المفرقعات والتسميد والزجاج",
       "answers": [
         "صواب",
@@ -3616,6 +3977,7 @@
     {
       "id": "ID_B362",
       "source": "TFL2S2.DLL",
+      "category": 7,
       "question": "السيسموجراف هو الجهاز الذي يقوم بقياس ورصد الزلازل",
       "answers": [
         "صواب",
@@ -3626,6 +3988,7 @@
     {
       "id": "ID_B363",
       "source": "TFL2S2.DLL",
+      "category": 7,
       "question": "يطلق اسم (الشاهة) على أنثى الطير الكاسر المعروف بـ ( الشاهين )",
       "answers": [
         "صواب",
@@ -3636,6 +3999,7 @@
     {
       "id": "ID_B364",
       "source": "TFL2S2.DLL",
+      "category": 7,
       "question": "تبلغ سرعة صقر الصيد في الانقضاض حوالي 350 كم/ساعة",
       "answers": [
         "صواب",
@@ -3646,6 +4010,7 @@
     {
       "id": "ID_B365",
       "source": "TFL2S2.DLL",
+      "category": 7,
       "question": "تبلغ فترة الحمل عند الكنغر 40 يوما",
       "answers": [
         "صواب",
@@ -3656,6 +4021,7 @@
     {
       "id": "ID_B366",
       "source": "TFL2S2.DLL",
+      "category": 7,
       "question": "تنتمي الحيتان إلى عائلة الثدييات",
       "answers": [
         "صواب",
@@ -3666,6 +4032,7 @@
     {
       "id": "ID_B367",
       "source": "TFL2S2.DLL",
+      "category": 7,
       "question": "يستخدم البولاريمتر في تحليل الضوء",
       "answers": [
         "صواب",
@@ -3676,6 +4043,7 @@
     {
       "id": "ID_B368",
       "source": "TFL2S2.DLL",
+      "category": 7,
       "question": "المادة البديلة عن السكر الطبيعي هي الجلوكوز",
       "answers": [
         "صواب",
@@ -3686,6 +4054,7 @@
     {
       "id": "ID_B369",
       "source": "TFL2S2.DLL",
+      "category": 7,
       "question": "الجهاز المستخدم لبيان التمدد الطولي لساق معدنية هو البولاريمتر",
       "answers": [
         "صواب",
@@ -3696,6 +4065,7 @@
     {
       "id": "ID_B370",
       "source": "TFL2S2.DLL",
+      "category": 7,
       "question": "عدد الأجفان عند الطيور هو 6",
       "answers": [
         "صواب",
@@ -3706,6 +4076,7 @@
     {
       "id": "ID_B371",
       "source": "TFL2S2.DLL",
+      "category": 7,
       "question": "أكبر أنواع الأسماك هو سمك القرش",
       "answers": [
         "صواب",
@@ -3716,6 +4087,7 @@
     {
       "id": "ID_B372",
       "source": "TFL2S2.DLL",
+      "category": 7,
       "question": "أول من شرح الدورة الدموية وعلمها بصورة صحيحة هو الرازي",
       "answers": [
         "صواب",
@@ -3726,6 +4098,7 @@
     {
       "id": "ID_B373",
       "source": "TFL2S2.DLL",
+      "category": 7,
       "question": "النبات الذي يرسل جذوره إلى باطن الأرض بحثا عن الماء هو نبات إبرة آدم",
       "answers": [
         "صواب",
@@ -3736,6 +4109,7 @@
     {
       "id": "ID_B374",
       "source": "TFL2S2.DLL",
+      "category": 7,
       "question": "الطين اليابس هو الفخار",
       "answers": [
         "صواب",
@@ -3746,6 +4120,7 @@
     {
       "id": "ID_B375",
       "source": "TFL2S2.DLL",
+      "category": 7,
       "question": "يؤخذ أفضل أنواع الصوف من حيوان الامنج",
       "answers": [
         "صواب",
@@ -3756,6 +4131,7 @@
     {
       "id": "ID_B376",
       "source": "TFL2S2.DLL",
+      "category": 7,
       "question": "يتساوى حجم الخلية في جسم الفيل مع حجم الخلية في جسم الفأر",
       "answers": [
         "صواب",
@@ -3766,6 +4142,7 @@
     {
       "id": "ID_B377",
       "source": "TFL2S2.DLL",
+      "category": 7,
       "question": "النانوجرام هو أصغر وحدة قياس للوزن",
       "answers": [
         "صواب",
@@ -3776,6 +4153,7 @@
     {
       "id": "ID_B378",
       "source": "TFL2S2.DLL",
+      "category": 7,
       "question": "وظيفة العصارة المرارية تقوم بتحويل المواد الكربوهيدراتية إلى سكر",
       "answers": [
         "صواب",
@@ -3786,6 +4164,7 @@
     {
       "id": "ID_B379",
       "source": "TFL2S2.DLL",
+      "category": 7,
       "question": "تبلغ ملوحة البحر الميت بالمقارنة بالمحيطات  سبع مرات",
       "answers": [
         "صواب",
@@ -3796,6 +4175,7 @@
     {
       "id": "ID_B380",
       "source": "TFL2S2.DLL",
+      "category": 7,
       "question": "يستطيع الضوء النفاذ في مياه البحر إلى عمق حوالي 100 قدم",
       "answers": [
         "صواب",
@@ -3806,6 +4186,7 @@
     {
       "id": "ID_B381",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "التقويم السرياني هو شمسي",
       "answers": [
         "صواب",
@@ -3816,6 +4197,7 @@
     {
       "id": "ID_B382",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "يختلف طول الإنسان في الصباح عنه في المساء",
       "answers": [
         "صواب",
@@ -3826,6 +4208,7 @@
     {
       "id": "ID_B383",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "تسمع الكوبرا بآذانها",
       "answers": [
         "صواب",
@@ -3836,6 +4219,7 @@
     {
       "id": "ID_B384",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "أول أمين عام لجامعة الدول العربية هو عبد الرحمن باشا عزام",
       "answers": [
         "صواب",
@@ -3846,6 +4230,7 @@
     {
       "id": "ID_B385",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "الديموجراف هو علم أحوال المجتمع الإنساني من حيث المواليد والوفيات والهجرة والزواج",
       "answers": [
         "صواب",
@@ -3856,6 +4241,7 @@
     {
       "id": "ID_B386",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "أول حوض سباحة في العالم حوض بيرلس في شمال لندن",
       "answers": [
         "صواب",
@@ -3866,6 +4252,7 @@
     {
       "id": "ID_B387",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "أول مؤسس لمنظمة الصليب الأحمر الدولية السويسرية هو جون هنري دوناينت في 1864 م",
       "answers": [
         "صواب",
@@ -3876,6 +4263,7 @@
     {
       "id": "ID_B388",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "بلغت مدة أول رحلة طيران فوق الأطلنطي 16 ساعة  و12 دقيقة",
       "answers": [
         "صواب",
@@ -3886,6 +4274,7 @@
     {
       "id": "ID_B389",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "كليوباترا هي ملكة مصرية الجنسية",
       "answers": [
         "صواب",
@@ -3896,6 +4285,7 @@
     {
       "id": "ID_B390",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "أقيم أول سباق سيارات في التاريخ سنة 1958م",
       "answers": [
         "صواب",
@@ -3906,6 +4296,7 @@
     {
       "id": "ID_B391",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "يقع برج بيزا المائل في مدينة روما الإيطالية",
       "answers": [
         "صواب",
@@ -3916,6 +4307,7 @@
     {
       "id": "ID_B392",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "العقاب الأصلع هو الطائر القومي للولايات المتحدة الأمريكية",
       "answers": [
         "صواب",
@@ -3926,6 +4318,7 @@
     {
       "id": "ID_B393",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "أهم الطرق المستخدمة بنجاح للتنقيب عن البترول جيوفيزيقيا هي الطريقة السمسمية",
       "answers": [
         "صواب",
@@ -3936,6 +4329,7 @@
     {
       "id": "ID_B394",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "يزن الجالون الأمريكي الواحد خمسة كيلو مترات  وثلاثة أمتار من الماء",
       "answers": [
         "صواب",
@@ -3946,6 +4340,7 @@
     {
       "id": "ID_B395",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "الدولة التي يسميها أهلها ( بهارات ) هي الهند",
       "answers": [
         "صواب",
@@ -3956,6 +4351,7 @@
     {
       "id": "ID_B396",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "دقات قلب الفيل أسرع من دقات قلب الفأر",
       "answers": [
         "صواب",
@@ -3966,6 +4362,7 @@
     {
       "id": "ID_B397",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "الحيوان الذي يعتبر المصدر الأول للحليب في العالم هو الماعز",
       "answers": [
         "صواب",
@@ -3976,6 +4373,7 @@
     {
       "id": "ID_B398",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "يقع مقر منظمة الصحة العالمية في ستوكهولم",
       "answers": [
         "صواب",
@@ -3986,6 +4384,7 @@
     {
       "id": "ID_B399",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "اليابان هي الدولة التي تمتلك أكبر أسطول طيران في العالم",
       "answers": [
         "صواب",
@@ -3996,6 +4395,7 @@
     {
       "id": "ID_B400",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "أول مرة منحت فيها جائزة نوبل للسلام  في عام 1900م",
       "answers": [
         "صواب",
@@ -4006,6 +4406,7 @@
     {
       "id": "ID_B401",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "العيون الأكثر حساسية للضوء هي الزرقاء",
       "answers": [
         "صواب",
@@ -4016,6 +4417,7 @@
     {
       "id": "ID_B402",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "شريعة حمورابي هي أقدم شريعة في التاريخ",
       "answers": [
         "صواب",
@@ -4026,6 +4428,7 @@
     {
       "id": "ID_B403",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "الحركة التي يقوم بها الجسم وتصل سرعتها إلى 320 كم/ساعة هي العطس",
       "answers": [
         "صواب",
@@ -4036,6 +4439,7 @@
     {
       "id": "ID_B404",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "اسم أم هارون الرشيد هو الخيزران",
       "answers": [
         "صواب",
@@ -4046,6 +4450,7 @@
     {
       "id": "ID_B405",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "تقع منظمة الطيران المدني في باريس",
       "answers": [
         "صواب",
@@ -4056,6 +4461,7 @@
     {
       "id": "ID_B406",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "تقع منظمة الأغذية والزراعة في روما",
       "answers": [
         "صواب",
@@ -4066,6 +4472,7 @@
     {
       "id": "ID_B407",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "كلمة همالايا معناها القمة العالية",
       "answers": [
         "صواب",
@@ -4076,6 +4483,7 @@
     {
       "id": "ID_B408",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "أنشىء المجمع العلمي بالعراق عام 1937م",
       "answers": [
         "صواب",
@@ -4086,6 +4494,7 @@
     {
       "id": "ID_B409",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "أنشىء المجمع العلمي بدمشق عام 1991م",
       "answers": [
         "صواب",
@@ -4096,6 +4505,7 @@
     {
       "id": "ID_B410",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "الدولة التي لديها مشروع لجر جبل جليدي هي السعودية",
       "answers": [
         "صواب",
@@ -4106,6 +4516,7 @@
     {
       "id": "ID_B411",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "يوجد مركز حلف شمال الأطلنطي في وارسو",
       "answers": [
         "صواب",
@@ -4116,6 +4527,7 @@
     {
       "id": "ID_B412",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "كان قراقوش وزيرا في مصر في عهد هاورن الرشيد",
       "answers": [
         "صواب",
@@ -4126,6 +4538,7 @@
     {
       "id": "ID_B413",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "لغة الهند القديمة هي الهندوسية",
       "answers": [
         "صواب",
@@ -4136,6 +4549,7 @@
     {
       "id": "ID_B414",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "حفر أول بئر للبترول في العالم في القرن 18",
       "answers": [
         "صواب",
@@ -4146,6 +4560,7 @@
     {
       "id": "ID_B415",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "النورس هو الطائر الذي لاتتأثر عيناه بالضوء الشديد",
       "answers": [
         "صواب",
@@ -4156,6 +4571,7 @@
     {
       "id": "ID_B416",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "تقع مكتبة الأسكوريال في أسبانيا",
       "answers": [
         "صواب",
@@ -4166,6 +4582,7 @@
     {
       "id": "ID_B417",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "يقع جبل أولمبوس على سطح المريخ",
       "answers": [
         "صواب",
@@ -4176,6 +4593,7 @@
     {
       "id": "ID_B418",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "وحدة العملة في جنوب أفريقيا هي الرند",
       "answers": [
         "صواب",
@@ -4186,6 +4604,7 @@
     {
       "id": "ID_B419",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "وحدة العملة في بيرو هي السول",
       "answers": [
         "صواب",
@@ -4196,6 +4615,7 @@
     {
       "id": "ID_B420",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "اسم أول سفينة فضاء وصلت الى المريخ هي فاينكنج",
       "answers": [
         "صواب",
@@ -4206,6 +4626,7 @@
     {
       "id": "ID_B421",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "كان اسم ملوك الفرس قديمًا قياصرة",
       "answers": [
         "صواب",
@@ -4216,6 +4637,7 @@
     {
       "id": "ID_B422",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "اسم زوجة الملك لويس السادس عشر هي أوجيني",
       "answers": [
         "صواب",
@@ -4226,6 +4648,7 @@
     {
       "id": "ID_B423",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "عدد الولايات في الولايات المتحدة الامريكية 50 ولاية",
       "answers": [
         "صواب",
@@ -4236,6 +4659,7 @@
     {
       "id": "ID_B424",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "حشيشة الذب هي نوع من التبغ",
       "answers": [
         "صواب",
@@ -4246,6 +4670,7 @@
     {
       "id": "ID_B425",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "تقع جامعة (عليكرة) الإسلامية في إيران",
       "answers": [
         "صواب",
@@ -4256,6 +4681,7 @@
     {
       "id": "ID_B426",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "اللغة الرسمية للفلبين هي اللاتينية",
       "answers": [
         "صواب",
@@ -4266,6 +4692,7 @@
     {
       "id": "ID_B427",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "البيزو هي وحدة العملة في المكسيك",
       "answers": [
         "صواب",
@@ -4276,6 +4703,7 @@
     {
       "id": "ID_B428",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "تبلغ مدة تعمير شجرة الزيتون 1000 عام",
       "answers": [
         "صواب",
@@ -4286,6 +4714,7 @@
     {
       "id": "ID_B429",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "وقعت ثورة الملاكمين في الصين",
       "answers": [
         "صواب",
@@ -4296,6 +4725,7 @@
     {
       "id": "ID_B430",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "تقع واحة باريس في مصر",
       "answers": [
         "صواب",
@@ -4306,6 +4736,7 @@
     {
       "id": "ID_B431",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "رمز الفاشية هو الصليب المعقوف",
       "answers": [
         "صواب",
@@ -4316,6 +4747,7 @@
     {
       "id": "ID_B432",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "استخدمت الغواصة النووية في عام 1958م",
       "answers": [
         "صواب",
@@ -4326,6 +4758,7 @@
     {
       "id": "ID_B433",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "يطلق وصف الطابور الخامس على الجواسيس",
       "answers": [
         "صواب",
@@ -4336,6 +4769,7 @@
     {
       "id": "ID_B434",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "الرتبة العسكرية لمن يضع على كتفه ثلاث نجوم هي عميد",
       "answers": [
         "صواب",
@@ -4346,6 +4780,7 @@
     {
       "id": "ID_B435",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "عملة النمسا هي الشلن",
       "answers": [
         "صواب",
@@ -4356,6 +4791,7 @@
     {
       "id": "ID_B436",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "الدب الأسود هو الذي يتسلق الأشجار طوال حياته",
       "answers": [
         "صواب",
@@ -4366,6 +4802,7 @@
     {
       "id": "ID_B437",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "توجد منظمة التغذية والزراعة (الفاو) في  هولندا",
       "answers": [
         "صواب",
@@ -4376,6 +4813,7 @@
     {
       "id": "ID_B438",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "منظمة التغذية والزراعة هي منظمة فاسا",
       "answers": [
         "صواب",
@@ -4386,6 +4824,7 @@
     {
       "id": "ID_B439",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "بيرو تعتبر الموطن الأصلي للبطاطة",
       "answers": [
         "صواب",
@@ -4396,6 +4835,7 @@
     {
       "id": "ID_B440",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "الحيوان المرسوم في علم أثيوبيا هو الأسد",
       "answers": [
         "صواب",
@@ -4406,6 +4846,7 @@
     {
       "id": "ID_B441",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "رمز علم موريتانيا هو الهلال والنجمة",
       "answers": [
         "صواب",
@@ -4416,6 +4857,7 @@
     {
       "id": "ID_B442",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "كلمة هيروغليفي تعني الحفر المقدس",
       "answers": [
         "صواب",
@@ -4426,6 +4868,7 @@
     {
       "id": "ID_B443",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "رومل ثعلب الصحراء مات منتحراً",
       "answers": [
         "صواب",
@@ -4436,6 +4879,7 @@
     {
       "id": "ID_B444",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "نسبة المسلمين في أفغانستان هي 85 %",
       "answers": [
         "صواب",
@@ -4446,6 +4890,7 @@
     {
       "id": "ID_B445",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "توجد توجد منطقة بحر الهدوء على سطح القمر",
       "answers": [
         "صواب",
@@ -4456,6 +4901,7 @@
     {
       "id": "ID_B446",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "الأحرف الأولى لكلمات حزب العمل الوطني الإشتراكي الألماني تكون كلمة نازي",
       "answers": [
         "صواب",
@@ -4466,6 +4912,7 @@
     {
       "id": "ID_B447",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "أكثر دول الأوبك إنتاجا للنفط هي الكويت",
       "answers": [
         "صواب",
@@ -4476,6 +4923,7 @@
     {
       "id": "ID_B448",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "كان الفراعنة يحضرون البخور من الصومال",
       "answers": [
         "صواب",
@@ -4486,6 +4934,7 @@
     {
       "id": "ID_B449",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "يوجد مقر منظمة العمل الدولية في جنيف",
       "answers": [
         "صواب",
@@ -4496,6 +4945,7 @@
     {
       "id": "ID_B450",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "متوسط عمر الفيل هو 70 عاما",
       "answers": [
         "صواب",
@@ -4506,6 +4956,7 @@
     {
       "id": "ID_B451",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "التقويم السرياني هو تقويم قمري",
       "answers": [
         "صواب",
@@ -4516,6 +4967,7 @@
     {
       "id": "ID_B452",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "يطلق على القواعد العامة للأداب والسلوك الإجتماعي السليم اسم بروتوكول",
       "answers": [
         "صواب",
@@ -4526,6 +4978,7 @@
     {
       "id": "ID_B453",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "يتكلم سكان شيلي اللغة الأسبانية",
       "answers": [
         "صواب",
@@ -4536,6 +4989,7 @@
     {
       "id": "ID_B454",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "عدد اللغات الرسمية في بلجيكا هو 3 لغات",
       "answers": [
         "صواب",
@@ -4546,6 +5000,7 @@
     {
       "id": "ID_B455",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "أول من عرف البارود وأشعله هم الهنود",
       "answers": [
         "صواب",
@@ -4556,6 +5011,7 @@
     {
       "id": "ID_B456",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "الموطن الأصلي للباذنجان هي مصر",
       "answers": [
         "صواب",
@@ -4566,6 +5022,7 @@
     {
       "id": "ID_B457",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "هوك هو صاروخ أمريكي",
       "answers": [
         "صواب",
@@ -4576,6 +5033,7 @@
     {
       "id": "ID_B458",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "توجد أعلى الأشجار في العالم في سان فرانسيسكو",
       "answers": [
         "صواب",
@@ -4586,6 +5044,7 @@
     {
       "id": "ID_B459",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "أكبر حيوان في البر والبحر هو الحوت الأزرق",
       "answers": [
         "صواب",
@@ -4596,6 +5055,7 @@
     {
       "id": "ID_B460",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "عدد اللغات المستخدمة في العالم 860 لغة",
       "answers": [
         "صواب",
@@ -4606,6 +5066,7 @@
     {
       "id": "ID_B461",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "عدد الدول العربية التي يزين علمها الهلال  هي 5 دول",
       "answers": [
         "صواب",
@@ -4616,6 +5077,7 @@
     {
       "id": "ID_B462",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "المنظمة التي إختصار أحرفها الأولى WHO هي منظمة العمل الدولية",
       "answers": [
         "صواب",
@@ -4626,6 +5088,7 @@
     {
       "id": "ID_B463",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "الثقلان هما السماء والأرض",
       "answers": [
         "صواب",
@@ -4636,6 +5099,7 @@
     {
       "id": "ID_B464",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "أجريت أول عملية زراعة للقلب في 1976م",
       "answers": [
         "صواب",
@@ -4646,6 +5110,7 @@
     {
       "id": "ID_B465",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "يوجد ميدان بيكاديلي في اليونان",
       "answers": [
         "صواب",
@@ -4656,6 +5121,7 @@
     {
       "id": "ID_B466",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "العملة المتداولة في جيبوتي هي الفرنك",
       "answers": [
         "صواب",
@@ -4666,6 +5132,7 @@
     {
       "id": "ID_B467",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "يوجد مقر وكالة الأسوشيتد برس في لندن",
       "answers": [
         "صواب",
@@ -4676,6 +5143,7 @@
     {
       "id": "ID_B468",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "يقع المقر الرسمي لمنظمة الأوبك في فالفا",
       "answers": [
         "صواب",
@@ -4686,6 +5154,7 @@
     {
       "id": "ID_B469",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "حكم ببراءة جان دارك بعد إعدامها بـ  25 سنة",
       "answers": [
         "صواب",
@@ -4696,6 +5165,7 @@
     {
       "id": "ID_B470",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "كلمة ماهاتما في اللغة الهندية تعني الروح العظيمة",
       "answers": [
         "صواب",
@@ -4706,6 +5176,7 @@
     {
       "id": "ID_B471",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "آخر ملوك الأسرة الحاكمة في مصر هو الملك أحمد فؤاد",
       "answers": [
         "صواب",
@@ -4716,6 +5187,7 @@
     {
       "id": "ID_B472",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "البصرة هي المدينة العربية التي فيها أكثر من 3 ملايين نخلة",
       "answers": [
         "صواب",
@@ -4726,6 +5198,7 @@
     {
       "id": "ID_B473",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "كلمة طرابيزندة اسم اطلقه العرب على البحر الأسود",
       "answers": [
         "صواب",
@@ -4736,6 +5209,7 @@
     {
       "id": "ID_B474",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "أول دول العالم تعدادًا للسكان هي الصين",
       "answers": [
         "صواب",
@@ -4746,6 +5220,7 @@
     {
       "id": "ID_B475",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "أول من عرفوا رياضة اليوجا هم اليابانيون",
       "answers": [
         "صواب",
@@ -4756,6 +5231,7 @@
     {
       "id": "ID_B476",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "الجزيرة التي يوجد على علمها خريطة لها هي جزيرة قبرص",
       "answers": [
         "صواب",
@@ -4766,6 +5242,7 @@
     {
       "id": "ID_B477",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "أصل تسمية مدينة بغداد عاصمة العراق هو فارسي",
       "answers": [
         "صواب",
@@ -4776,6 +5253,7 @@
     {
       "id": "ID_B478",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "في سنة 1976م دفعت الهند مبالغ للمواطنين مقابل تعاطي عقاقير توقف إخصابهم",
       "answers": [
         "صواب",
@@ -4786,6 +5264,7 @@
     {
       "id": "ID_B479",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "يوجد أكبر حقول النفط القطري في خان",
       "answers": [
         "صواب",
@@ -4796,6 +5275,7 @@
     {
       "id": "ID_B480",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "يوجد أطول خط أنابيب بترول في العالم في سيبيريا",
       "answers": [
         "صواب",
@@ -4806,6 +5286,7 @@
     {
       "id": "ID_B481",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "أقيمت أول مطبعة عربية في البصرة",
       "answers": [
         "صواب",
@@ -4816,6 +5297,7 @@
     {
       "id": "ID_B482",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "الفيروز هو أحجار تتركب من النحاس  وفوسفات الألومنيوم",
       "answers": [
         "صواب",
@@ -4826,6 +5308,7 @@
     {
       "id": "ID_B483",
       "source": "TFL2S2.DLL",
+      "category": 8,
       "question": "تلستار هو الاسم الذي أطلق على أول مركز لأبحاث الفضاء",
       "answers": [
         "صواب",
@@ -4836,6 +5319,7 @@
     {
       "id": "ID_B484",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل يجوز في الاسلام عقد النكاح بشهادة رجل وامرأة؟",
       "answers": [
         "صواب",
@@ -4846,6 +5330,7 @@
     {
       "id": "ID_B485",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل صحيح أن موقعة ذات الصواري وقعت قبل ذات السلاسل ؟",
       "answers": [
         "صواب",
@@ -4856,6 +5341,7 @@
     {
       "id": "ID_B486",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "أول أنصاري بايع أبا بكر هو بشير الأنصاري",
       "answers": [
         "صواب",
@@ -4866,6 +5352,7 @@
     {
       "id": "ID_B487",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "الذين أخذتهم الصيحة هم قوم عاد",
       "answers": [
         "صواب",
@@ -4876,6 +5363,7 @@
     {
       "id": "ID_B488",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل صحيح أن علي بن أبي طالب هو أول من آمن من الغلمان وهو بعد لم يبلغ الحلم واتبع وهو منيب؟",
       "answers": [
         "صواب",
@@ -4886,6 +5374,7 @@
     {
       "id": "ID_B489",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "أول معركة إسلامية بحرية هي فتح القسطنطينية",
       "answers": [
         "صواب",
@@ -4896,6 +5385,7 @@
     {
       "id": "ID_B490",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "أول مدينة بناها المسلمون خارج الجزيرة العربية هي مدينة القاهرة",
       "answers": [
         "صواب",
@@ -4906,6 +5396,7 @@
     {
       "id": "ID_B491",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "فرض الحج في السنة الثامنة من الهجرة",
       "answers": [
         "صواب",
@@ -4916,6 +5407,7 @@
     {
       "id": "ID_B492",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "عدد الآيات القرآنية التي تحدثت عن الجهاد ثلاثة",
       "answers": [
         "صواب",
@@ -4926,6 +5418,7 @@
     {
       "id": "ID_B493",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "أرسل سيدنا صالح إلى قوم تبع",
       "answers": [
         "صواب",
@@ -4936,6 +5429,7 @@
     {
       "id": "ID_B494",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "الأم التي لم تلد هي أم القرى",
       "answers": [
         "صواب",
@@ -4946,6 +5440,7 @@
     {
       "id": "ID_B495",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل عبد الله بن أم مكتوم رضي الله عنه هو المقصود بالأعمى في سورة عبس وتولى ؟",
       "answers": [
         "صواب",
@@ -4956,6 +5451,7 @@
     {
       "id": "ID_B496",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "الزهروان في القرآن هما سورتي البقرة وآل عمران",
       "answers": [
         "صواب",
@@ -4966,6 +5462,7 @@
     {
       "id": "ID_B497",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "عدد الأنبياء الذي ورد ذكرهم في القرآن  20 نبيا",
       "answers": [
         "صواب",
@@ -4976,6 +5473,7 @@
     {
       "id": "ID_B498",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل صحيح أن سورة الناس هي السورة التي تنتهي جميع آياتها بحرف السين ؟",
       "answers": [
         "صواب",
@@ -4986,6 +5484,7 @@
     {
       "id": "ID_B499",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل سورة التوبة هي التي بها سجدتان ؟",
       "answers": [
         "صواب",
@@ -4996,6 +5495,7 @@
     {
       "id": "ID_B500",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "عدد السجدات في جزء عم اثنتان",
       "answers": [
         "صواب",
@@ -5006,6 +5506,7 @@
     {
       "id": "ID_B501",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "أرسل سيدنا هود عليه السلام إلى قوم عاد",
       "answers": [
         "صواب",
@@ -5016,6 +5517,7 @@
     {
       "id": "ID_B502",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل عمرو بن هشام هو رأس الكفر ؟",
       "answers": [
         "صواب",
@@ -5026,6 +5528,7 @@
     {
       "id": "ID_B503",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل صحيح أنه لايصح أن تحج المرأة عن زوجها ؟",
       "answers": [
         "صواب",
@@ -5036,6 +5539,7 @@
     {
       "id": "ID_B504",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل فرض الصوم في السنة الرابعة للهجرة ؟",
       "answers": [
         "صواب",
@@ -5046,6 +5550,7 @@
     {
       "id": "ID_B505",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "عدد التكبيرات في الصلاة على الميت أربعة",
       "answers": [
         "صواب",
@@ -5056,6 +5561,7 @@
     {
       "id": "ID_B506",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هاجرت السيدة خديجة بنت خويلد عام 2 هجرية",
       "answers": [
         "صواب",
@@ -5066,6 +5572,7 @@
     {
       "id": "ID_B507",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "يقع مقر رابطة العالم الإسلامي في الرياض",
       "answers": [
         "صواب",
@@ -5076,6 +5583,7 @@
     {
       "id": "ID_B508",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "فتح المسلمون جزيرة مالطة عام 870 م",
       "answers": [
         "صواب",
@@ -5086,6 +5594,7 @@
     {
       "id": "ID_B509",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل صلاة الخسوف فرض على كل مسلم ؟",
       "answers": [
         "صواب",
@@ -5096,6 +5605,7 @@
     {
       "id": "ID_B510",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "وقعت غزوة حمراء الأسد في 320 ه",
       "answers": [
         "صواب",
@@ -5106,6 +5616,7 @@
     {
       "id": "ID_B511",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "كان عدد الأصنام حول الكعبة 100 صنم",
       "answers": [
         "صواب",
@@ -5116,6 +5627,7 @@
     {
       "id": "ID_B512",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل صحيح أن عمرو بن العاص هو الذي فتح غزة ونابلس ويافا واللد ؟",
       "answers": [
         "صواب",
@@ -5126,6 +5638,7 @@
     {
       "id": "ID_B513",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل سورة النمل هي السورة التي ذكرت فيها أحكام الظهار ؟",
       "answers": [
         "صواب",
@@ -5136,6 +5649,7 @@
     {
       "id": "ID_B514",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل تعد نيجيريا هي أكبر دولة إسلامية من حيث عدد السكان ؟",
       "answers": [
         "صواب",
@@ -5146,6 +5660,7 @@
     {
       "id": "ID_B515",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل فاتح شمال أفريقيا هو خالد بن الوليد ؟",
       "answers": [
         "صواب",
@@ -5156,6 +5671,7 @@
     {
       "id": "ID_B516",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "توفيت حفصة بنت عمر زوج الرسول عام 45 هـ",
       "answers": [
         "صواب",
@@ -5166,6 +5682,7 @@
     {
       "id": "ID_B517",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "أول من ألف في أحكام القرآن هو علي بن أبي طالب",
       "answers": [
         "صواب",
@@ -5176,6 +5693,7 @@
     {
       "id": "ID_B518",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل مصعب بن عمير هو الذي أرسله النبي ( ص ) الى المدينة بعد بيعة العقبة الأولى ؟",
       "answers": [
         "صواب",
@@ -5186,6 +5704,7 @@
     {
       "id": "ID_B519",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "توفى موسى بن نصير عام 90 ه",
       "answers": [
         "صواب",
@@ -5196,6 +5715,7 @@
     {
       "id": "ID_B520",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل فاطمة بنت أسد هي المرأة التي كفنها النبي  بقميصه؟",
       "answers": [
         "صواب",
@@ -5206,6 +5726,7 @@
     {
       "id": "ID_B521",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "كانت غزوة دومة الجندل في 5 هـ",
       "answers": [
         "صواب",
@@ -5216,6 +5737,7 @@
     {
       "id": "ID_B522",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل يصح الحج دون الوقوف بعرفه؟",
       "answers": [
         "صواب",
@@ -5226,6 +5748,7 @@
     {
       "id": "ID_B523",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "وقعت غزوة الأحزاب سنة 5 هـ",
       "answers": [
         "صواب",
@@ -5236,6 +5759,7 @@
     {
       "id": "ID_B524",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "وقعت غزوة بني قريظة عام 15 هـ",
       "answers": [
         "صواب",
@@ -5246,6 +5770,7 @@
     {
       "id": "ID_B525",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "وقعت موقعة (بلاط الشهداء) في شمال غرب أفريقيا",
       "answers": [
         "صواب",
@@ -5256,6 +5781,7 @@
     {
       "id": "ID_B526",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "فرض الحج على المسلمين في سنة 13 هـ",
       "answers": [
         "صواب",
@@ -5266,6 +5792,7 @@
     {
       "id": "ID_B527",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "حب رسول الله (ص) هو أسامة بن زيد",
       "answers": [
         "صواب",
@@ -5276,6 +5803,7 @@
     {
       "id": "ID_B528",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "عدد أحاديث (صحيح مسلم) 7275 حديثا",
       "answers": [
         "صواب",
@@ -5286,6 +5814,7 @@
     {
       "id": "ID_B529",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل كربلاء هي المعركة التي استشهد فيها الإمام الحسين ؟",
       "answers": [
         "صواب",
@@ -5296,6 +5825,7 @@
     {
       "id": "ID_B530",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل أسامة بن زيد هو الصحابي الذي مثل به مسيلمة الكذاب ؟",
       "answers": [
         "صواب",
@@ -5306,6 +5836,7 @@
     {
       "id": "ID_B531",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "وقعت معركة اليرموك عام 636م",
       "answers": [
         "صواب",
@@ -5316,6 +5847,7 @@
     {
       "id": "ID_B532",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل فاطمة بنت عمر هي أم علي بن أبي طالب ؟",
       "answers": [
         "صواب",
@@ -5326,6 +5858,7 @@
     {
       "id": "ID_B533",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "وقعت غزوة حنين في 9 هـ",
       "answers": [
         "صواب",
@@ -5336,6 +5869,7 @@
     {
       "id": "ID_B534",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "النمرود بن كنعان هو الملك الذي حاج إبراهيم في ربه",
       "answers": [
         "صواب",
@@ -5346,6 +5880,7 @@
     {
       "id": "ID_B535",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل بردة الرسول هي أشهر بردة في التاريخ الإسلامي؟",
       "answers": [
         "صواب",
@@ -5356,6 +5891,7 @@
     {
       "id": "ID_B536",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل يتم رمي جمار العقبة في يوم الوقوف على عرفات؟",
       "answers": [
         "صواب",
@@ -5366,6 +5902,7 @@
     {
       "id": "ID_B537",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل ثاني الصحابة في رواية الحديث هو أنس بن مالك؟",
       "answers": [
         "صواب",
@@ -5376,6 +5913,7 @@
     {
       "id": "ID_B538",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل أبو عبيدة بن الجراح هو الصحابي الذي أوفده الرسول ( ص ) إلى المقوقس ؟",
       "answers": [
         "صواب",
@@ -5386,6 +5924,7 @@
     {
       "id": "ID_B539",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل النبي الذي أرسل إلى أهل نينوى هو صالح ؟",
       "answers": [
         "صواب",
@@ -5396,6 +5935,7 @@
     {
       "id": "ID_B540",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل حسان بن ثابت هو شاعر الرسول ؟",
       "answers": [
         "صواب",
@@ -5406,6 +5946,7 @@
     {
       "id": "ID_B541",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "أول مولود في الإسلام هو عبد الله بن الزبير",
       "answers": [
         "صواب",
@@ -5416,6 +5957,7 @@
     {
       "id": "ID_B542",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل مولد الخليفة عمر بن عبد العزيز كان في البصرة ؟",
       "answers": [
         "صواب",
@@ -5426,6 +5968,7 @@
     {
       "id": "ID_B543",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل أطول خلافة في عهود الخلفاء الراشدين هي خلافة عمر بن الخطاب ؟",
       "answers": [
         "صواب",
@@ -5436,6 +5979,7 @@
     {
       "id": "ID_B544",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل أول شهيد في غزوة أحد هو حمزة عم الرسول ؟",
       "answers": [
         "صواب",
@@ -5446,6 +5990,7 @@
     {
       "id": "ID_B545",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل ذكرت أحكام الذبائح في سورة المائدة ؟",
       "answers": [
         "صواب",
@@ -5456,6 +6001,7 @@
     {
       "id": "ID_B546",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "توفي خالد بن الوليد في سنة 21 هـ",
       "answers": [
         "صواب",
@@ -5466,6 +6012,7 @@
     {
       "id": "ID_B547",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل تولى أربعة من أبناء عبد الملك بن مروان الخلافة ؟",
       "answers": [
         "صواب",
@@ -5476,6 +6023,7 @@
     {
       "id": "ID_B548",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "دفن خالد بن الوليد في سوريا",
       "answers": [
         "صواب",
@@ -5486,6 +6034,7 @@
     {
       "id": "ID_B549",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل صحيح أنه دامت خلافة عمر بن الخطاب 15 سنة ؟",
       "answers": [
         "صواب",
@@ -5496,6 +6045,7 @@
     {
       "id": "ID_B550",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "من ش،هداء غزوة أحد حمزة عم النبي (ص)",
       "answers": [
         "صواب",
@@ -5506,6 +6056,7 @@
     {
       "id": "ID_B551",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "عدد مصارف الزكاة خمسة",
       "answers": [
         "صواب",
@@ -5516,6 +6067,7 @@
     {
       "id": "ID_B552",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "قائد جيش القادسية هو سعد بن أبي وقاص",
       "answers": [
         "صواب",
@@ -5526,6 +6078,7 @@
     {
       "id": "ID_B553",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "آلاء الله هي نعمه وفضله الكثير",
       "answers": [
         "صواب",
@@ -5536,6 +6089,7 @@
     {
       "id": "ID_B554",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل الصحابي الذي اقترح حفر الخندق هو مصعب بن عمير ؟",
       "answers": [
         "صواب",
@@ -5546,6 +6100,7 @@
     {
       "id": "ID_B555",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "احتفل المسلمون لأول مرة بعيد الفطر في 2 هـ",
       "answers": [
         "صواب",
@@ -5556,6 +6111,7 @@
     {
       "id": "ID_B556",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "كان عدد المسلمين في غزوة ذات الرقاع 680",
       "answers": [
         "صواب",
@@ -5566,6 +6122,7 @@
     {
       "id": "ID_B557",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "مرة ذكر لفظ الآخرة في القرآن 200 مرة",
       "answers": [
         "صواب",
@@ -5576,6 +6133,7 @@
     {
       "id": "ID_B558",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "عدد أبواب المسجد الحرام 25",
       "answers": [
         "صواب",
@@ -5586,6 +6144,7 @@
     {
       "id": "ID_B559",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "أول من دخل بلاد الروم منتصرا هو خالد بن الوليد",
       "answers": [
         "صواب",
@@ -5596,6 +6155,7 @@
     {
       "id": "ID_B560",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "توفى عبد الرحمن بن عوف في 31 هـ",
       "answers": [
         "صواب",
@@ -5606,6 +6166,7 @@
     {
       "id": "ID_B561",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل الشجرة المقدسة عند الهندوس هي الزيتون ؟",
       "answers": [
         "صواب",
@@ -5616,6 +6177,7 @@
     {
       "id": "ID_B562",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "ذكر لفظ الدنيا في القرآن 115 مرة",
       "answers": [
         "صواب",
@@ -5626,6 +6188,7 @@
     {
       "id": "ID_B563",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "أقيمت أول صلاة جمعة بالأزهر الشريف  في رمضان عام 361 هـ",
       "answers": [
         "صواب",
@@ -5636,6 +6199,7 @@
     {
       "id": "ID_B564",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل الإسكندرية هي المدينة التي كان ينوي عمرو بن العاص اتخاذها عاصمة لمصر بعد الفتح  ؟",
       "answers": [
         "صواب",
@@ -5646,6 +6210,7 @@
     {
       "id": "ID_B565",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "يقع مسجد آيا صوفيا في أنقرة",
       "answers": [
         "صواب",
@@ -5656,6 +6221,7 @@
     {
       "id": "ID_B566",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل السيدة هاجر من أثيوبيا ؟",
       "answers": [
         "صواب",
@@ -5666,6 +6232,7 @@
     {
       "id": "ID_B567",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "بلغ عدد المسلمين في غزوة تبوك 20000",
       "answers": [
         "صواب",
@@ -5676,6 +6243,7 @@
     {
       "id": "ID_B568",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "32 سنة هجرية تساوي 33 سنة ميلادية",
       "answers": [
         "صواب",
@@ -5686,6 +6254,7 @@
     {
       "id": "ID_B569",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "حدثت موقعة الجمل في 25 هـ",
       "answers": [
         "صواب",
@@ -5696,6 +6265,7 @@
     {
       "id": "ID_B570",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "الديانة التي تسمح بتعدد الزوجات دون قيد هي البوذية",
       "answers": [
         "صواب",
@@ -5706,6 +6276,7 @@
     {
       "id": "ID_B571",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "الخليفة الذي تولى أربعة من أبنائه الخلافة هو معاوية بن أبي سفيان",
       "answers": [
         "صواب",
@@ -5716,6 +6287,7 @@
     {
       "id": "ID_B572",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل أبو العاصي بن ربيع هو زوج السيدة زينب بنت محمد ؟",
       "answers": [
         "صواب",
@@ -5726,6 +6298,7 @@
     {
       "id": "ID_B573",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "عدد ألفاظ القرآن الكريم 51924",
       "answers": [
         "صواب",
@@ -5736,6 +6309,7 @@
     {
       "id": "ID_B574",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل سورة الزمر مدنية ؟",
       "answers": [
         "صواب",
@@ -5746,6 +6320,7 @@
     {
       "id": "ID_B575",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل عبد شمس بن صخر هو اسم أبو هريرة في الجاهلية؟",
       "answers": [
         "صواب",
@@ -5756,6 +6331,7 @@
     {
       "id": "ID_B576",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "الصحابي الذي وضع معالم الحرم التي لم تزل حتى الآن هو كرز بن علقمة بن هلال",
       "answers": [
         "صواب",
@@ -5766,6 +6342,7 @@
     {
       "id": "ID_B577",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "أول سورة في الجزء الثامن عشر من القرآن الكريم هي سورة المؤمنون",
       "answers": [
         "صواب",
@@ -5776,6 +6353,7 @@
     {
       "id": "ID_B578",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "أول من سن الخمس من الغنيمة هو الحارث بن عبد  الله بن جحش",
       "answers": [
         "صواب",
@@ -5786,6 +6364,7 @@
     {
       "id": "ID_B579",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "أول ولي عهد في التاريخ الإسلامي هو يزيد بن معاوية",
       "answers": [
         "صواب",
@@ -5796,6 +6375,7 @@
     {
       "id": "ID_B580",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "أول إمرأة قطعت يدها بسبب السرقة هي قلابة بنت سفيان المخزومية",
       "answers": [
         "صواب",
@@ -5806,6 +6386,7 @@
     {
       "id": "ID_B581",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل القائد الثالث لجيش المسلمين في مؤتة كان عبد الله بن رواحة ؟",
       "answers": [
         "صواب",
@@ -5816,6 +6397,7 @@
     {
       "id": "ID_B582",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل عمر بن الخطاب هو قائل العبارة ( ربي كفاني فخرًا أن تكون لي ربًا ) ؟",
       "answers": [
         "صواب",
@@ -5826,6 +6408,7 @@
     {
       "id": "ID_B583",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل النبي الذي أرسل إلى أهل نينوى هو يونس عليه السلام ؟",
       "answers": [
         "صواب",
@@ -5836,6 +6419,7 @@
     {
       "id": "ID_B584",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل و،لد الرسول في عام الفيل سنة 517 م ؟",
       "answers": [
         "صواب",
@@ -5846,6 +6430,7 @@
     {
       "id": "ID_B585",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل النبي داود عليه السلام كان ملكًا ومن نسله جاء سيدنا المسيح ؟",
       "answers": [
         "صواب",
@@ -5856,6 +6441,7 @@
     {
       "id": "ID_B586",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "مفسر ومؤرخ ومحدث وفقيه ولد بمدينة بصرى بالشام هو الكندي",
       "answers": [
         "صواب",
@@ -5866,6 +6452,7 @@
     {
       "id": "ID_B587",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل عبد الله بن عباس لازم النبي ( ص ) في سفره ودعا له النبي ( ص ) بقوله ( اللهم علمه بالحكمة ) ؟",
       "answers": [
         "صواب",
@@ -5876,6 +6463,7 @@
     {
       "id": "ID_B588",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "( رب أعوذ بك من همزات الشياطين وأعوذ بك رب أن يحضرون ) ورد هذا الدعاء في سورة البقرة",
       "answers": [
         "صواب",
@@ -5886,6 +6474,7 @@
     {
       "id": "ID_B589",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "( رب اشرح لي صدري ويسر لي أمري و احلل عقدة من لساني يفقهوا قولي ) ورد هذا الدعاء في سورة طه",
       "answers": [
         "صواب",
@@ -5896,6 +6485,7 @@
     {
       "id": "ID_B590",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "( رب أنزلني منزلا مباركا وأنت خير المنزلين ) ورد هذا الدعاء في سورة آل عمران",
       "answers": [
         "صواب",
@@ -5906,6 +6496,7 @@
     {
       "id": "ID_B591",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "( رب اغفرلي وهب لي ملكًا لاينبغي لأحد من بعدي ) ورد هذا الدعاء في سورة ص",
       "answers": [
         "صواب",
@@ -5916,6 +6507,7 @@
     {
       "id": "ID_B592",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "( رب ادخلني مدخل صدق وأخرجني مخرج صدق واجعل لي من لدنك سلطانا نصيرا ) ورد هذا الدعاء في سورة إبراهيم",
       "answers": [
         "صواب",
@@ -5926,6 +6518,7 @@
     {
       "id": "ID_B593",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "( وإن جاهداك على أن تشرك بي ماليس لك به علم فلا تطعهما وصاحبهما في الدنيا معروفا ) نزلت هذه الآية في سعد بن أبي وقاص",
       "answers": [
         "صواب",
@@ -5936,6 +6529,7 @@
     {
       "id": "ID_B594",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "النبي صاحب معجزة إبراء الأكمه والأبرص وإحياء الموتى بإذن الله هو موسى علية السلام",
       "answers": [
         "صواب",
@@ -5946,6 +6540,7 @@
     {
       "id": "ID_B595",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "( إن الملوك إذا دخلوا قرية أفسدوها ) ورد ذلك على لسان بلقيس",
       "answers": [
         "صواب",
@@ -5956,6 +6551,7 @@
     {
       "id": "ID_B596",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "( وما أريد أن أخالفكم إلى ما أنهاكم عنه إن أريد إلا الإصلاح ما استطعت ) ورد ذلك على لسان شعيب",
       "answers": [
         "صواب",
@@ -5966,6 +6562,7 @@
     {
       "id": "ID_B597",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "( رب أوزعني أن أشكر نعمتك التي أنعمت علي ) ورد ذلك على لسان داود عليه السلام",
       "answers": [
         "صواب",
@@ -5976,6 +6573,7 @@
     {
       "id": "ID_B598",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل الثلاثة الذين تخلفوا عن غزوة تبوك هم كعب بن مالك ومرة بن الربيعة وهلال بن أمية ؟",
       "answers": [
         "صواب",
@@ -5986,6 +6584,7 @@
     {
       "id": "ID_B599",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل أشهر الحج هى شوال وذو القعدة وذو الحجة ؟",
       "answers": [
         "صواب",
@@ -5996,6 +6595,7 @@
     {
       "id": "ID_B600",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل أبو بكر الصديق هو الصحابى الوحيد الذي ذكر في القرآن ؟",
       "answers": [
         "صواب",
@@ -6006,6 +6606,7 @@
     {
       "id": "ID_B601",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل أكثر الأنبياء ذكرا في القرآن الكريم هو إبراهيم عليه السلام ؟",
       "answers": [
         "صواب",
@@ -6016,6 +6617,7 @@
     {
       "id": "ID_B602",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل سورة البقرة أول ما نزل من القرآن الكريم بالمدينة المنورة ؟",
       "answers": [
         "صواب",
@@ -6026,6 +6628,7 @@
     {
       "id": "ID_B603",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "سورة الأعراف هي من السور التي انتهت بسجود التلاوة",
       "answers": [
         "صواب",
@@ -6036,6 +6639,7 @@
     {
       "id": "ID_B604",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل سورة التوبة تسمى سورة القتال ؟",
       "answers": [
         "صواب",
@@ -6046,6 +6650,7 @@
     {
       "id": "ID_B605",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "أطول آية في القرآن هي آية الدين",
       "answers": [
         "صواب",
@@ -6056,6 +6661,7 @@
     {
       "id": "ID_B606",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل سورة الحج بها سجدة تلاوة واحدة ؟",
       "answers": [
         "صواب",
@@ -6066,6 +6672,7 @@
     {
       "id": "ID_B607",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل عدد آيات القرآن الكريم 6400 آية ؟",
       "answers": [
         "صواب",
@@ -6076,6 +6683,7 @@
     {
       "id": "ID_B608",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل إسحاق أخو نبي الله موسى في النسب ؟",
       "answers": [
         "صواب",
@@ -6086,6 +6694,7 @@
     {
       "id": "ID_B609",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل عدد سور القرآن الكريم في جزء ( عم ) 35 سورة ؟",
       "answers": [
         "صواب",
@@ -6096,6 +6705,7 @@
     {
       "id": "ID_B610",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل النبي الذي كفل ( مريم ) عليها السلام هو سيدنا ( شعيب ) ؟",
       "answers": [
         "صواب",
@@ -6106,6 +6716,7 @@
     {
       "id": "ID_B611",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل سورة النصر آخر سورة نزلت في القرآن الكريم ؟",
       "answers": [
         "صواب",
@@ -6116,6 +6727,7 @@
     {
       "id": "ID_B612",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل آيات المواريث في القرآن الكريم أربع آيات فقط ؟",
       "answers": [
         "صواب",
@@ -6126,6 +6738,7 @@
     {
       "id": "ID_B613",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل سورة التوبة هي من السور التي انتهت بسجود التلاوة ؟",
       "answers": [
         "صواب",
@@ -6136,6 +6749,7 @@
     {
       "id": "ID_B614",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل أول من هاجر من مكة إلى المدينة هو الزبير بن العوام ؟",
       "answers": [
         "صواب",
@@ -6146,6 +6760,7 @@
     {
       "id": "ID_B615",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "أول شهيدة في الإسلام هي سمية بنت خياط رضي الله عنها",
       "answers": [
         "صواب",
@@ -6156,6 +6771,7 @@
     {
       "id": "ID_B616",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "أول من استشهد من المسلمين هو عبد الله بن حرام رضي الله عنه",
       "answers": [
         "صواب",
@@ -6166,6 +6782,7 @@
     {
       "id": "ID_B617",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "أول من حيا الرسول بتحية الإسلام هو أبو ذر الغفاري",
       "answers": [
         "صواب",
@@ -6176,6 +6793,7 @@
     {
       "id": "ID_B618",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل أول من رفع سيفه في الإسلام هو عمر بن الخطاب؟",
       "answers": [
         "صواب",
@@ -6186,6 +6804,7 @@
     {
       "id": "ID_B619",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "أطول سورة في القرآن هي البقرة",
       "answers": [
         "صواب",
@@ -6196,6 +6815,7 @@
     {
       "id": "ID_B620",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل أطول آية في القرآن هي آية الكرسي ؟",
       "answers": [
         "صواب",
@@ -6206,6 +6826,7 @@
     {
       "id": "ID_B621",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "أعظم آية في القرآن هي آية الكرسي",
       "answers": [
         "صواب",
@@ -6216,6 +6837,7 @@
     {
       "id": "ID_B622",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل عدد السنوات التي نزل فيها القرآن عشرين سنة ؟",
       "answers": [
         "صواب",
@@ -6226,6 +6848,7 @@
     {
       "id": "ID_B623",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "عدد السور المدنية 21 سورة",
       "answers": [
         "صواب",
@@ -6236,6 +6859,7 @@
     {
       "id": "ID_B624",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "عدد السور المكية 93 سورة",
       "answers": [
         "صواب",
@@ -6246,6 +6870,7 @@
     {
       "id": "ID_B625",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل شهر رمضان من الأشهر الحرم ؟",
       "answers": [
         "صواب",
@@ -6256,6 +6881,7 @@
     {
       "id": "ID_B626",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "دخل الإسلام الأردن عام 13 هـ",
       "answers": [
         "صواب",
@@ -6266,6 +6892,7 @@
     {
       "id": "ID_B627",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل أبو طالب أكبر أعمام الرسول ( ص ) ؟",
       "answers": [
         "صواب",
@@ -6276,6 +6903,7 @@
     {
       "id": "ID_B628",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "أبو لؤلؤة المجوسي قاتل عمر بن الخطاب",
       "answers": [
         "صواب",
@@ -6286,6 +6914,7 @@
     {
       "id": "ID_B629",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل موقعة اليرموك كانت بين المسلمين والفرس ؟",
       "answers": [
         "صواب",
@@ -6296,6 +6925,7 @@
     {
       "id": "ID_B630",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "تم فتح أفغانستان على يد الأحنف بن قيس",
       "answers": [
         "صواب",
@@ -6306,6 +6936,7 @@
     {
       "id": "ID_B631",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "الزبير بن العوام هو زوج اسماء بنت أبي بكر",
       "answers": [
         "صواب",
@@ -6316,6 +6947,7 @@
     {
       "id": "ID_B632",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "صلاح الدين الأيوبي قائد المسلمين في موقعة حطين",
       "answers": [
         "صواب",
@@ -6326,6 +6958,7 @@
     {
       "id": "ID_B633",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل أول سرية وجهها الرسول ( ص ) كانت بقيادة أبي عبيدة بن الجراح رضي الله عنه ؟",
       "answers": [
         "صواب",
@@ -6336,6 +6969,7 @@
     {
       "id": "ID_B634",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "أول من رمى بسهم في سبيل الله هو سعد بن أبي وقاص رضي الله عنه",
       "answers": [
         "صواب",
@@ -6346,6 +6980,7 @@
     {
       "id": "ID_B635",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "أول من ولد من الأنصار بعد الهجرة هو النعمان بن بشير رضي الله عنه",
       "answers": [
         "صواب",
@@ -6356,6 +6991,7 @@
     {
       "id": "ID_B636",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "أول معركة بحرية خاضها المسلمون هي ذات الصواري",
       "answers": [
         "صواب",
@@ -6366,6 +7002,7 @@
     {
       "id": "ID_B637",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل أول إمرأة ماتت في غزوة للمسلمين بالبحر هي أم سلمة ؟",
       "answers": [
         "صواب",
@@ -6376,6 +7013,7 @@
     {
       "id": "ID_B638",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "أول سفير في الإســـلام هو مصعب بن عمير رضي الله عنه",
       "answers": [
         "صواب",
@@ -6386,6 +7024,7 @@
     {
       "id": "ID_B639",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل أول من أسلم من أهل المدينة هو بشير الأنصاري رضي الله عنه ؟",
       "answers": [
         "صواب",
@@ -6396,6 +7035,7 @@
     {
       "id": "ID_B640",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل أول فدائي في الإسلام هو خالد بن الوليد ؟",
       "answers": [
         "صواب",
@@ -6406,6 +7046,7 @@
     {
       "id": "ID_B641",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل عبارة (لاأبرح حتى أبلغ مجمع البحرين أو أمضي حقبًا) التي وردت  في القرآن الكريم كانت على لسان ذي القرنين ؟",
       "answers": [
         "صواب",
@@ -6416,6 +7057,7 @@
     {
       "id": "ID_B642",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "( قرت عين لي ولك لاتقتلوه عسى أن ينفعنا أو نتخذه ولدًا ) وردت هذه العبارة في القرآن الكريم على لسان إمرأة فرعون",
       "answers": [
         "صواب",
@@ -6426,6 +7068,7 @@
     {
       "id": "ID_B643",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "هل عبارة( إنما أشكو بثي وحزني إلى الله وأعلم من الله ما لاتعلمون ) وردت  في القرآن الكريم على لسان يونس ؟",
       "answers": [
         "صواب",
@@ -6436,6 +7079,7 @@
     {
       "id": "ID_B644",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "( ياأيها الملأ أفتوني في أمري ماكنت قاطعة أمر حتى تشهدون ) وردت هذه العبارة في القرآن الكريم على لسان بلقيس",
       "answers": [
         "صواب",
@@ -6446,6 +7090,7 @@
     {
       "id": "ID_B645",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "( اذهب بكتابي هذا فألقيه إليهم ثم تول عنهم فانظر ماذا يرجعون ) وردت هذه العبارة في القرآن الكريم على لسان بلقيس",
       "answers": [
         "صواب",
@@ -6456,6 +7101,7 @@
     {
       "id": "ID_B646",
       "source": "TFL2S2.DLL",
+      "category": 9,
       "question": "(رب أن يكون لي غلام وكانت امرأتي عاقرًا وقد بلغت من الكبر عتيا )هل وردت هذه العبارة في القرآن على لسان إسماعيل ؟",
       "answers": [
         "صواب",
@@ -6466,6 +7112,7 @@
     {
       "id": "ID_B647",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "أول من اخترع الديناميت هو السويدي الفريد نوبل 1866م",
       "answers": [
         "صواب",
@@ -6476,6 +7123,7 @@
     {
       "id": "ID_B648",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "أول من اخترع الغواصة هو الفيزيائي الفرنسي أوجيت بيكار 1948م",
       "answers": [
         "صواب",
@@ -6486,6 +7134,7 @@
     {
       "id": "ID_B649",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "أول من اخترع ورق الكرتون العالم الإنجليزي ويد جورد إنجز 1906م",
       "answers": [
         "صواب",
@@ -6496,6 +7145,7 @@
     {
       "id": "ID_B650",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "أول من اخترع جهاز الترانسيستور الأمريكيين باردين , شوكلي , برثيان 1947م",
       "answers": [
         "صواب",
@@ -6506,6 +7156,7 @@
     {
       "id": "ID_B651",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "أول من اكتشف بصمة الصوت العالم الأمريكي لورنس كريستا",
       "answers": [
         "صواب",
@@ -6516,6 +7167,7 @@
     {
       "id": "ID_B652",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "هل أمبير عالم ورياضي اكتشف تركيب الذرة؟",
       "answers": [
         "صواب",
@@ -6526,6 +7178,7 @@
     {
       "id": "ID_B653",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "أول من اخترع السيارة الألمانيان ديملر وبنز 1901م",
       "answers": [
         "صواب",
@@ -6536,6 +7189,7 @@
     {
       "id": "ID_B654",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "أبو الأسود الدؤلي هو واضع النحو بأصوله المعروفة حاليا",
       "answers": [
         "صواب",
@@ -6546,6 +7200,7 @@
     {
       "id": "ID_B655",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "لوجي جلفاني هو العالم الذي اكتشف وجود التيار الكهربائي",
       "answers": [
         "صواب",
@@ -6556,6 +7211,7 @@
     {
       "id": "ID_B656",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "هل يوجد 3 محركات لطائرة البوينج 737 ؟",
       "answers": [
         "صواب",
@@ -6566,6 +7222,7 @@
     {
       "id": "ID_B657",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "العرب هم الذين اكتشفوا البوصلة",
       "answers": [
         "صواب",
@@ -6576,6 +7233,7 @@
     {
       "id": "ID_B658",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "هل أول طبيب مسلم فرق بين الحصبة والجدري هو ابن النفيس ؟",
       "answers": [
         "صواب",
@@ -6586,6 +7244,7 @@
     {
       "id": "ID_B659",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "سلمان الفارسي هو الصحابي الجليل الملقب بالباحث عن الحقيقة",
       "answers": [
         "صواب",
@@ -6596,6 +7255,7 @@
     {
       "id": "ID_B660",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "هل أول صحفي في مصر والعالم العربي هو الذي أسس صحيفة وادي النيل هو نجيب محمود ؟",
       "answers": [
         "صواب",
@@ -6606,6 +7266,7 @@
     {
       "id": "ID_B661",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "هل جورج واشنطن هو الرئيس الأمريكي الذي لقب بمحرر العبيد ؟",
       "answers": [
         "صواب",
@@ -6616,6 +7277,7 @@
     {
       "id": "ID_B662",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "هل اخترع البراشوت تم في ألمانيا ؟",
       "answers": [
         "صواب",
@@ -6626,6 +7288,7 @@
     {
       "id": "ID_B663",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "أبو بكر الرازي هو أول من اخترع خيوط الجراحة",
       "answers": [
         "صواب",
@@ -6636,6 +7299,7 @@
     {
       "id": "ID_B664",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "اخترعت آلة الخياطة في 1915 م",
       "answers": [
         "صواب",
@@ -6646,6 +7310,7 @@
     {
       "id": "ID_B665",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "جورج ستيفنس هو مخترع القطار",
       "answers": [
         "صواب",
@@ -6656,6 +7321,7 @@
     {
       "id": "ID_B666",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "هل جورج ستيفنس هو مكتشف غاز الأكسجين ؟",
       "answers": [
         "صواب",
@@ -6666,6 +7332,7 @@
     {
       "id": "ID_B667",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "هل جوسيف برستلي هو مخترع القطار ؟",
       "answers": [
         "صواب",
@@ -6676,6 +7343,7 @@
     {
       "id": "ID_B668",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "أطلق الامريكيون قمرهم الصناعي الأول في 1958م",
       "answers": [
         "صواب",
@@ -6686,6 +7354,7 @@
     {
       "id": "ID_B669",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "هل أول من فكر بالطوابع هو اللورد البريطاني أغاستون ؟",
       "answers": [
         "صواب",
@@ -6696,6 +7365,7 @@
     {
       "id": "ID_B670",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "هل أميرجو فاسبوتشي هو مكتشف القطب الشمالي ؟",
       "answers": [
         "صواب",
@@ -6706,6 +7376,7 @@
     {
       "id": "ID_B671",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "مخترع الكرة الطائرة هو وليم مورجان",
       "answers": [
         "صواب",
@@ -6716,6 +7387,7 @@
     {
       "id": "ID_B672",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "هل الطبيب بنسلين هو مكتشف مصل شلل الأطفال ؟",
       "answers": [
         "صواب",
@@ -6726,6 +7398,7 @@
     {
       "id": "ID_B673",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "كوبر نيكوس هو مكتشف دوران الأرض والكواكب حول الشمس",
       "answers": [
         "صواب",
@@ -6736,6 +7409,7 @@
     {
       "id": "ID_B674",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "هل لونيك 3 هي المركبة التي صورت الوجه الآخر للمريخ ؟",
       "answers": [
         "صواب",
@@ -6746,6 +7420,7 @@
     {
       "id": "ID_B675",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "هل ظهرت أول سيارة تدور بالبنزين في 1911 م ؟",
       "answers": [
         "صواب",
@@ -6756,6 +7431,7 @@
     {
       "id": "ID_B676",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "هل اكتشف البنسلين في 1948م ؟",
       "answers": [
         "صواب",
@@ -6766,6 +7442,7 @@
     {
       "id": "ID_B677",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "اكتشف البترول في إمارة أبو ظبي في 1958م",
       "answers": [
         "صواب",
@@ -6776,6 +7453,7 @@
     {
       "id": "ID_B678",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "هنري كافينوس هو مكتشف الهيليوم",
       "answers": [
         "صواب",
@@ -6786,6 +7464,7 @@
     {
       "id": "ID_B679",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "هل لستين هو مخترع التوربين البخاري ؟",
       "answers": [
         "صواب",
@@ -6796,6 +7475,7 @@
     {
       "id": "ID_B680",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "هل مخترع آلة تسجيل الوقت هو رادو ؟",
       "answers": [
         "صواب",
@@ -6806,6 +7486,7 @@
     {
       "id": "ID_B681",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "هل الطبيب العربي الذي اكتشف الطفيلة المعدية هو الرازي ؟",
       "answers": [
         "صواب",
@@ -6816,6 +7497,7 @@
     {
       "id": "ID_B682",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "هل مخترع العدسات ذات البعدين هو لوجي جلفاني ؟",
       "answers": [
         "صواب",
@@ -6826,6 +7508,7 @@
     {
       "id": "ID_B683",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "مخترع الرادار هو تايمور يونخ",
       "answers": [
         "صواب",
@@ -6836,6 +7519,7 @@
     {
       "id": "ID_B684",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "اخترع التكييف في 1911 م",
       "answers": [
         "صواب",
@@ -6846,6 +7530,7 @@
     {
       "id": "ID_B685",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "هل اكتشف كولمبوس العالم الجديد في 1429م ؟",
       "answers": [
         "صواب",
@@ -6856,6 +7541,7 @@
     {
       "id": "ID_B686",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "أول من اخترع التلغراف هو مورس عام 1844م",
       "answers": [
         "صواب",
@@ -6866,6 +7552,7 @@
     {
       "id": "ID_B687",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "أول من أكتشف نظرية دوران الأرض حول الشمس هو كوبر نيكاس",
       "answers": [
         "صواب",
@@ -6876,6 +7563,7 @@
     {
       "id": "ID_B688",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "هل أول من اخترع الآلة البخارية هو واتسون ؟",
       "answers": [
         "صواب",
@@ -6886,6 +7574,7 @@
     {
       "id": "ID_B689",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "هيلمولتس هو مخترع منظار لفحص العين",
       "answers": [
         "صواب",
@@ -6896,6 +7585,7 @@
     {
       "id": "ID_B690",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "هل رونالد راوخ هو مخترع النول الآلي ؟",
       "answers": [
         "صواب",
@@ -6906,6 +7596,7 @@
     {
       "id": "ID_B691",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "أينشتاين هو مكتشف النظرية النسبية",
       "answers": [
         "صواب",
@@ -6916,6 +7607,7 @@
     {
       "id": "ID_B692",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "كارترايت هو مخترع الهليوكبتر ؟",
       "answers": [
         "صواب",
@@ -6926,6 +7618,7 @@
     {
       "id": "ID_B693",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "بل هو مخترع الهاتف",
       "answers": [
         "صواب",
@@ -6936,6 +7629,7 @@
     {
       "id": "ID_B694",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "شولز هو مخترع الآلة الكاتبة",
       "answers": [
         "صواب",
@@ -6946,6 +7640,7 @@
     {
       "id": "ID_B695",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "هل الكندي مكتشف طريقة تنظيف الملابس بالبخار أمريكي الجنسية ؟",
       "answers": [
         "صواب",
@@ -6956,6 +7651,7 @@
     {
       "id": "ID_B696",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "ابن زهر مكتشف طفيلية الجرب",
       "answers": [
         "صواب",
@@ -6966,6 +7662,7 @@
     {
       "id": "ID_B697",
       "source": "TFL2S2.DLL",
+      "category": 10,
       "question": "هل رذرفورد مكتشف تركيب الذرة إنجليزي الجنسية ؟",
       "answers": [
         "صواب",

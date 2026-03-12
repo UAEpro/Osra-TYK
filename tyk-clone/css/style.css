@@ -31,14 +31,15 @@ body {
     color: var(--text);
     font-family: 'Tajawal', 'Segoe UI', 'Tahoma', 'Arial', sans-serif;
     direction: rtl;
-    min-height: 100vh;
+    min-height: 100dvh;
     overflow: hidden;
+    overscroll-behavior: none;
 }
 
 /* ---------- Game Container ---------- */
 #game-container {
     width: 100vw;
-    height: 100vh;
+    height: 100dvh;
     position: relative;
     overflow: hidden;
     background: var(--bg);
@@ -51,6 +52,11 @@ body {
     display: none;
     justify-content: center;
     align-items: center;
+    padding:
+        env(safe-area-inset-top, 0px)
+        env(safe-area-inset-right, 0px)
+        env(safe-area-inset-bottom, 0px)
+        env(safe-area-inset-left, 0px);
 }
 
 .screen.active {
@@ -256,17 +262,31 @@ body {
 }
 
 .cat-btn {
-    flex-direction: column;
-    font-size: 12px;
-    padding: 8px 4px;
-    min-height: 48px;
-    min-width: 60px;
+    background: transparent;
+    border: none;
+    padding: 2px;
+    min-height: 32px;
+    min-width: 84px;
+    border-radius: 6px;
 }
 
 .cat-btn img {
     image-rendering: pixelated;
-    width: 24px;
-    height: 24px;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    display: block;
+}
+
+.cat-btn span {
+    display: none;
+}
+
+.cat-btn:hover,
+.cat-btn.selected,
+.cat-btn:active {
+    background: transparent;
+    border-color: transparent;
 }
 
 .opt-btn {
@@ -298,14 +318,73 @@ body {
     justify-content: center;
     align-items: center;
     gap: 40px;
-    min-height: 100px;
+    min-height: 120px;
+}
+
+.toss-hand-btn {
+    position: relative;
+    width: 128px;
+    height: 108px;
+    border: none;
+    background: transparent;
+    padding: 0;
+    cursor: pointer;
+    transition: transform 0.18s ease, opacity 0.18s ease;
+    touch-action: manipulation;
+    -webkit-appearance: none;
+    appearance: none;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+.toss-hand-btn:hover {
+    transform: translateY(-2px);
+}
+
+.toss-hand-btn:disabled {
+    cursor: default;
+    opacity: 0.7;
+    transform: none;
 }
 
 .toss-hand {
+    position: absolute;
+    inset: 0;
+    margin: auto;
     image-rendering: pixelated;
-    width: 80px;
-    height: 80px;
+    max-width: 100%;
+    max-height: 100%;
     border-radius: var(--radius-sm);
+    z-index: 0;
+    pointer-events: none;
+    -webkit-user-drag: none;
+}
+
+.toss-hand-btn[data-side="right"] .toss-hand {
+    transform: scaleX(-1);
+}
+
+.toss-player-canvas {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 52px;
+    height: 72px;
+    transform: translate(-50%, -27%);
+    image-rendering: pixelated;
+    display: none;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.toss-hand-btn.revealed .toss-player-canvas {
+    display: block;
+}
+
+.toss-hand-btn.revealed {
+    transform: translateY(-2px);
 }
 
 .toss-result {
@@ -320,18 +399,22 @@ body {
 #screen-maze {
     flex-direction: column;
     background: var(--bg);
+    justify-content: stretch;
+    align-items: stretch;
 }
 
 #maze-canvas {
     display: block;
     flex: 1;
     width: 100%;
+    min-height: 0;
     object-fit: contain;
+    touch-action: manipulation;
 }
 
 .hud-bar {
     width: 100%;
-    height: 64px;
+    min-height: 74px;
     background: var(--surface);
     border-top: 1px solid var(--border);
     display: flex;
@@ -339,6 +422,8 @@ body {
     justify-content: space-between;
     padding: 0 20px;
     flex-shrink: 0;
+    flex-wrap: wrap;
+    row-gap: 8px;
 }
 
 .hud-section {
@@ -376,6 +461,13 @@ body {
     transition: opacity 0.3s, transform 0.3s;
 }
 
+.hud-player-stack {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+}
+
 .hud-player1 {
     color: var(--accent);
 }
@@ -387,6 +479,11 @@ body {
 .hud-label {
     font-size: 14px;
     font-weight: 600;
+}
+
+.hud-meta {
+    font-size: 12px;
+    color: var(--text-muted);
 }
 
 .hud-score {
@@ -439,18 +536,13 @@ body {
 }
 
 .question-cat-img {
-    width: 80px;
-    height: 80px;
-    object-fit: contain;
+    width: 96px;
+    height: 96px;
     image-rendering: pixelated;
     border-radius: var(--radius-sm);
-    background: var(--surface2);
+    background: linear-gradient(180deg, #1638d1 0%, #0016a8 100%);
     flex-shrink: 0;
-}
-
-.question-cat-img[src=""],
-.question-cat-img:not([src]) {
-    display: none;
+    border: 1px solid rgba(255, 255, 255, 0.18);
 }
 
 .question-text {
@@ -529,6 +621,35 @@ body {
 }
 
 /* ---------- Game Over Screen ---------- */
+.ending-window {
+    width: min(100vw - 24px, 920px);
+    max-height: calc(100dvh - 24px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+}
+
+.ending-canvas {
+    width: min(calc(100vw - 24px), calc((100dvh - 110px) * 1.3333));
+    max-width: 100%;
+    max-height: calc(100dvh - 110px);
+    aspect-ratio: 4 / 3;
+    display: block;
+    image-rendering: pixelated;
+    border-radius: var(--radius);
+    background: #050b17;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.42);
+}
+
+.ending-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
 .gameover-window {
     width: min(480px, 90vw);
 }
@@ -584,6 +705,351 @@ body {
     text-align: center;
 }
 
+@media (max-width: 900px) {
+    .win-body {
+        padding: 16px;
+    }
+
+    .settings-window,
+    .question-window,
+    .eval-window,
+    .gameover-window,
+    .toss-window,
+    .logo-window {
+        width: min(100vw - 20px, 700px);
+        max-height: calc(100dvh - 20px);
+    }
+
+    .ending-window {
+        width: min(100vw - 20px, 860px);
+    }
+
+    .settings-row {
+        flex-wrap: wrap;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .settings-label {
+        width: auto;
+        min-width: 96px;
+    }
+
+    .settings-options {
+        width: 100%;
+    }
+
+    .hud-bar {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px 14px;
+        padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px));
+    }
+
+    .hud-center {
+        grid-column: 1 / -1;
+        justify-content: space-between;
+    }
+}
+
+@media (max-width: 640px) {
+    .screen {
+        padding:
+            max(8px, env(safe-area-inset-top, 0px))
+            max(8px, env(safe-area-inset-right, 0px))
+            max(8px, env(safe-area-inset-bottom, 0px))
+            max(8px, env(safe-area-inset-left, 0px));
+    }
+
+    .win-titlebar {
+        font-size: 14px;
+        padding: 10px 14px;
+    }
+
+    .win-body,
+    .settings-body,
+    .question-body,
+    .eval-body,
+    .gameover-body,
+    .toss-body {
+        padding: 14px;
+    }
+
+    .ending-window {
+        gap: 10px;
+    }
+
+    .ending-canvas {
+        width: min(calc(100vw - 16px), calc((100dvh - 86px) * 1.3333));
+        max-height: calc(100dvh - 86px);
+    }
+
+    .btn-large {
+        font-size: 16px;
+        padding: 10px 20px;
+        min-height: 44px;
+    }
+
+    .categories-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 6px;
+    }
+
+    .cat-btn {
+        min-width: 0;
+    }
+
+    .toss-area {
+        gap: 16px;
+        min-height: 92px;
+    }
+
+    .toss-hand-btn {
+        width: 108px;
+        height: 92px;
+    }
+
+    .toss-player-canvas {
+        width: 44px;
+        height: 60px;
+    }
+
+    .hud-bar {
+        grid-template-columns: 1fr;
+        gap: 8px;
+        padding: 8px 10px calc(10px + env(safe-area-inset-bottom, 0px));
+    }
+
+    .hud-center {
+        grid-column: auto;
+    }
+
+    .hud-section,
+    .hud-player {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .hud-player-stack {
+        min-width: 0;
+    }
+
+    .hud-label {
+        font-size: 12px;
+    }
+
+    .hud-meta {
+        font-size: 11px;
+    }
+
+    .hud-score,
+    .hud-time,
+    .hud-points {
+        font-size: 18px;
+        min-width: 64px;
+        padding: 2px 10px;
+    }
+
+    .question-window {
+        width: 100%;
+        max-height: calc(100dvh - 16px);
+    }
+
+    .question-top {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    .question-cat-img {
+        width: 80px;
+        height: 74px;
+        align-self: center;
+    }
+
+    .question-text {
+        font-size: 16px;
+        line-height: 1.7;
+        min-height: 0;
+        padding: 12px;
+    }
+
+    .answer-buttons {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    .answer-buttons .win-btn {
+        font-size: 14px;
+        min-height: 48px;
+        padding: 10px 12px;
+    }
+
+    .question-feedback {
+        font-size: 15px;
+        min-height: 20px;
+    }
+
+    .ending-actions {
+        width: 100%;
+        gap: 8px;
+    }
+
+    .ending-actions .win-btn {
+        flex: 1 1 160px;
+    }
+
+    .gameover-scores {
+        gap: 12px;
+    }
+
+    .gameover-score {
+        font-size: 28px;
+        min-width: 68px;
+        padding: 8px 16px;
+    }
+}
+
+@media (max-width: 900px) and (orientation: landscape) {
+    .screen {
+        padding:
+            max(6px, env(safe-area-inset-top, 0px))
+            max(6px, env(safe-area-inset-right, 0px))
+            max(6px, env(safe-area-inset-bottom, 0px))
+            max(6px, env(safe-area-inset-left, 0px));
+    }
+
+    .settings-window,
+    .toss-window,
+    .logo-window,
+    .question-window,
+    .gameover-window,
+    .eval-window {
+        width: min(100vw - 12px, 920px);
+        max-height: calc(100dvh - 12px);
+    }
+
+    .ending-window {
+        width: min(100vw - 12px, 920px);
+        gap: 8px;
+    }
+
+    .ending-canvas {
+        width: min(calc(100vw - 12px), calc((100dvh - 70px) * 1.3333));
+        max-height: calc(100dvh - 70px);
+    }
+
+    .win-titlebar {
+        font-size: 13px;
+        padding: 8px 12px;
+    }
+
+    .win-body,
+    .settings-body,
+    .question-body,
+    .eval-body,
+    .gameover-body,
+    .toss-body {
+        padding: 12px;
+    }
+
+    .settings-row {
+        gap: 10px;
+        padding-bottom: 10px;
+    }
+
+    .settings-options {
+        gap: 6px;
+    }
+
+    .toss-body {
+        gap: 14px;
+    }
+
+    .toss-area {
+        gap: 18px;
+        min-height: 84px;
+    }
+
+    .toss-hand-btn {
+        width: 104px;
+        height: 88px;
+    }
+
+    .toss-player-canvas {
+        width: 40px;
+        height: 56px;
+    }
+
+    .hud-bar {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px 10px;
+        padding: 6px 10px calc(6px + env(safe-area-inset-bottom, 0px));
+    }
+
+    .hud-center {
+        grid-column: auto;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hud-label {
+        font-size: 11px;
+    }
+
+    .hud-meta {
+        font-size: 10px;
+    }
+
+    .hud-score,
+    .hud-time,
+    .hud-points {
+        font-size: 16px;
+        min-width: 56px;
+        padding: 2px 8px;
+    }
+
+    .question-body {
+        gap: 10px;
+    }
+
+    .question-top {
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .question-cat-img {
+        width: 72px;
+        height: 72px;
+        align-self: flex-start;
+    }
+
+    .question-text {
+        font-size: 15px;
+        line-height: 1.5;
+        padding: 10px;
+        max-height: 30vh;
+        overflow-y: auto;
+    }
+
+    .answer-buttons {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .answer-buttons .win-btn {
+        font-size: 13px;
+        min-height: 40px;
+        padding: 8px 10px;
+    }
+
+    .question-feedback {
+        font-size: 14px;
+        min-height: 18px;
+    }
+}
+
 /* ---------- Evaluation Screen ---------- */
 .eval-window {
     width: min(640px, 95vw);
@@ -633,6 +1099,31 @@ body {
     width: 56px;
     height: 56px;
     border-radius: var(--radius-sm);
+}
+
+.eval-player-sprite {
+    object-fit: contain;
+    background: rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 720px) {
+    .hud-bar {
+        height: auto;
+        min-height: 74px;
+        padding: 10px 14px;
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hud-section {
+        justify-content: center;
+    }
+
+    .hud-center {
+        width: 100%;
+        justify-content: center;
+    }
 }
 
 /* ---------- Google Font fallback ---------- */
