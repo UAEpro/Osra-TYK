@@ -227,15 +227,21 @@ const Game = {
 
     settings: {
         categories: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+        topicsMode: 'all',
         level: 1,
+        questionType: 'mcl',
+        answerTimeSeconds: 60,
+        playerCount: 1,
+        characterIndex: 0,
+        timeLimited: true,
         timeMinutes: 30,
         soundOn: true,
         jokerCount: 2,
     },
 
     players: [
-        { name: ArabicUtil.strings.player1, score: 0, jokers: 2, correct: 0, wrong: 0, categoryStats: {}, mazeState: 'M1_INI' },
-        { name: ArabicUtil.strings.player2, score: 0, jokers: 2, correct: 0, wrong: 0, categoryStats: {}, mazeState: 'M1_INI' },
+        { name: ArabicUtil.strings.player1, active: true, spriteKey: 'blue', score: 0, jokers: 2, correct: 0, wrong: 0, categoryStats: {}, mazeState: 'M1_INI' },
+        { name: ArabicUtil.strings.player2, active: false, spriteKey: 'red', score: 0, jokers: 2, correct: 0, wrong: 0, categoryStats: {}, mazeState: 'M1_INI' },
     ],
     currentPlayer: 0,
     mazeWinnerIndex: null,
@@ -246,6 +252,8 @@ const Game = {
     currentQuestion: null,
     currentDoor: null,
     currentDoorSourceState: null,
+    selectedAnswerButton: null,
+    activeSettingsDialog: null,
     questionAnswered: false,
     questionAnimationTimer: null,
     questionAnimationImages: {},
@@ -280,7 +288,10 @@ const Game = {
         ]);
 
         this._bindEvents();
+        this._bindImageButtonStates();
         this._updateCategoryButtonIcons();
+        this._syncSettingsUi();
+        this._renderCharacterPreviews();
         this._warmQuestionAnimationCache();
         this._enterLogo();
     },
@@ -298,8 +309,25 @@ const Game = {
 
         this.els = {
             btnStart: document.getElementById('btn-start'),
-            catBtns: document.querySelectorAll('.cat-btn'),
+            btnSettingsClose: document.getElementById('btn-settings-close'),
+            settingsDialogLayer: document.getElementById('settings-dialog-layer'),
+            settingsDialogCharacter: document.getElementById('settings-dialog-character'),
+            settingsDialogTime: document.getElementById('settings-dialog-time'),
+            settingsDialogCategories: document.getElementById('settings-dialog-categories'),
+            btnOpenCharacterDialog: document.getElementById('btn-open-character-dialog'),
+            btnOpenTimeDialog: document.getElementById('btn-open-time-dialog'),
+            btnOpenCategoriesDialog: document.getElementById('btn-open-categories-dialog'),
+            btnDialogCloses: document.querySelectorAll('.btn-dialog-close, [data-dialog-close]'),
+            catBtns: document.querySelectorAll('#categories-grid .cat-btn'),
+            answerTimeBtns: document.querySelectorAll('[data-answer-time]'),
             levelBtns: document.querySelectorAll('[data-level]'),
+            qtypeBtns: document.querySelectorAll('[data-qtype]'),
+            playerCountBtns: document.querySelectorAll('[data-players]'),
+            topicsModeBtns: document.querySelectorAll('[data-topics-mode]'),
+            timeModeBtns: document.querySelectorAll('[data-time-mode]'),
+            characterOptionBtns: document.querySelectorAll('[data-character]'),
+            characterPreviewBlue: document.getElementById('character-preview-blue'),
+            characterPreviewRed: document.getElementById('character-preview-red'),
             timeBtns: document.querySelectorAll('[data-time]'),
             soundBtns: document.querySelectorAll('[data-sound]'),
             jokerBtns: document.querySelectorAll('[data-joker]'),
@@ -330,6 +358,7 @@ const Game = {
             questionText: document.getElementById('question-text'),
             answerButtons: document.getElementById('answer-buttons'),
             questionFeedback: document.getElementById('question-feedback'),
+            btnAnswerConfirm: document.getElementById('btn-answer-confirm'),
             btnJoker: document.getElementById('btn-joker'),
             finalScoreP1: document.getElementById('final-score-p1'),
             finalScoreP2: document.getElementById('final-score-p2'),
@@ -349,11 +378,18 @@ const Game = {
     },
 
     _bindEvents() {
-        this.els.btnStart.addEventListener('click', async () => {
-            await this._ensureAudioReady();
-            AudioManager.play('click');
+        this.els.btnStart.addEventListener('click', () => {
+            this._primeAudio();
             this._enterSettings();
         });
+
+        if (this.els.btnSettingsClose) {
+            this.els.btnSettingsClose.addEventListener('click', async () => {
+                await this._ensureAudioReady();
+                AudioManager.play('click');
+                this._enterLogo();
+            });
+        }
 
         this.els.catBtns.forEach((btn) => {
             btn.addEventListener('pointerdown', () => {
@@ -368,21 +404,86 @@ const Game = {
             btn.addEventListener('click', async () => {
                 await this._ensureAudioReady();
                 AudioManager.play('click');
-                btn.classList.toggle('selected');
+                const wasAll = this.settings.topicsMode === 'all';
+                if (wasAll) {
+                    this._setRadioSelection(this.els.topicsModeBtns, 'topicsMode', 'some');
+                    this.els.catBtns.forEach((button) => button.classList.remove('selected'));
+                    this._applyTopicsMode();
+                    btn.classList.add('selected');
+                } else {
+                    btn.classList.toggle('selected');
+                }
+                if (![...this.els.catBtns].some((button) => button.classList.contains('selected'))) {
+                    btn.classList.add('selected');
+                }
                 this._updateCategoryButtonIcons();
             });
         });
 
         this._bindRadioGroup(this.els.levelBtns);
+        this._bindRadioGroup(this.els.qtypeBtns);
+        this._bindRadioGroup(this.els.answerTimeBtns);
+        this._bindRadioGroup(this.els.playerCountBtns);
+        this._bindRadioGroup(this.els.topicsModeBtns);
+        this._bindRadioGroup(this.els.timeModeBtns);
         this._bindRadioGroup(this.els.timeBtns);
         this._bindRadioGroup(this.els.soundBtns);
         this._bindRadioGroup(this.els.jokerBtns);
+
+        this.els.characterOptionBtns.forEach((btn) => {
+            btn.addEventListener('click', async () => {
+                this.els.characterOptionBtns.forEach((button) => button.classList.remove('selected'));
+                btn.classList.add('selected');
+                await this._ensureAudioReady();
+                AudioManager.play('click');
+            });
+        });
+
+        this.els.topicsModeBtns.forEach((btn) => {
+            btn.addEventListener('click', () => this._applyTopicsMode());
+        });
+
+        this.els.timeModeBtns.forEach((btn) => {
+            btn.addEventListener('click', () => this._updateTimeButtonState());
+        });
+
+        if (this.els.btnOpenCharacterDialog) {
+            this.els.btnOpenCharacterDialog.addEventListener('click', async () => {
+                await this._ensureAudioReady();
+                AudioManager.play('click');
+                this._openSettingsDialog('character');
+            });
+        }
+
+        if (this.els.btnOpenTimeDialog) {
+            this.els.btnOpenTimeDialog.addEventListener('click', async () => {
+                await this._ensureAudioReady();
+                AudioManager.play('click');
+                this._openSettingsDialog('time');
+            });
+        }
+
+        if (this.els.btnOpenCategoriesDialog) {
+            this.els.btnOpenCategoriesDialog.addEventListener('click', async () => {
+                await this._ensureAudioReady();
+                AudioManager.play('click');
+                this._openSettingsDialog('categories');
+            });
+        }
+
+        this.els.btnDialogCloses.forEach((btn) => {
+            btn.addEventListener('click', async () => {
+                await this._ensureAudioReady();
+                AudioManager.play('click');
+                this._closeSettingsDialog();
+            });
+        });
 
         this.els.btnPlay.addEventListener('click', async () => {
             await this._ensureAudioReady();
             AudioManager.play('click');
             this._readSettings();
-            this._enterCoinToss();
+            await this._enterCoinToss();
         });
 
         this.els.tossChoiceBtns.forEach((btn, index) => {
@@ -416,6 +517,14 @@ const Game = {
             this._useJoker();
         });
 
+        if (this.els.btnAnswerConfirm) {
+            this.els.btnAnswerConfirm.addEventListener('click', async () => {
+                await this._ensureAudioReady();
+                AudioManager.play('click');
+                this._submitSelectedAnswer();
+            });
+        }
+
         this.els.btnReplay.addEventListener('click', async () => {
             await this._ensureAudioReady();
             AudioManager.play('click');
@@ -442,12 +551,137 @@ const Game = {
     _bindRadioGroup(buttons) {
         buttons.forEach((btn) => {
             btn.addEventListener('click', async () => {
-                await this._ensureAudioReady();
-                AudioManager.play('click');
                 buttons.forEach((button) => button.classList.remove('selected'));
                 btn.classList.add('selected');
+                await this._ensureAudioReady();
+                AudioManager.play('click');
             });
         });
+    },
+
+    _bindImageButtonStates() {
+        document.querySelectorAll('.classic-image-btn img, .win-close img').forEach((img) => {
+            const button = img.closest('button');
+            if (!button) return;
+
+            const setState = (state) => this._setImageButtonState(img, state);
+            button.addEventListener('pointerdown', () => {
+                if (!button.disabled) setState('p');
+            });
+            button.addEventListener('pointerup', () => {
+                if (!button.disabled) setState('h');
+            });
+            button.addEventListener('pointerleave', () => {
+                setState('u');
+            });
+            button.addEventListener('mouseenter', () => {
+                if (!button.disabled) setState('h');
+            });
+            button.addEventListener('mouseleave', () => {
+                setState('u');
+            });
+            button.addEventListener('blur', () => {
+                setState('u');
+            });
+        });
+    },
+
+    _setImageButtonState(img, state) {
+        const key = state === 'p' ? 'imgP' : state === 'h' ? 'imgH' : 'imgU';
+        if (img.dataset[key]) {
+            img.src = img.dataset[key];
+        }
+    },
+
+    _setRadioSelection(buttons, dataKey, value) {
+        buttons.forEach((btn) => {
+            btn.classList.toggle('selected', btn.dataset[dataKey] === String(value));
+        });
+    },
+
+    _openSettingsDialog(name) {
+        this._syncSettingsUi();
+        this.activeSettingsDialog = name;
+        const dialogs = {
+            character: this.els.settingsDialogCharacter,
+            time: this.els.settingsDialogTime,
+            categories: this.els.settingsDialogCategories,
+        };
+
+        Object.entries(dialogs).forEach(([key, dialog]) => {
+            if (!dialog) return;
+            dialog.hidden = key !== name;
+        });
+
+        if (this.els.settingsDialogLayer) {
+            this.els.settingsDialogLayer.classList.add('active');
+        }
+    },
+
+    _closeSettingsDialog() {
+        this.activeSettingsDialog = null;
+        if (this.els.settingsDialogCharacter) this.els.settingsDialogCharacter.hidden = true;
+        if (this.els.settingsDialogTime) this.els.settingsDialogTime.hidden = true;
+        if (this.els.settingsDialogCategories) this.els.settingsDialogCategories.hidden = true;
+        if (this.els.settingsDialogLayer) {
+            this.els.settingsDialogLayer.classList.remove('active');
+        }
+        this._readSettings();
+        this._syncSettingsUi();
+    },
+
+    _applyTopicsMode() {
+        const modeBtn = document.querySelector('[data-topics-mode].selected');
+        const mode = modeBtn ? modeBtn.dataset.topicsMode : 'all';
+        const disabled = mode === 'all';
+
+        this.settings.topicsMode = mode;
+        this.els.catBtns.forEach((btn) => {
+            if (disabled) {
+                btn.classList.add('selected');
+            }
+        });
+
+        if (this.els.settingsDialogCategories) {
+            const grid = this.els.settingsDialogCategories.querySelector('.settings-dialog-categories');
+            if (grid) {
+                grid.classList.toggle('disabled', disabled);
+                grid.hidden = disabled;
+            }
+        }
+
+        this._updateCategoryButtonIcons();
+    },
+
+    _updateTimeButtonState() {
+        const modeBtn = document.querySelector('[data-time-mode].selected');
+        const limited = !modeBtn || modeBtn.dataset.timeMode === 'limited';
+        this.els.timeBtns.forEach((btn) => {
+            btn.disabled = !limited;
+        });
+    },
+
+    _syncSettingsUi() {
+        this._setRadioSelection(this.els.levelBtns, 'level', this.settings.level);
+        this._setRadioSelection(this.els.qtypeBtns, 'qtype', this.settings.questionType);
+        this._setRadioSelection(this.els.answerTimeBtns, 'answerTime', this.settings.answerTimeSeconds);
+        this._setRadioSelection(this.els.playerCountBtns, 'players', this.settings.playerCount);
+        this._setRadioSelection(this.els.timeModeBtns, 'timeMode', this.settings.timeLimited ? 'limited' : 'unlimited');
+        this._setRadioSelection(this.els.timeBtns, 'time', this.settings.timeMinutes);
+        this._setRadioSelection(this.els.topicsModeBtns, 'topicsMode', this.settings.topicsMode);
+        this._setRadioSelection(this.els.characterOptionBtns, 'character', this.settings.characterIndex);
+
+        const selectedCategories = new Set(this.settings.categories);
+        this.els.catBtns.forEach((btn) => {
+            const category = parseInt(btn.dataset.cat, 10);
+            const selected = this.settings.topicsMode === 'all' || selectedCategories.has(category);
+            btn.classList.toggle('selected', selected);
+        });
+
+        this._updateCategoryButtonIcons();
+        this._applyTopicsMode();
+        this._updateTimeButtonState();
+        this._renderCharacterPreviews();
     },
 
     async _ensureAudioReady() {
@@ -465,6 +699,16 @@ const Game = {
         }
 
         await this.audioReadyPromise;
+    },
+
+    _primeAudio(playClick = true) {
+        this._ensureAudioReady()
+            .then(() => {
+                if (playClick) {
+                    AudioManager.play('click');
+                }
+            })
+            .catch(() => {});
     },
 
     async _loadTossPlayerImages() {
@@ -570,6 +814,41 @@ const Game = {
             });
     },
 
+    _renderCharacterPreviews() {
+        this._drawCharacterPreview(this.els.characterPreviewBlue, 0);
+        this._drawCharacterPreview(this.els.characterPreviewRed, 1);
+    },
+
+    _drawCharacterPreview(canvas, spriteIndex) {
+        if (!canvas) return;
+
+        const ctx = canvas.getContext('2d');
+        if (!ctx) return;
+
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        ctx.imageSmoothingEnabled = false;
+        ctx.fillStyle = '#cfcfcf';
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+        const sprite = this.tossPlayerImages[spriteIndex];
+        if (!sprite) return;
+
+        const scale = Math.min(
+            (canvas.width - 28) / sprite.width,
+            (canvas.height - 18) / sprite.height,
+        );
+        const width = Math.max(1, Math.round(sprite.width * scale));
+        const height = Math.max(1, Math.round(sprite.height * scale));
+        const x = Math.floor((canvas.width - width) / 2);
+        const y = Math.floor(canvas.height - height - 8);
+        ctx.drawImage(sprite, x, y, width, height);
+    },
+
+    _getPlayerSpriteImageIndex(playerIndex) {
+        const player = this.players[playerIndex];
+        return player && player.spriteKey === 'red' ? 1 : 0;
+    },
+
     _updateCategoryButtonIcons() {
         this.els.catBtns.forEach((btn) => {
             this._setCategoryButtonPressed(btn, false);
@@ -612,6 +891,7 @@ const Game = {
     },
 
     _enterLogo() {
+        this._closeSettingsDialog();
         this.state = 'LOGO';
         this._showScreen('logo');
         AudioManager.play('logo');
@@ -632,11 +912,15 @@ const Game = {
             AudioManager.stopAll();
         }
         this._fullCleanup();
+        this._closeSettingsDialog();
+        this._syncSettingsUi();
         this.state = 'SETTINGS';
         this._showScreen('settings');
     },
 
     _readSettings() {
+        const topicsBtn = document.querySelector('[data-topics-mode].selected');
+        this.settings.topicsMode = topicsBtn ? topicsBtn.dataset.topicsMode : 'all';
         this.settings.categories = [];
         this.els.catBtns.forEach((btn) => {
             if (btn.classList.contains('selected')) {
@@ -644,14 +928,29 @@ const Game = {
             }
         });
 
-        if (this.settings.categories.length === 0) {
+        if (this.settings.topicsMode === 'all' || this.settings.categories.length === 0) {
+            this.settings.topicsMode = 'all';
             this.settings.categories = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
             this.els.catBtns.forEach((btn) => btn.classList.add('selected'));
-            this._updateCategoryButtonIcons();
         }
 
         const levelBtn = document.querySelector('[data-level].selected');
         this.settings.level = levelBtn ? parseInt(levelBtn.dataset.level, 10) : 1;
+
+        const qtypeBtn = document.querySelector('[data-qtype].selected');
+        this.settings.questionType = qtypeBtn ? qtypeBtn.dataset.qtype : 'mcl';
+
+        const answerTimeBtn = document.querySelector('[data-answer-time].selected');
+        this.settings.answerTimeSeconds = answerTimeBtn ? parseInt(answerTimeBtn.dataset.answerTime, 10) : 60;
+
+        const playerCountBtn = document.querySelector('[data-players].selected');
+        this.settings.playerCount = playerCountBtn ? parseInt(playerCountBtn.dataset.players, 10) : 1;
+
+        const characterBtn = document.querySelector('[data-character].selected');
+        this.settings.characterIndex = characterBtn ? parseInt(characterBtn.dataset.character, 10) : 0;
+
+        const timeModeBtn = document.querySelector('[data-time-mode].selected');
+        this.settings.timeLimited = !timeModeBtn || timeModeBtn.dataset.timeMode === 'limited';
 
         const timeBtn = document.querySelector('[data-time].selected');
         this.settings.timeMinutes = timeBtn ? parseInt(timeBtn.dataset.time, 10) : 30;
@@ -662,12 +961,20 @@ const Game = {
 
         const jokerBtn = document.querySelector('[data-joker].selected');
         this.settings.jokerCount = jokerBtn ? parseInt(jokerBtn.dataset.joker, 10) : 2;
+        this._syncSettingsUi();
     },
 
-    _enterCoinToss() {
+    async _enterCoinToss() {
+        this._resetPlayers();
+
+        if (this.settings.playerCount === 1) {
+            this.currentPlayer = 0;
+            await this._enterMaze();
+            return;
+        }
+
         this.state = 'COIN_TOSS';
         this._showScreen('toss');
-        this._resetPlayers();
         this.tossAssignments = Math.random() < 0.5 ? [0, 1] : [1, 0];
         this.tossChoiceLocked = false;
         this._resetTossHands();
@@ -705,7 +1012,7 @@ const Game = {
         ctx.clearRect(0, 0, canvas.width, canvas.height);
         ctx.imageSmoothingEnabled = false;
 
-        const sprite = this.tossPlayerImages[playerIndex];
+        const sprite = this.tossPlayerImages[this._getPlayerSpriteImageIndex(playerIndex)];
         if (sprite) {
             const height = Math.floor(canvas.height * 0.78);
             const width = Math.max(12, Math.round((sprite.width / sprite.height) * height));
@@ -715,7 +1022,7 @@ const Game = {
             return;
         }
 
-        ctx.fillStyle = playerIndex === 0 ? '#60a5fa' : '#f87171';
+        ctx.fillStyle = this._getPlayerSpriteImageIndex(playerIndex) === 0 ? '#60a5fa' : '#f87171';
         ctx.beginPath();
         ctx.arc(canvas.width / 2, canvas.height / 2, Math.min(canvas.width, canvas.height) / 3, 0, Math.PI * 2);
         ctx.fill();
@@ -751,9 +1058,13 @@ const Game = {
 
     _resetPlayers() {
         this.mazeWinnerIndex = null;
+        const primarySprite = this.settings.characterIndex === 1 ? 'red' : 'blue';
+        const secondarySprite = primarySprite === 'blue' ? 'red' : 'blue';
 
         this.players[0] = {
             name: ArabicUtil.strings.player1,
+            active: true,
+            spriteKey: primarySprite,
             score: 0,
             jokers: this.settings.jokerCount,
             correct: 0,
@@ -764,6 +1075,8 @@ const Game = {
 
         this.players[1] = {
             name: ArabicUtil.strings.player2,
+            active: this.settings.playerCount === 2,
+            spriteKey: secondarySprite,
             score: 0,
             jokers: this.settings.jokerCount,
             correct: 0,
@@ -793,7 +1106,7 @@ const Game = {
         this._updateHud();
         this._highlightCurrentPlayer();
 
-        this.timeRemaining = this.settings.timeMinutes * 60;
+        this.timeRemaining = this.settings.timeLimited ? this.settings.timeMinutes * 60 : null;
         this._updateTimerDisplay();
         this._startTimer();
     },
@@ -832,6 +1145,7 @@ const Game = {
 
     _startTimer() {
         if (this.timerInterval) clearInterval(this.timerInterval);
+        if (!this.settings.timeLimited) return;
 
         this.timerInterval = setInterval(() => {
             if (this.state !== 'MAZE_PLAY' && this.state !== 'DOOR_PREVIEW') return;
@@ -853,12 +1167,24 @@ const Game = {
     },
 
     _updateTimerDisplay() {
-        this.els.timerDisplay.textContent = ArabicUtil.formatTime(Math.max(0, this.timeRemaining));
+        this.els.timerDisplay.textContent = this.settings.timeLimited
+            ? ArabicUtil.formatTime(Math.max(0, this.timeRemaining || 0))
+            : 'غير محدد';
     },
 
     _updateHud() {
         this.els.scoreP1.textContent = this.players[0].score;
         this.els.scoreP2.textContent = this.players[1].score;
+
+        const p1Hud = document.querySelector('.hud-player1');
+        const p2Hud = document.querySelector('.hud-player2');
+        const hudBar = document.getElementById('hud-bar');
+        if (p1Hud && p2Hud && hudBar) {
+            const singlePlayer = this.settings.playerCount === 1;
+            p1Hud.classList.remove('is-hidden');
+            p2Hud.classList.toggle('is-hidden', singlePlayer);
+            hudBar.classList.toggle('single-player', singlePlayer);
+        }
 
         const totalPoints = this.players[0].score + this.players[1].score;
         const totalPointsEl = document.getElementById('total-points');
@@ -878,9 +1204,9 @@ const Game = {
         if (!p1El || !p2El) return;
 
         p1El.style.opacity = this.currentPlayer === 0 ? '1' : '0.45';
-        p2El.style.opacity = this.currentPlayer === 1 ? '1' : '0.45';
+        p2El.style.opacity = this.settings.playerCount === 1 ? '0' : this.currentPlayer === 1 ? '1' : '0.45';
         p1El.style.transform = this.currentPlayer === 0 ? 'scale(1.04)' : 'scale(1)';
-        p2El.style.transform = this.currentPlayer === 1 ? 'scale(1.04)' : 'scale(1)';
+        p2El.style.transform = this.settings.playerCount === 1 ? 'scale(1)' : this.currentPlayer === 1 ? 'scale(1.04)' : 'scale(1)';
     },
 
     _onKeyDown(e) {
@@ -888,24 +1214,23 @@ const Game = {
             e.preventDefault();
             this._useJoker();
         }
+        if ((e.key === 'Enter' || e.key === ' ') && this.state === 'QUESTION' && this.selectedAnswerButton && !this.questionAnswered) {
+            e.preventDefault();
+            this._submitSelectedAnswer();
+        }
+        if (e.key === 'Escape' && this.activeSettingsDialog) {
+            e.preventDefault();
+            this._closeSettingsDialog();
+        }
     },
 
     _selectQuestion() {
         const level = this.settings.level;
         const categories = this.settings.categories;
-        const types = Math.random() < 0.5 ? ['mcl', 'tfl'] : ['tfl', 'mcl'];
-
-        for (const type of types) {
-            const question = QuestionManager.getQuestion(level, type, categories);
-            if (question) return question;
-        }
-
-        for (const type of types) {
-            const question = QuestionManager.getQuestion(level, type, null);
-            if (question) return question;
-        }
-
-        return null;
+        const preferredType = this.settings.questionType || 'mcl';
+        return QuestionManager.getQuestion(level, preferredType, categories)
+            || QuestionManager.getQuestion(level, preferredType, null)
+            || null;
     },
 
     async _showQuestion(door, fromStateName) {
@@ -940,6 +1265,10 @@ const Game = {
         this.els.questionText.textContent = question.question;
         this.els.questionFeedback.textContent = '';
         this.els.questionFeedback.className = 'question-feedback';
+        this.selectedAnswerButton = null;
+        if (this.els.btnAnswerConfirm) {
+            this.els.btnAnswerConfirm.disabled = true;
+        }
 
         this._buildAnswerButtons(question);
 
@@ -966,22 +1295,42 @@ const Game = {
 
         answers.forEach((answer) => {
             const btn = document.createElement('button');
-            btn.className = 'win-btn';
+            btn.className = 'answer-option';
+            btn.type = 'button';
             btn.textContent = answer.text;
             btn.dataset.correct = answer.isCorrect ? '1' : '0';
-            btn.addEventListener('click', () => this._onAnswerClick(btn));
+            btn.addEventListener('click', () => this._selectAnswerButton(btn));
             container.appendChild(btn);
         });
     },
 
+    _selectAnswerButton(clickedBtn) {
+        if (this.questionAnswered) return;
+
+        AudioManager.play('click');
+        this.selectedAnswerButton = clickedBtn;
+        this.els.answerButtons.querySelectorAll('.answer-option').forEach((btn) => {
+            btn.classList.toggle('selected', btn === clickedBtn);
+        });
+
+        if (this.els.btnAnswerConfirm) {
+            this.els.btnAnswerConfirm.disabled = false;
+        }
+    },
+
+    _submitSelectedAnswer() {
+        if (this.questionAnswered || !this.selectedAnswerButton) return;
+        this._onAnswerClick(this.selectedAnswerButton);
+    },
+
     _disableAnswerButtons() {
-        const buttons = this.els.answerButtons.querySelectorAll('.win-btn');
+        const buttons = this.els.answerButtons.querySelectorAll('.answer-option');
         buttons.forEach((btn) => {
             btn.disabled = true;
-            if (btn.dataset.correct === '1') {
-                btn.classList.add('correct');
-            }
         });
+        if (this.els.btnAnswerConfirm) {
+            this.els.btnAnswerConfirm.disabled = true;
+        }
     },
 
     _onAnswerClick(clickedBtn) {
@@ -996,6 +1345,7 @@ const Game = {
         this._disableAnswerButtons();
 
         if (isCorrect) {
+            clickedBtn.classList.add('correct');
             this._playAnswerResultSounds(category, true);
             this._playQuestionCategoryAnimation(category, 'correct');
             this.els.questionFeedback.textContent = ArabicUtil.strings.correct;
@@ -1043,16 +1393,8 @@ const Game = {
             return false;
         }
 
-        const sourceState = MazeRenderer.getState(sourceStateName);
         const nextState = MazeRenderer.getState(nextStateName);
-
-        if (sourceState && nextState && sourceState.screen === 1 && nextState.screen === 2) {
-            this.players.forEach((entry) => {
-                entry.mazeState = nextStateName;
-            });
-        } else {
-            player.mazeState = nextStateName;
-        }
+        player.mazeState = nextStateName;
 
         MazeRenderer.syncPlayers(this.players, this.currentPlayer);
         this._updateHud();
@@ -1353,11 +1695,29 @@ const Game = {
         this.currentQuestion = null;
         this.currentDoor = null;
         this.currentDoorSourceState = null;
+        this.selectedAnswerButton = null;
         this.questionAnswered = false;
+        if (this.els.btnAnswerConfirm) {
+            this.els.btnAnswerConfirm.disabled = true;
+        }
     },
 
     _finishTurn() {
         if (this.state === 'GAME_OVER') return;
+
+        if (this.settings.playerCount === 1) {
+            const currentHasMoves = MazeRenderer.playerHasMoves(this.currentPlayer);
+            if (!currentHasMoves) {
+                this._endGame('blocked');
+                return;
+            }
+
+            this.state = 'MAZE_PLAY';
+            MazeRenderer.syncPlayers(this.players, this.currentPlayer);
+            this._updateHud();
+            this._highlightCurrentPlayer();
+            return;
+        }
 
         const otherPlayer = this.currentPlayer === 0 ? 1 : 0;
         const otherHasMoves = MazeRenderer.playerHasMoves(otherPlayer);
@@ -1495,7 +1855,7 @@ const Game = {
 
     _drawEndingPlayerSummary(ctx, playerIndex, x, y, side) {
         const player = this.players[playerIndex];
-        const sprite = this.tossPlayerImages[playerIndex];
+        const sprite = this.tossPlayerImages[this._getPlayerSpriteImageIndex(playerIndex)];
         const spriteW = 22;
         const spriteH = 30;
         const spriteX = side === 'left' ? x : x - spriteW;
@@ -1508,7 +1868,7 @@ const Game = {
 
         ctx.textAlign = align;
         ctx.textBaseline = 'top';
-        ctx.fillStyle = playerIndex === 0 ? '#1d4ed8' : '#b91c1c';
+        ctx.fillStyle = this.players[playerIndex].spriteKey === 'blue' ? '#1d4ed8' : '#b91c1c';
         ctx.font = 'bold 15px Tajawal, Tahoma, sans-serif';
         ctx.fillText(player.name, textX, y);
 
@@ -1594,7 +1954,7 @@ const Game = {
             const total = this.players[playerIndex].correct + this.players[playerIndex].wrong;
             const ratio = total > 0 ? this.players[playerIndex].correct / total : 0;
             const img = document.createElement('img');
-            const sprite = this.tossPlayerImages[playerIndex];
+            const sprite = this.tossPlayerImages[this._getPlayerSpriteImageIndex(playerIndex)];
             img.src = sprite && typeof sprite.toDataURL === 'function'
                 ? sprite.toDataURL('image/png')
                 : '';

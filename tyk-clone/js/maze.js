@@ -320,7 +320,7 @@ const MazeRenderer = {
 
         return {
             name: player.name,
-            spriteKey: index === 0 ? 'blue' : 'red',
+            spriteKey: player.spriteKey || (index === 0 ? 'blue' : 'red'),
             stateName: state.name,
             stateSignature: state.signature,
             screen: state.screen,
@@ -331,6 +331,7 @@ const MazeRenderer = {
             lastFacing: previous ? previous.lastFacing : 'front',
             lastFlip: previous ? previous.lastFlip : false,
             isMoving: false,
+            visible: player.active !== false,
         };
     },
 
@@ -394,43 +395,18 @@ const MazeRenderer = {
 
     getActiveDoorChoicesForPlayer(playerIndex) {
         const player = this.players[playerIndex];
+        if (!player || player.visible === false) return [];
         const startState = player ? this.getState(player.stateName) : null;
         if (!startState) return [];
 
-        const queue = [startState];
-        const visited = new Set([startState.name]);
-        const frontier = new Map();
-
-        while (queue.length > 0) {
-            const state = queue.shift();
-            state.doorIds.forEach((doorId) => {
-                const status = this.getDoorStatus(doorId);
-                if (status === 'open') {
-                    const nextStateName = this.getTransitionStateName(state.name, doorId);
-                    if (nextStateName && !visited.has(nextStateName)) {
-                        const nextState = this.getState(nextStateName);
-                        if (nextState) {
-                            visited.add(nextStateName);
-                            queue.push(nextState);
-                        }
-                    }
-                    return;
-                }
-
-                if (status !== 'closed' || frontier.has(doorId)) {
-                    return;
-                }
-
-                frontier.set(doorId, {
-                    doorId,
-                    door: this.getDoor(doorId),
-                    status,
-                    fromStateName: state.name,
-                });
-            });
-        }
-
-        return Array.from(frontier.values());
+        return startState.doorIds
+            .map((doorId) => ({
+                doorId,
+                door: this.getDoor(doorId),
+                status: 'closed',
+                fromStateName: startState.name,
+            }))
+            .filter((choice) => !!choice.door);
     },
 
     getActiveDoorIdsForPlayer(playerIndex) {
@@ -617,11 +593,11 @@ const MazeRenderer = {
             const { sprite, position, width, height, left, top } = this._getDoorRenderMetrics(door, status);
             if (sprite) {
                 ctx.save();
-                ctx.globalAlpha = isActive || status !== 'closed' ? 1 : 0.4;
+                ctx.globalAlpha = isActive ? 1 : 0.78;
                 ctx.drawImage(sprite, left, top, width, height);
                 ctx.restore();
             } else {
-                ctx.fillStyle = status === 'open' ? 'rgba(34, 197, 94, 0.75)' : 'rgba(120, 53, 15, 0.8)';
+                ctx.fillStyle = 'rgba(120, 53, 15, 0.8)';
                 ctx.beginPath();
                 ctx.roundRect(left, top, width, height, 4);
                 ctx.fill();
@@ -665,13 +641,6 @@ const MazeRenderer = {
     _getDoorSprite(door, status) {
         const isLeft = door.x + (door.w / 2) < this.ORIG_W / 2;
 
-        if (status === 'open') {
-            if (door.kind === 2) return isLeft ? this.doorImages.odoor2 : this.doorImages.odoor1;
-            if (door.kind === 1) return isLeft ? this.doorImages.odoor5 : this.doorImages.odoor6;
-            if (door.kind === 3) return this.doorImages.odoor3;
-            if (door.kind === 4) return this.doorImages.odoor4;
-        }
-
         if (door.kind === 2) return isLeft ? this.doorImages.cdoor1 : this.doorImages.cdoor2;
         if (door.kind === 1) return this.doorImages.cdoor5;
         if (door.kind === 3) return this.doorImages.cdoor3;
@@ -684,6 +653,7 @@ const MazeRenderer = {
         const now = Date.now();
 
         this.players.forEach((player, index) => {
+            if (player.visible === false) return;
             if (player.screen !== this.displayScreen) return;
 
             const dx = player.targetX - player.renderX;

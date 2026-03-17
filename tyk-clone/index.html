@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>اختبر معلوماتك - Test Your Knowledge</title>
-    <link rel="stylesheet" href="css/style.css?v=20260312e">
+    <link rel="stylesheet" href="css/style.css?v=20260314d">
 </head>
 <body>
     <div id="game-container">
@@ -26,173 +26,332 @@
         <div id="screen-settings" class="screen">
             <div class="win-window settings-window">
                 <div class="win-titlebar">
-                    <span>إعدادات اللعبة</span>
+                    <span>اختبر معلوماتك</span>
+                    <button id="btn-settings-close" class="win-close" type="button" aria-label="إغلاق">
+                        <img
+                            src="assets/ui/intrface_cdexit.png"
+                            alt=""
+                            data-img-u="assets/ui/intrface_cdexit.png"
+                            data-img-h="assets/ui/intrface_odexit.png"
+                            data-img-p="assets/ui/intrface_odexit.png">
+                    </button>
                 </div>
                 <div class="win-body settings-body">
-
-                    <!-- Subjects Row -->
-                    <div class="settings-row">
-                        <div class="settings-icon">
-                            <img src="assets/ui/book.png" alt="المواد">
+                    <div class="settings-main">
+                        <div class="settings-main-row">
+                            <div class="settings-main-label">مستوى السؤال :</div>
+                            <div class="settings-main-options">
+                                <button class="settings-inline-option selected" type="button" data-level="1">المستوى الأول</button>
+                                <button class="settings-inline-option" type="button" data-level="2">المستوى الثاني</button>
+                            </div>
                         </div>
-                        <div class="settings-label">اختيار المواد</div>
-                        <div class="settings-options categories-grid">
-                            <button
-                                class="win-btn cat-btn selected"
-                                data-cat="1"
-                                data-icon-u="assets/ui/intrface_hisu.png"
-                                data-icon-s="assets/ui/intrface_hiss.png"
-                                data-icon-pu="assets/ui/intrface_hispu.png"
-                                data-icon-ps="assets/ui/intrface_hisps.png">
-                                <img src="assets/ui/intrface_hiss.png" alt="تاريخ">
-                                <span>تاريخ</span>
-                            </button>
-                            <button
-                                class="win-btn cat-btn selected"
-                                data-cat="2"
-                                data-icon-u="assets/ui/intrface_geou.png"
-                                data-icon-s="assets/ui/intrface_geos.png"
-                                data-icon-pu="assets/ui/intrface_geous.png"
-                                data-icon-ps="assets/ui/intrface_geops.png">
-                                <img src="assets/ui/intrface_geos.png" alt="جغرافيا">
-                                <span>جغرافيا</span>
-                            </button>
-                            <button
-                                class="win-btn cat-btn selected"
-                                data-cat="3"
-                                data-icon-u="assets/ui/intrface_litu.png"
-                                data-icon-s="assets/ui/intrface_lits.png"
-                                data-icon-pu="assets/ui/intrface_litpu.png"
-                                data-icon-ps="assets/ui/intrface_litps.png">
-                                <img src="assets/ui/intrface_lits.png" alt="أدب">
-                                <span>أدب</span>
-                            </button>
-                            <button
-                                class="win-btn cat-btn selected"
-                                data-cat="4"
-                                data-icon-u="assets/ui/intrface_sportu.png"
-                                data-icon-s="assets/ui/intrface_sports.png"
-                                data-icon-pu="assets/ui/intrface_sportpu.png"
-                                data-icon-ps="assets/ui/intrface_sportps.png">
-                                <img src="assets/ui/intrface_sports.png" alt="رياضة">
-                                <span>رياضة</span>
-                            </button>
-                            <button
-                                class="win-btn cat-btn selected"
-                                data-cat="5"
-                                data-icon-u="assets/ui/intrface_au.png"
-                                data-icon-s="assets/ui/intrface_as.png"
-                                data-icon-pu="assets/ui/intrface_apu.png"
-                                data-icon-ps="assets/ui/intrface_aps.png">
-                                <img src="assets/ui/intrface_as.png" alt="فنون">
-                                <span>فنون</span>
-                            </button>
-                            <button
-                                class="win-btn cat-btn selected"
-                                data-cat="6"
-                                data-icon-u="assets/ui/intrface_charu.png"
-                                data-icon-s="assets/ui/intrface_chars.png"
-                                data-icon-pu="assets/ui/intrface_charpu.png"
-                                data-icon-ps="assets/ui/intrface_charps.png">
-                                <img src="assets/ui/intrface_chars.png" alt="شخصيات">
-                                <span>شخصيات</span>
-                            </button>
-                            <button
-                                class="win-btn cat-btn selected"
-                                data-cat="7"
-                                data-icon-u="assets/ui/intrface_scu.png"
-                                data-icon-s="assets/ui/intrface_scs.png"
-                                data-icon-pu="assets/ui/intrface_scpu.png"
-                                data-icon-ps="assets/ui/intrface_scps.png">
-                                <img src="assets/ui/intrface_scs.png" alt="علوم">
-                                <span>علوم</span>
-                            </button>
-                            <button
-                                class="win-btn cat-btn selected"
-                                data-cat="8"
-                                data-icon-u="assets/ui/intrface_gku.png"
-                                data-icon-s="assets/ui/intrface_gks.png"
-                                data-icon-pu="assets/ui/intrface_gkpu.png"
-                                data-icon-ps="assets/ui/intrface_gkps.png">
-                                <img src="assets/ui/intrface_gks.png" alt="معلومات عامة">
-                                <span>معلومات عامة</span>
-                            </button>
-                            <button
-                                class="win-btn cat-btn selected"
-                                data-cat="9"
-                                data-icon-u="assets/ui/intrface_relu.png"
-                                data-icon-s="assets/ui/intrface_rels.png"
-                                data-icon-pu="assets/ui/intrface_relpu.png"
-                                data-icon-ps="assets/ui/intrface_relps.png">
-                                <img src="assets/ui/intrface_rels.png" alt="دين">
-                                <span>دين</span>
-                            </button>
-                            <button
-                                class="win-btn cat-btn selected"
-                                data-cat="10"
-                                data-icon-u="assets/ui/intrface_invu.png"
-                                data-icon-s="assets/ui/intrface_invs.png"
-                                data-icon-pu="assets/ui/intrface_invpu.png"
-                                data-icon-ps="assets/ui/intrface_invps.png">
-                                <img src="assets/ui/intrface_invs.png" alt="اختراعات">
-                                <span>اختراعات</span>
-                            </button>
+                        <div class="settings-main-row">
+                            <div class="settings-main-label">نوع السؤال :</div>
+                            <div class="settings-main-options">
+                                <button class="settings-inline-option selected" type="button" data-qtype="mcl">اختيار من متعدد</button>
+                                <button class="settings-inline-option" type="button" data-qtype="tfl">صواب أو خطأ</button>
+                            </div>
+                        </div>
+                        <div class="settings-main-row">
+                            <div class="settings-main-label">زمن الإجابة :</div>
+                            <div class="settings-main-options">
+                                <button class="settings-inline-option selected" type="button" data-answer-time="60">٦٠ ثانية</button>
+                                <button class="settings-inline-option" type="button" data-answer-time="30">٣٠ ثانية</button>
+                            </div>
+                        </div>
+                        <div class="settings-main-row">
+                            <div class="settings-main-label">عدد اللاعبين :</div>
+                            <div class="settings-main-options">
+                                <button class="settings-inline-option selected" type="button" data-players="1">لاعب واحد</button>
+                                <button class="settings-inline-option" type="button" data-players="2">لاعبان</button>
+                            </div>
                         </div>
                     </div>
 
-                    <!-- Level Row -->
-                    <div class="settings-row">
-                        <div class="settings-icon">
-                            <img src="assets/ui/intrface_key.png" alt="المستوى">
-                        </div>
-                        <div class="settings-label">المستوى</div>
-                        <div class="settings-options">
-                            <button class="win-btn opt-btn selected" data-level="1">المستوى الأول</button>
-                            <button class="win-btn opt-btn" data-level="2">المستوى الثاني</button>
-                        </div>
+                    <div class="settings-toolbar">
+                        <button
+                            id="btn-play"
+                            class="classic-image-btn"
+                            type="button"
+                            aria-label="تم">
+                            <img
+                                src="assets/ui/intrface_200.png"
+                                alt="تم"
+                                data-img-u="assets/ui/intrface_200.png"
+                                data-img-h="assets/ui/intrface_201.png"
+                                data-img-p="assets/ui/intrface_202.png">
+                        </button>
+                        <button
+                            id="btn-open-character-dialog"
+                            class="classic-image-btn"
+                            type="button"
+                            aria-label="الشخصية">
+                            <img
+                                src="assets/ui/intrface_206.png"
+                                alt="الشخصية"
+                                data-img-u="assets/ui/intrface_206.png"
+                                data-img-h="assets/ui/intrface_207.png"
+                                data-img-p="assets/ui/intrface_208.png">
+                        </button>
+                        <button
+                            id="btn-open-time-dialog"
+                            class="classic-image-btn"
+                            type="button"
+                            aria-label="الزمن">
+                            <img
+                                src="assets/ui/intrface_215.png"
+                                alt="الزمن"
+                                data-img-u="assets/ui/intrface_215.png"
+                                data-img-h="assets/ui/intrface_216.png"
+                                data-img-p="assets/ui/intrface_217.png">
+                        </button>
+                        <button
+                            id="btn-open-categories-dialog"
+                            class="classic-image-btn"
+                            type="button"
+                            aria-label="مواد">
+                            <img
+                                src="assets/ui/intrface_218.png"
+                                alt="مواد"
+                                data-img-u="assets/ui/intrface_218.png"
+                                data-img-h="assets/ui/intrface_219.png"
+                                data-img-p="assets/ui/intrface_220.png">
+                        </button>
                     </div>
 
-                    <!-- Time Row -->
-                    <div class="settings-row">
-                        <div class="settings-icon">
-                            <img src="assets/ui/time.png" alt="الوقت">
+                    <div id="settings-dialog-layer" class="settings-dialog-layer">
+                        <div id="settings-dialog-character" class="win-window settings-dialog settings-dialog-character" hidden>
+                            <div class="win-titlebar">
+                                <span></span>
+                                <button class="win-close btn-dialog-close" type="button" aria-label="إغلاق">
+                                    <img
+                                        src="assets/ui/intrface_cdexit.png"
+                                        alt=""
+                                        data-img-u="assets/ui/intrface_cdexit.png"
+                                        data-img-h="assets/ui/intrface_odexit.png"
+                                        data-img-p="assets/ui/intrface_odexit.png">
+                                </button>
+                            </div>
+                            <div class="win-body settings-dialog-body settings-character-body">
+                                <div class="settings-dialog-heading-box">اختر الشخصية</div>
+                                <div class="character-option-list">
+                                    <button class="character-option selected" type="button" data-character="0">
+                                        <span class="character-option-radio"></span>
+                                        <span class="character-option-card">
+                                            <canvas id="character-preview-blue" class="character-preview-canvas" width="130" height="112" aria-hidden="true"></canvas>
+                                        </span>
+                                    </button>
+                                    <button class="character-option" type="button" data-character="1">
+                                        <span class="character-option-radio"></span>
+                                        <span class="character-option-card">
+                                            <canvas id="character-preview-red" class="character-preview-canvas" width="130" height="112" aria-hidden="true"></canvas>
+                                        </span>
+                                    </button>
+                                </div>
+                                <button
+                                    class="classic-image-btn btn-dialog-done"
+                                    type="button"
+                                    data-dialog-close>
+                                    <img
+                                        src="assets/ui/intrface_200.png"
+                                        alt="تم"
+                                        data-img-u="assets/ui/intrface_200.png"
+                                        data-img-h="assets/ui/intrface_201.png"
+                                        data-img-p="assets/ui/intrface_202.png">
+                                </button>
+                            </div>
                         </div>
-                        <div class="settings-label">اختيار الزمن</div>
-                        <div class="settings-options">
-                            <button class="win-btn opt-btn" data-time="15">١٥ دقيقة</button>
-                            <button class="win-btn opt-btn selected" data-time="30">٣٠ دقيقة</button>
-                            <button class="win-btn opt-btn" data-time="45">٤٥ دقيقة</button>
+                        <div id="settings-dialog-time" class="win-window settings-dialog settings-dialog-narrow" hidden>
+                            <div class="win-titlebar">
+                                <span>الزمن</span>
+                                <button class="win-close btn-dialog-close" type="button" aria-label="إغلاق">
+                                    <img
+                                        src="assets/ui/intrface_cdexit.png"
+                                        alt=""
+                                        data-img-u="assets/ui/intrface_cdexit.png"
+                                        data-img-h="assets/ui/intrface_odexit.png"
+                                        data-img-p="assets/ui/intrface_odexit.png">
+                                </button>
+                            </div>
+                            <div class="win-body settings-dialog-body">
+                                <div class="settings-dialog-section">
+                                    <button class="radio-option radio-option-green" type="button" data-group="time-mode" data-time-mode="unlimited">
+                                        <span class="radio-label">غير محدد</span>
+                                    </button>
+                                    <button class="radio-option radio-option-green selected" type="button" data-group="time-mode" data-time-mode="limited">
+                                        <span class="radio-label">محدد</span>
+                                    </button>
+                                </div>
+                                <div class="settings-dialog-section">
+                                    <button class="radio-option radio-option-green" type="button" data-group="time" data-time="15">
+                                        <span class="radio-label">١٥ دقيقة</span>
+                                    </button>
+                                    <button class="radio-option radio-option-green selected" type="button" data-group="time" data-time="30">
+                                        <span class="radio-label">٣٠ دقيقة</span>
+                                    </button>
+                                    <button class="radio-option radio-option-green" type="button" data-group="time" data-time="45">
+                                        <span class="radio-label">٤٥ دقيقة</span>
+                                    </button>
+                                </div>
+                                <button
+                                    class="classic-image-btn btn-dialog-done"
+                                    type="button"
+                                    data-dialog-close>
+                                    <img
+                                        src="assets/ui/intrface_200.png"
+                                        alt="تم"
+                                        data-img-u="assets/ui/intrface_200.png"
+                                        data-img-h="assets/ui/intrface_201.png"
+                                        data-img-p="assets/ui/intrface_202.png">
+                                </button>
+                            </div>
                         </div>
-                    </div>
-
-                    <!-- Sound Row -->
-                    <div class="settings-row">
-                        <div class="settings-icon">
-                            <img src="assets/ui/intrface_sp.png" alt="الصوت">
+                        <div id="settings-dialog-categories" class="win-window settings-dialog settings-dialog-wide" hidden>
+                            <div class="win-titlebar">
+                                <span>مواد</span>
+                                <button class="win-close btn-dialog-close" type="button" aria-label="إغلاق">
+                                    <img
+                                        src="assets/ui/intrface_cdexit.png"
+                                        alt=""
+                                        data-img-u="assets/ui/intrface_cdexit.png"
+                                        data-img-h="assets/ui/intrface_odexit.png"
+                                        data-img-p="assets/ui/intrface_odexit.png">
+                                </button>
+                            </div>
+                            <div class="win-body settings-dialog-body">
+                                <div class="settings-dialog-section">
+                                    <button class="radio-option selected" type="button" data-group="topics-mode" data-topics-mode="all">
+                                        <span class="radio-label">كل المواد</span>
+                                    </button>
+                                    <button class="radio-option" type="button" data-group="topics-mode" data-topics-mode="some">
+                                        <span class="radio-label">بعض المواد</span>
+                                    </button>
+                                </div>
+                                <div id="categories-grid" class="categories-grid settings-dialog-categories">
+                                    <button
+                                        class="cat-btn selected"
+                                        type="button"
+                                        data-cat="1"
+                                        data-icon-u="assets/ui/intrface_hisu.png"
+                                        data-icon-s="assets/ui/intrface_hiss.png"
+                                        data-icon-pu="assets/ui/intrface_hispu.png"
+                                        data-icon-ps="assets/ui/intrface_hisps.png">
+                                        <img src="assets/ui/intrface_hiss.png" alt="تاريخ">
+                                        <span>تاريخ</span>
+                                    </button>
+                                    <button
+                                        class="cat-btn selected"
+                                        type="button"
+                                        data-cat="2"
+                                        data-icon-u="assets/ui/intrface_geou.png"
+                                        data-icon-s="assets/ui/intrface_geos.png"
+                                        data-icon-pu="assets/ui/intrface_geous.png"
+                                        data-icon-ps="assets/ui/intrface_geops.png">
+                                        <img src="assets/ui/intrface_geos.png" alt="جغرافيا">
+                                        <span>جغرافيا</span>
+                                    </button>
+                                    <button
+                                        class="cat-btn selected"
+                                        type="button"
+                                        data-cat="3"
+                                        data-icon-u="assets/ui/intrface_litu.png"
+                                        data-icon-s="assets/ui/intrface_lits.png"
+                                        data-icon-pu="assets/ui/intrface_litpu.png"
+                                        data-icon-ps="assets/ui/intrface_litps.png">
+                                        <img src="assets/ui/intrface_lits.png" alt="أدب">
+                                        <span>أدب</span>
+                                    </button>
+                                    <button
+                                        class="cat-btn selected"
+                                        type="button"
+                                        data-cat="4"
+                                        data-icon-u="assets/ui/intrface_sportu.png"
+                                        data-icon-s="assets/ui/intrface_sports.png"
+                                        data-icon-pu="assets/ui/intrface_sportpu.png"
+                                        data-icon-ps="assets/ui/intrface_sportps.png">
+                                        <img src="assets/ui/intrface_sports.png" alt="رياضة">
+                                        <span>رياضة</span>
+                                    </button>
+                                    <button
+                                        class="cat-btn selected"
+                                        type="button"
+                                        data-cat="5"
+                                        data-icon-u="assets/ui/intrface_au.png"
+                                        data-icon-s="assets/ui/intrface_as.png"
+                                        data-icon-pu="assets/ui/intrface_apu.png"
+                                        data-icon-ps="assets/ui/intrface_aps.png">
+                                        <img src="assets/ui/intrface_as.png" alt="فنون">
+                                        <span>فنون</span>
+                                    </button>
+                                    <button
+                                        class="cat-btn selected"
+                                        type="button"
+                                        data-cat="6"
+                                        data-icon-u="assets/ui/intrface_charu.png"
+                                        data-icon-s="assets/ui/intrface_chars.png"
+                                        data-icon-pu="assets/ui/intrface_charpu.png"
+                                        data-icon-ps="assets/ui/intrface_charps.png">
+                                        <img src="assets/ui/intrface_chars.png" alt="شخصيات">
+                                        <span>شخصيات</span>
+                                    </button>
+                                    <button
+                                        class="cat-btn selected"
+                                        type="button"
+                                        data-cat="7"
+                                        data-icon-u="assets/ui/intrface_scu.png"
+                                        data-icon-s="assets/ui/intrface_scs.png"
+                                        data-icon-pu="assets/ui/intrface_scpu.png"
+                                        data-icon-ps="assets/ui/intrface_scps.png">
+                                        <img src="assets/ui/intrface_scs.png" alt="علوم">
+                                        <span>علوم</span>
+                                    </button>
+                                    <button
+                                        class="cat-btn selected"
+                                        type="button"
+                                        data-cat="8"
+                                        data-icon-u="assets/ui/intrface_gku.png"
+                                        data-icon-s="assets/ui/intrface_gks.png"
+                                        data-icon-pu="assets/ui/intrface_gkpu.png"
+                                        data-icon-ps="assets/ui/intrface_gkps.png">
+                                        <img src="assets/ui/intrface_gks.png" alt="معلومات عامة">
+                                        <span>معلومات عامة</span>
+                                    </button>
+                                    <button
+                                        class="cat-btn selected"
+                                        type="button"
+                                        data-cat="9"
+                                        data-icon-u="assets/ui/intrface_relu.png"
+                                        data-icon-s="assets/ui/intrface_rels.png"
+                                        data-icon-pu="assets/ui/intrface_relpu.png"
+                                        data-icon-ps="assets/ui/intrface_relps.png">
+                                        <img src="assets/ui/intrface_rels.png" alt="دين">
+                                        <span>دين</span>
+                                    </button>
+                                    <button
+                                        class="cat-btn selected"
+                                        type="button"
+                                        data-cat="10"
+                                        data-icon-u="assets/ui/intrface_invu.png"
+                                        data-icon-s="assets/ui/intrface_invs.png"
+                                        data-icon-pu="assets/ui/intrface_invpu.png"
+                                        data-icon-ps="assets/ui/intrface_invps.png">
+                                        <img src="assets/ui/intrface_invs.png" alt="اختراعات">
+                                        <span>اختراعات</span>
+                                    </button>
+                                </div>
+                                <button
+                                    class="classic-image-btn btn-dialog-done"
+                                    type="button"
+                                    data-dialog-close>
+                                    <img
+                                        src="assets/ui/intrface_200.png"
+                                        alt="تم"
+                                        data-img-u="assets/ui/intrface_200.png"
+                                        data-img-h="assets/ui/intrface_201.png"
+                                        data-img-p="assets/ui/intrface_202.png">
+                                </button>
+                            </div>
                         </div>
-                        <div class="settings-label">استخدام الصوت</div>
-                        <div class="settings-options">
-                            <button class="win-btn opt-btn selected" data-sound="on">تشغيل</button>
-                            <button class="win-btn opt-btn" data-sound="off">إيقاف</button>
-                        </div>
-                    </div>
-
-                    <!-- Joker / White Card Row -->
-                    <div class="settings-row">
-                        <div class="settings-icon">
-                            <img src="assets/ui/w_card.png" alt="البطاقة البيضاء">
-                        </div>
-                        <div class="settings-label">البطاقة البيضاء</div>
-                        <div class="settings-options">
-                            <button class="win-btn opt-btn" data-joker="0">٠</button>
-                            <button class="win-btn opt-btn" data-joker="1">١</button>
-                            <button class="win-btn opt-btn selected" data-joker="2">٢</button>
-                            <button class="win-btn opt-btn" data-joker="3">٣</button>
-                        </div>
-                    </div>
-
-                    <div class="settings-actions">
-                        <button id="btn-play" class="win-btn btn-large btn-primary">ابدأ اللعبة</button>
                     </div>
                 </div>
             </div>
@@ -268,7 +427,22 @@
                         <div id="question-text" class="win-sunken question-text"></div>
                     </div>
                     <div id="answer-buttons" class="answer-buttons"></div>
-                    <div id="question-feedback" class="question-feedback"></div>
+                    <div class="question-actions">
+                        <button
+                            id="btn-answer-confirm"
+                            class="classic-image-btn question-confirm-btn"
+                            type="button"
+                            disabled
+                            aria-label="تم">
+                            <img
+                                src="assets/ui/intrface_200.png"
+                                alt="تم"
+                                data-img-u="assets/ui/intrface_200.png"
+                                data-img-h="assets/ui/intrface_201.png"
+                                data-img-p="assets/ui/intrface_202.png">
+                        </button>
+                        <div id="question-feedback" class="question-feedback"></div>
+                    </div>
                 </div>
             </div>
         </div>
@@ -311,10 +485,10 @@
 
     </div>
 
-    <script src="js/arabic.js?v=20260312e"></script>
-    <script src="js/audio.js?v=20260312e"></script>
-    <script src="js/questions.js?v=20260312e"></script>
-    <script src="js/maze.js?v=20260312e"></script>
-    <script src="js/game.js?v=20260312e"></script>
+    <script src="js/arabic.js?v=20260314d"></script>
+    <script src="js/audio.js?v=20260314d"></script>
+    <script src="js/questions.js?v=20260314d"></script>
+    <script src="js/maze.js?v=20260314d"></script>
+    <script src="js/game.js?v=20260314d"></script>
 </body>
 </html>
